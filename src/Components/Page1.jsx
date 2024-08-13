@@ -1,9 +1,7 @@
 import React from "react";
 import Navbar from "./Nav";
 import {
-  Badge,
   Button,
-  Center,
   Flex,
   Box,
   Heading,
@@ -11,7 +9,6 @@ import {
   Stack,
   VStack,
   Text,
-  useColorModeValue,
 } from "@chakra-ui/react";
 
 function Page1() {

@@ -27,11 +27,11 @@ const HowItWorks = () => {
               Management
             </p>
           </div>
-          <div className=" w-[600px]  ">
+          <div className=" w-[700px] ">
             <img
               src="src/assets/images/phone mockup (2) 1.png"
               alt="Mobile App"
-              className="w-[700px] sm:w-[500px] h-[410px] lg:w-[500px]"
+              className="w-[1100px] sm:w-[500px] h-[410px] lg:w-[520px]"
             />
           </div>
         </Col>
@@ -42,10 +42,7 @@ const HowItWorks = () => {
           lg={10}
           className="flex flex-col justify-end    text-white  items-start "
         >
-          <div
-            className="flex items-baseline "
-            style={{ border: "5px solid orange" }}
-          >
+          <div className="flex items-baseline ">
             <div className="flex items-start justify-start w-4 h-4 bg-yellow-400 rounded-full "></div>
             <h4
               className="text-xl font-semibold ml-4"

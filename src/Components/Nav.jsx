@@ -15,10 +15,10 @@ function Navbar() {
         {/* Links */}
         <Flex alignItems="center">
           <Stack direction="row" spacing={20} align="center">
-            <Link href="#" fontSize="md">
+            <Link href="/work" fontSize="md">
               How it works
             </Link>
-            <Link href="#" fontSize="md">
+            <Link href="benefits" fontSize="md">
               Benefits
             </Link>
             <Link href="#" fontSize="md">
