@@ -1,5 +1,6 @@
 import React from "react";
-import { Row, Col, Button } from "antd";
+import { Row, Col } from "antd";
+import { image } from "../assets/image";
 
 const HowItWorks = () => {
   return (
@@ -11,27 +12,26 @@ const HowItWorks = () => {
         <Col
           xs={24}
           sm={24}
-          lg={8}
-          style={{ margin: "auto" }}
-          className=" mt-10 lg:mt-0"
+          lg={12}
+          className="flex flex-col items-center lg:items-start text-center lg:text-left"
         >
-          <div className="text-white text-center lg:text-left">
+          <div className="text-white mb-6 lg:mb-4">
             <h2
-              className="text-3xl font-bold mb-4"
+              className="text-2xl md:text-3xl font-bold mb-4"
               style={{ color: "#FFF400" }}
             >
               How It Works
             </h2>
-            <p className="text-lg">
+            <p className="text-base md:text-lg">
               Simple Steps to Secure Tenant Screening for Reliable Property
-              Management
+              Management at just R249 per screening
             </p>
           </div>
-          <div className=" w-[700px] ">
+          <div className="w-full max-w-sm lg:max-w-md mx-auto">
             <img
-              src="src/assets/images/phone mockup (2) 1.png"
+              src={image.Work}
               alt="Mobile App"
-              className="w-[1100px] sm:w-[500px] h-[410px] lg:w-[520px]"
+              className="w-full h-auto object-contain"
             />
           </div>
         </Col>
@@ -40,91 +40,49 @@ const HowItWorks = () => {
           xs={24}
           sm={24}
           lg={10}
-          className="flex flex-col justify-end    text-white  items-start "
+          className="text-white flex flex-col justify-center lg:items-start mb-12 lg:mt-0"
         >
-          <div className="flex items-baseline ">
-            <div className="flex items-start justify-start w-4 h-4 bg-yellow-400 rounded-full "></div>
-            <h4
-              className="text-xl font-semibold ml-4"
-              style={{ color: "#FFF400" }}
-            >
-              Step 1:
-            </h4>
-            <h4 className="text-xl font-semibold ml-2">Sign Up or Log In</h4>
-          </div>
-          <p className="text-base ml-8 mb-3">
-            Create an account or log in to start using the Preferental Tenant
-            Screenings.
-          </p>
-
-          <div className="flex items-baseline ">
-            <div className="flex items-start justify-start w-4 h-4 bg-yellow-400 rounded-full "></div>
-            <h4
-              className="text-xl font-semibold ml-4"
-              style={{ color: "#FFF400" }}
-            >
-              Step 2:
-            </h4>
-            <h4 className="text-xl font-semibold ml-2">
-              Choose Screening Option
-            </h4>
-          </div>
-          <p className="text-base ml-8 mb-3">
-            Select either Pre-Screening for a quick check or Full-Screening for
-            a comprehensive evaluation.
-          </p>
-          <div className="flex items-baseline ">
-            <div className="flex items-start justify-start w-4 h-4 bg-yellow-400 rounded-full "></div>
-
-            <h4
-              className="text-xl font-semibold ml-4"
-              style={{ color: "#FFF400" }}
-            >
-              Step 3:
-            </h4>
-            <h4 className="text-xl font-semibold ml-2">
-              Submit Tenant Information
-            </h4>
-          </div>
-          <p className="text-base ml-8 mb-3">
-            Enter tenant details and upload required documents through our
-            guided process.
-          </p>
-
-          <div className="flex items-baseline">
-            <div className="flex items-start justify-start w-4 h-4 bg-yellow-400 rounded-full "></div>
-
-            <h4
-              className="text-xl font-semibold ml-4"
-              style={{ color: "#FFF400" }}
-            >
-              Step 4:
-            </h4>
-            <h4 className="text-xl font-semibold ml-2 ">
-              Receive Screening Results
-            </h4>
-          </div>
-          <p className="text-base ml-8 mb-24">
-            Get a detailed report with credit scores, employment verification,
-            and rental history to make informed decisions.
-          </p>
-        </Col>
-
-        {/* Phone Image */}
-        {/* <Col
-              xs={24}
-              sm={24}
-              lg={24}
-              className="flex justify-center mt-10 lg:mt-0"
-            >
-              <div className="relative">
-                <img
-                  src="src/assets/images/phone mockup (2) 1.png"
-                  alt="Mobile App"
-                  className="w-[300px] sm:w-[400px] lg:w-[500px]"
-                />
+          {[
+            {
+              step: 1,
+              title: "Sign Up or Log In",
+              description:
+                "Create an account or log in to start using the Preferental Tenant Screenings.",
+            },
+            {
+              step: 2,
+              title: "Choose Screening Option",
+              description:
+                "Select either Pre-Screening for a quick check or Full-Screening for a comprehensive evaluation.",
+            },
+            {
+              step: 3,
+              title: "Submit Tenant Information",
+              description:
+                "Enter tenant details and upload required documents through our guided process.",
+            },
+            {
+              step: 4,
+              title: "Receive Screening Results",
+              description:
+                "Get a detailed report with credit scores, employment verification, and rental history to make informed decisions.",
+            },
+          ].map(({ step, title, description }) => (
+            <div>
+              <div className="flex items-baseline ">
+                <div className="flex items-start justify-start w-4 h-4 bg-yellow-400 rounded-full "></div>
+                <h4
+                  className="text-xl font-semibold ml-4"
+                  style={{ color: "#FFF400" }}
+                >
+                  Step {step}:
+                </h4>
+                <h4 className="text-xl font-semibold ml-2">{title}</h4>
               </div>
-            </Col> */}
+              <p className="text-base ml-8 mb-3">{description}</p>
+            </div>
+          ))}
+        </Col>
       </Row>
     </div>
   );

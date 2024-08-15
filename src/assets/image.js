@@ -1,23 +1,25 @@
-import Logo from "./icons/Bonjour.png";
-import SignImg from "./images/sign.png";
-import LogoSideImg from "./images/LoginCoverImg.png";
-import googleIcon from "./icons/search.png";
-import fbIcon from "./icons/facebook.png";
-import splash from "./images/splash.png";
-import Forgotpassword from "./images/Forgotpassword.png";
-import reset from "./images/reset.png";
-import twoFactor from "./images/twoFactor.png";
-import authSign from "./images/authSign.png";
+import Logo from "./images/PreferentalLogo.png";
+import Page from "./images/coupleOfPhone.png";
+import Work from "./images/PhoneMockup1.png";
+import MacBook from "./images/MacbookLaptop.png";
+import PhoneMockup from "./images/PhoneMockup.png";
+import Image1 from "./images/image 1.png";
+import Image2 from "./images/image 2.png";
+import Payfast from "./images/Payfast.png";
+import QRcode from "./images/QRcode.png";
+import Tpnlogo from "./images/tpnlogo.png";
+import LogoBlue from "./images/LogoSolid.png";
 
 export const image = {
   Logo,
-  googleIcon,
-  fbIcon,
-  SignImg,
-  LogoSideImg,
-  splash,
-  Forgotpassword,
-  reset,
-  twoFactor,
-  authSign,
+  Page,
+  Work,
+  MacBook,
+  PhoneMockup,
+  Image1,
+  Image2,
+  Payfast,
+  QRcode,
+  Tpnlogo,
+  LogoBlue,
 };

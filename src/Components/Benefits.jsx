@@ -1,59 +1,61 @@
 import React from "react";
-import { Layout, Row, Col, Typography, Card, Button } from "antd";
+import { Layout, Row, Col, Button } from "antd";
+import { image } from "../assets/image";
 
-const { Header, Content, Footer } = Layout;
+const { Content } = Layout;
 
-const Dashboard = () => {
+const Benefits = () => {
   return (
-    <Layout className=" p-6 sm:p-8 lg:p-20 h-auto lg:h-[525px]">
-      <Content style={{ padding: "20px 50px" }}>
+    <Layout className="p-6 sm:p-8 lg:p-20 h-auto lg:h-[655px] bg-gradient-to-b from-[#FFFFFF] to-[#E2E8F0]">
+      <Content className="px-4 sm:px-6 lg:px-12">
         <Row gutter={[32, 32]} justify="center">
-          <Col xs={24} sm={24} md={12} lg={9} className="flex m-auto flex-col">
-            <h1 className="text-4xl mr-auto mb-8   text-blue-500 bg-transparent font-semibold">
+          <Col xs={24} sm={24} md={12} lg={9} className="flex flex-col m-auto">
+            <h1 className="text-4xl mb-8 text-blue-500 font-semibold">
               Features & Benefits
             </h1>
             <div>
-              <h2 className="text-2xl text-zinc-700 font-semibold">
+              <h2 className="text-2xl text-gray-700 font-semibold">
                 1. Dashboard Access
               </h2>
-              <p className="text-xl ml-5 text-zinc-600">
+              <p className="text-xl ml-5 text-gray-600">
                 Centralized hub for initiating and managing tenant screenings.
               </p>
-              <h2 className="text-2xl text-zinc-700 font-semibold mt-7">
+              <h2 className="text-2xl text-gray-700 font-semibold mt-7">
                 2. Start Screening
               </h2>
-              <p className="text-xl ml-5 text-zinc-600">
+              <p className="text-xl ml-5 text-gray-600">
                 Comprehensive background, financial stability, and rental
                 history check.
               </p>
-              <h2 className="text-2xl text-zinc-700 font-semibold mt-7">
+              <h2 className="text-2xl text-gray-700 font-semibold mt-7">
                 3. Secure Payment Gateway
               </h2>
-              <p className="text-xl ml-5 text-zinc-600">
+              <p className="text-xl ml-5 text-gray-600">
                 Easy and secure fee collection for screening services.
               </p>
             </div>
 
-            <div
-              className="flex flex-row justify-start"
-              style={{ textAlign: "center", marginTop: "50px" }}
-            >
+            <div className="flex justify-start mt-12">
               <Button className="border-blue-500 text-blue-500" type="default">
                 Continue
               </Button>
             </div>
           </Col>
           <Col xs={24} sm={24} md={12} lg={14} className="m-auto mt-7">
-            <div style={{ textAlign: "center", marginTop: "30px" }}>
-              <Button type="primary" size="large">
+            <div className="text-center mt-8">
+              <Button
+                type="primary"
+                size="large"
+                className="bg-gradient-to-r from-[#2BBDF2] to-[#1988FE]"
+              >
                 Start Screening Now
               </Button>
             </div>
-            <div className=" w-[600px] mt-7  mr-7 flex flex-row justify-start">
+            <div className="w-full mt-7 flex justify-center">
               <img
-                src="src/assets/images/Macbook Laptop Screen Mockup 1.png"
+                src={image.MacBook}
                 alt="Mobile App"
-                className="w-[700px] sm:w-[500px] h-[400px] lg:w-[600px]"
+                className="w-full max-w-4xl h-auto sm:max-w-3xl lg:max-w-2xl"
               />
             </div>
           </Col>
@@ -63,4 +65,4 @@ const Dashboard = () => {
   );
 };
 
-export default Dashboard;
+export default Benefits;
