@@ -1,6 +1,7 @@
 import React from "react";
 import { Layout, Row, Col, Button } from "antd";
 import { image } from "../assets/image";
+import { ArrowDownOutlined } from "@ant-design/icons";
 
 const { Content } = Layout;
 
@@ -36,8 +37,11 @@ const Benefits = () => {
             </div>
 
             <div className="flex justify-start mt-12">
-              <Button className="border-blue-500 text-blue-500" type="default">
-                Continue
+              <Button
+                className="border-blue-500 text-blue-500 bg-transparent"
+                type="default"
+              >
+                Continue <ArrowDownOutlined />
               </Button>
             </div>
           </Col>

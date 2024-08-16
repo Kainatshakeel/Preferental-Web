@@ -1,6 +1,7 @@
-import React from "react";
-import { Row, Col } from "antd";
+import React, { forwardref } from "react";
+import { Button, Row, Col } from "antd";
 import { image } from "../assets/image";
+import { ArrowDownOutlined } from "@ant-design/icons";
 
 const HowItWorks = () => {
   return (
@@ -27,7 +28,14 @@ const HowItWorks = () => {
               Management at just R249 per screening
             </p>
           </div>
-          <div className="w-full max-w-sm lg:max-w-md mx-auto">
+
+          <div className="w-full flex flex-row justify-end max-w-sm lg:max-w-md mx-auto">
+            {/* <Button
+              className="border-black-500 mt-  text-black-500 bg-transparent"
+              type="default"
+            >
+              Continue <ArrowDownOutlined />
+            </Button> */}
             <img
               src={image.Work}
               alt="Mobile App"

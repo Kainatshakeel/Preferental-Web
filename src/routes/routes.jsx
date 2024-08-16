@@ -6,6 +6,8 @@ import WorkComponent from "../Components/WorkComponent";
 import Section4 from "../Components/Section4";
 import Footer from "../layout/footer/Footer";
 import LandingPage from "../pages/LandingPage";
+import App from "../App";
+import Login from "../pages/login/Login";
 
 const router = createBrowserRouter([
   {
@@ -15,6 +17,10 @@ const router = createBrowserRouter([
   {
     path: "/page1",
     element: <Page1 />,
+  },
+  {
+    path: "/login",
+    element: <Login />,
   },
 
   {

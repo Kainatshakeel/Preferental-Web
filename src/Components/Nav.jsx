@@ -1,11 +1,20 @@
-import React from "react";
+import React, { useRef } from "react";
 import { Layout, Button, Image } from "antd";
 import { Link } from "react-router-dom";
 import { image } from "../assets/image";
+import LandingPage from "../pages/LandingPage";
 
 const { Header } = Layout;
 
 const Navbar = () => {
+  const LandingPageRef = useRef(null);
+
+  const handleScroll = (section) => {
+    if (LandingPageRef.current) {
+      LandingPageRef.current.scrollToSection(section);
+    }
+  };
+
   return (
     <Header className="bg-transparent ">
       <div className="flex items-center justify-between">
@@ -13,10 +22,18 @@ const Navbar = () => {
           <Image width={200} src={image.Logo} alt="Logo" />
         </div>
         <div className="hidden md:flex items-center justify-end space-x-14">
-          <Link to="/work" className="text-lg">
+          <Link
+            onClick={() => handleScroll("work")}
+            // to="/work"
+            className="text-lg"
+          >
             How it works
           </Link>
-          <Link to="/benefits" className=" text-lg">
+          <Link
+            onClick={() => handleScroll("benefits")}
+            //to="/benefits"
+            className=" text-lg"
+          >
             Benefits
           </Link>
           <Link to="/faqs" className=" text-lg">

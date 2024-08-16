@@ -9,6 +9,7 @@ import Payfast from "./images/Payfast.png";
 import QRcode from "./images/QRcode.png";
 import Tpnlogo from "./images/tpnlogo.png";
 import LogoBlue from "./images/LogoSolid.png";
+import LogoWhite from "./images/WhiteLogo.png";
 
 export const image = {
   Logo,
@@ -21,5 +22,6 @@ export const image = {
   Payfast,
   QRcode,
   Tpnlogo,
+  LogoWhite,
   LogoBlue,
 };
