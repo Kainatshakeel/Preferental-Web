@@ -8,35 +8,38 @@ const Login = () => {
 
   return (
     <div className="flex h-screen">
-      {/* Left side with gradient and logo */}
+      {/* Left side  */}
       <div className="flex-1 bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center">
         <div className="text-white text-4xl font-bold">
           <div>
             <img
               src={image.LogoWhite}
               alt="Preferental"
-              className="w-[260px] sm:w-[150px] pl-10 h-[80px] lg:w-[260px]"
+              className="w-[260px] sm:w-[150px] pl-10 h-[120px] lg:w-[400px]"
             />
           </div>
         </div>
       </div>
-
-      {/* Right side with login form */}
-      <div className="flex-1 flex items-center justify-center bg-gray-50">
+      {/* right side */}
+      <div className="flex-1 flex items-center justify-center bg-gradient-to-b  from-[#E2E8F0] to-[#FFFFFF]">
         <div className="w-96 bg-white p-8 rounded-lg shadow-lg">
           {/* Toggle switch */}
           <div className="bg-gray-100 p-1 rounded-full mb-6 flex justify-between">
             <button
-              className={`w-1/2 text-center py-2 rounded-full transition-colors duration-300 ${
-                isLogin ? "bg-white text-blue-500" : "text-gray-500"
+              className={`w-1/2 text-center py-2 rounded-full  transition-colors duration-300 ${
+                isLogin
+                  ? "bg-white border border-blue-400 text-blue-500"
+                  : "text-gray-500"
               }`}
               onClick={() => setIsLogin(true)}
             >
               Login
             </button>
             <button
-              className={`w-1/2 text-center py-2 rounded-full transition-colors duration-300 ${
-                !isLogin ? "bg-white text-blue-500" : "text-gray-500"
+              className={`w-1/2 text-center py-2 outline-2 rounded-full transition-colors duration-300 ${
+                !isLogin
+                  ? "bg-white border border-blue-400 text-blue-500"
+                  : "text-gray-500"
               }`}
               onClick={() => setIsLogin(false)}
             >
@@ -44,16 +47,19 @@ const Login = () => {
             </button>
           </div>
 
-          {/* Conditional rendering based on isLogin state */}
           {isLogin ? (
             <Form name="login" initialValues={{ remember: true }}>
               <Form.Item
                 name="email"
+                className="mb-4"
                 rules={[
                   { required: true, message: "Please input your Email!" },
                 ]}
               >
-                <Input placeholder="Email Address" />
+                <Input
+                  placeholder="Email Address"
+                  className="h-12 rounded-lg border border-gray-300 px-4"
+                />
               </Form.Item>
 
               <Form.Item
@@ -62,11 +68,19 @@ const Login = () => {
                   { required: true, message: "Please input your Password!" },
                 ]}
               >
-                <Input.Password placeholder="Password" />
+                <Input.Password
+                  className=" h-12 rounded-lg "
+                  placeholder="Password"
+                />
               </Form.Item>
 
               <div className="flex justify-between items-center mb-4">
-                <Form.Item name="remember" valuePropName="checked" noStyle>
+                <Form.Item
+                  name="remember"
+                  valuePropName="unchecked"
+                  className="border border-blue-400"
+                  noStyle
+                >
                   <Checkbox>Remember me</Checkbox>
                 </Form.Item>
                 <a href="#" className="text-blue-500 hover:underline">
@@ -78,7 +92,7 @@ const Login = () => {
                 <Button
                   type="primary"
                   htmlType="submit"
-                  className="w-full bg-gradient-to-r from-blue-500 to-cyan-500 border-none"
+                  className="w-full h-12 rounded-lg bg-gradient-to-r   from-blue-500 to-cyan-500 border-none"
                 >
                   Login
                 </Button>
@@ -106,7 +120,36 @@ const Login = () => {
               </div>
             </Form>
           ) : (
-            <Form name="register" initialValues={{ remember: true }}></Form>
+            <Form name="register" initialValues={{ remember: true }}>
+              <Form.Item className="mb-4">
+                <Input
+                  placeholder="Landlord"
+                  className="h-16 rounded-lg text-center  border border-gray-300 px-4"
+                />
+              </Form.Item>
+
+              <Form.Item>
+                <Input
+                  className=" h-16 rounded-lg text-center"
+                  placeholder="Tenant"
+                />
+              </Form.Item>
+              <Form.Item>
+                <Input
+                  className=" h-16 rounded-lg text-center"
+                  placeholder="Agent"
+                />
+              </Form.Item>
+              <Form.Item>
+                <Button
+                  type="primary"
+                  htmlType="submit"
+                  className="w-full h-12 rounded-lg bg-gradient-to-r   from-blue-500 to-cyan-500 border-none"
+                >
+                  Countiue
+                </Button>
+              </Form.Item>
+            </Form>
           )}
         </div>
       </div>

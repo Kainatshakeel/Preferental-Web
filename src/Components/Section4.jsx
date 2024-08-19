@@ -18,7 +18,7 @@ const HowItWorks = forwardRef((props, ref) => (
         className="m-auto flex flex-col items-start lg:mt-0"
       >
         <div className="text-white text-center lg:text-left">
-          <h2 className="text-3xl font-bold mb-4" style={{ color: "#FFF400" }}>
+          <h2 className="text-4xl font-bold mb-4" style={{ color: "#FFF400" }}>
             Get the Preferental App
           </h2>
           <p className="text-lg">

@@ -1,7 +1,7 @@
 import React from "react";
 import { Layout, Row, Col, Button } from "antd";
 import { image } from "../assets/image";
-import { ArrowDownOutlined } from "@ant-design/icons";
+import { ArrowDownOutlined, RightCircleOutlined } from "@ant-design/icons";
 
 const { Content } = Layout;
 
@@ -38,7 +38,7 @@ const Benefits = () => {
 
             <div className="flex justify-start mt-12">
               <Button
-                className="border-blue-500 text-blue-500 bg-transparent"
+                className="border-[#1198FE] text-[#1198FE] h-12 w-32 bg-transparent"
                 type="default"
               >
                 Continue <ArrowDownOutlined />
@@ -53,13 +53,16 @@ const Benefits = () => {
                 className="bg-gradient-to-r from-[#2BBDF2] to-[#1988FE]"
               >
                 Start Screening Now
+                <RightCircleOutlined
+                  style={{ color: "#FFF400", fontSize: "12px" }}
+                />
               </Button>
             </div>
-            <div className="w-full mt-7 flex justify-center">
+            <div className=" mt-7 flex justify-center">
               <img
                 src={image.MacBook}
                 alt="Mobile App"
-                className="w-full max-w-4xl h-auto sm:max-w-3xl lg:max-w-2xl"
+                className=" max-w-5xl h-auto sm:max-w-3xl lg:max-w-2xl"
               />
             </div>
           </Col>

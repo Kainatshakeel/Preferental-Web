@@ -5,50 +5,44 @@ import { ArrowDownOutlined } from "@ant-design/icons";
 
 const HowItWorks = () => {
   return (
-    <div className="bg-blue-500 p-6 sm:p-8 lg:p-20 h-auto lg:h-[525px]">
+    <div className="bg-white w-full  h-auto lg:h-[610px] ">
       <Row
         gutter={[16, 16]}
-        className="flex justify-center flex-wrap items-center"
+        className="flex justify-center flex-wrap bg-blue-500 items-center   p-6 sm:p-8 lg:p-16 h-auto lg:h-[600px]"
       >
         <Col
           xs={24}
           sm={24}
           lg={12}
-          className="flex flex-col items-center lg:items-start text-center lg:text-left"
+          className="flex flex-col items-center lg:items-center text-center lg:text-left"
         >
-          <div className="text-white mb-6 lg:mb-4">
+          <div className="text-white mb-6 max-w-md">
             <h2
-              className="text-2xl md:text-3xl font-bold mb-4"
+              className="text-2xl md:text-3xl font-semibold mb-4"
               style={{ color: "#FFF400" }}
             >
               How It Works
             </h2>
-            <p className="text-base md:text-lg">
+            <p className="text-base md:text-2xl">
               Simple Steps to Secure Tenant Screening for Reliable Property
-              Management at just R249 per screening
             </p>
           </div>
 
-          <div className="w-full flex flex-row justify-end max-w-sm lg:max-w-md mx-auto">
-            {/* <Button
-              className="border-black-500 mt-  text-black-500 bg-transparent"
+          <div className="bg-transparent flex flex-col sm:w-[300px] lg:w-[550px] relative">
+            <img src={image.Work} className="w-full " alt="Mobile App" />
+            <Button
               type="default"
+              className="absolute text-white bg-transparent bottom-32 mx-24 transform -translate-x-1/2 m-4"
             >
               Continue <ArrowDownOutlined />
-            </Button> */}
-            <img
-              src={image.Work}
-              alt="Mobile App"
-              className="w-full h-auto object-contain"
-            />
+            </Button>
           </div>
         </Col>
-
         <Col
           xs={24}
           sm={24}
           lg={10}
-          className="text-white flex flex-col justify-center lg:items-start mb-12 lg:mt-0"
+          className="text-white flex flex-col justify-center lg:items-start mb-24 lg:mt-0"
         >
           {[
             {
@@ -78,16 +72,16 @@ const HowItWorks = () => {
           ].map(({ step, title, description }) => (
             <div>
               <div className="flex items-baseline ">
-                <div className="flex items-start justify-start w-4 h-4 bg-yellow-400 rounded-full "></div>
+                <div className="flex items-start justify-start w-5 h-5 bg-[#FFF400] rounded-full "></div>
                 <h4
-                  className="text-xl font-semibold ml-4"
+                  className="text-2xl font-semibold ml-4"
                   style={{ color: "#FFF400" }}
                 >
                   Step {step}:
                 </h4>
                 <h4 className="text-xl font-semibold ml-2">{title}</h4>
               </div>
-              <p className="text-base ml-8 mb-3">{description}</p>
+              <p className="text-lg ml-8 mb-3">{description}</p>
             </div>
           ))}
         </Col>
