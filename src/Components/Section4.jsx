@@ -1,5 +1,5 @@
 import React, { forwardRef } from "react";
-import { Row, Col } from "antd";
+import { Row, Col, Button } from "antd";
 import { image } from "../assets/image";
 
 const HowItWorks = forwardRef((props, ref) => (
@@ -13,8 +13,8 @@ const HowItWorks = forwardRef((props, ref) => (
     >
       <Col
         xs={24}
-        sm={24}
-        lg={10}
+        sm={26}
+        lg={11}
         className="m-auto flex flex-col items-start lg:mt-0"
       >
         <div className="text-white text-center lg:text-left">
@@ -32,11 +32,35 @@ const HowItWorks = forwardRef((props, ref) => (
             <img
               src={image.QRcode}
               alt="Mobile App"
-              className="w-[200px] sm:w-[150px] h-[200px] lg:w-[200px]"
+              className="w-[200px] sm:w-[100px] h-[200px] lg:w-[200px]"
             />
           </div>
           <div className="bg-white  ml-5 w-[2px]"> </div>
-          <div className=" ml-5  w-[250px]">
+          <div className="ml-5 w-[250px]">
+            <Button
+              type="link"
+              className="p-0 w-[200px] sm:w-[120px]  h-[80px] lg:w-[220px]"
+              href="#"
+            >
+              <img
+                src={image.Image1}
+                alt="Mobile App"
+                className="w-full h-full object-contain"
+              />
+            </Button>
+            <Button
+              type="link"
+              className="p-0 w-[200px] mt-10 sm:w-[120px] h-[80px] lg:w-[220px]"
+              href="#"
+            >
+              <img
+                src={image.Image2}
+                alt="Mobile App"
+                className="w-full h-full object-contain"
+              />
+            </Button>
+          </div>
+          {/* <div className=" ml-5  w-[250px]">
             <img
               src={image.Image1}
               alt="Mobile App"
@@ -47,7 +71,7 @@ const HowItWorks = forwardRef((props, ref) => (
               alt="Mobile App"
               className="w-[200px] mt-10 sm:w-[150px] h-[80px] lg:w-[220px]"
             />
-          </div>
+          </div> */}
         </div>
       </Col>
 

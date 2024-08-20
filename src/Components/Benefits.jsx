@@ -7,14 +7,20 @@ const { Content } = Layout;
 
 const Benefits = () => {
   return (
-    <Layout className="p-6 sm:p-8 lg:p-20 h-auto lg:h-[655px] bg-gradient-to-b from-[#FFFFFF] to-[#E2E8F0]">
+    <Layout className="p-6 sm:p-8 lg:p-20 h-auto lg:h-[710px] bg-gradient-to-b from-[#FFFFFF] to-[#E2E8F0]">
       <Content className="px-4 sm:px-6 lg:px-12">
         <Row gutter={[32, 32]} justify="center">
-          <Col xs={24} sm={24} md={12} lg={9} className="flex flex-col m-auto">
-            <h1 className="text-4xl mb-8 text-blue-500 font-semibold">
+          <Col
+            xs={24}
+            sm={24}
+            md={12}
+            lg={10}
+            className="flex  flex-col  m-auto "
+          >
+            <h1 className="text-4xl mb-8 pl-3 text-blue-500 font-semibold">
               Features & Benefits
             </h1>
-            <div>
+            <div className="pl-3">
               <h2 className="text-2xl text-gray-700 font-semibold">
                 1. Dashboard Access
               </h2>
@@ -35,16 +41,16 @@ const Benefits = () => {
                 Easy and secure fee collection for screening services.
               </p>
             </div>
+            <Button
+              className="border-[#1198FE] text-[#1198FE] mt-8 -ml-7 h-10 w-32 bg-transparent relative"
+              type="default"
+            >
+              Continue <ArrowDownOutlined />
+            </Button>
 
-            <div className="flex justify-start mt-12">
-              <Button
-                className="border-[#1198FE] text-[#1198FE] h-12 w-32 bg-transparent"
-                type="default"
-              >
-                Continue <ArrowDownOutlined />
-              </Button>
-            </div>
+            <div className=" bg-red  mt-12"></div>
           </Col>
+
           <Col xs={24} sm={24} md={12} lg={14} className="m-auto mt-7">
             <div className="text-center mt-8">
               <Button
@@ -62,7 +68,7 @@ const Benefits = () => {
               <img
                 src={image.MacBook}
                 alt="Mobile App"
-                className=" max-w-5xl h-auto sm:max-w-3xl lg:max-w-2xl"
+                className=" max-w-2xl h-auto sm:max-w-xs lg:max-w-2xl"
               />
             </div>
           </Col>

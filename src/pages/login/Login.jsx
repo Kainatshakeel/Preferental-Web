@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Button, Checkbox, Form, Input } from "antd";
-import { GoogleOutlined, AppleOutlined } from "@ant-design/icons";
+import { GoogleOutlined, AppleFilled } from "@ant-design/icons";
+//import AppleIcon from "@material-ui/icons/Apple";
 import { image } from "../../assets/image";
 
 const Login = () => {
@@ -98,8 +99,17 @@ const Login = () => {
                 </Button>
               </Form.Item>
 
-              <div className="text-center text-gray-500 my-4">
-                Or login with
+              <div className="text-center text-gray-500  flex flex-col-3 my-4">
+                {/* <p className=""> Or login with</p> */}
+                <hr
+                  className="m-auto"
+                  style={{ borderTop: "1px solid #d9d9d9", width: "96px" }}
+                />
+                or login with
+                <hr
+                  className="m-auto"
+                  style={{ borderTop: "1px solid #d9d9d9", width: "96px" }}
+                />{" "}
               </div>
 
               <div className="flex justify-center gap-4 mb-4">
@@ -112,7 +122,7 @@ const Login = () => {
                 </Button>
                 <Button
                   shape="round"
-                  icon={<AppleOutlined />}
+                  icon={<AppleFilled />}
                   className="w-full h-14"
                 >
                   Apple

@@ -5,16 +5,16 @@ import { ArrowDownOutlined } from "@ant-design/icons";
 
 const HowItWorks = () => {
   return (
-    <div className="bg-white w-full  h-auto lg:h-[610px] ">
+    <div className="bg-white w-auto  h-auto lg:h-[610px] ">
       <Row
         gutter={[16, 16]}
-        className="flex justify-center flex-wrap bg-blue-500 items-center   p-6 sm:p-8 lg:p-16 h-auto lg:h-[600px]"
+        className="flex justify-start flex-wrap bg-blue-500 items-center   p-6 sm:p-8 lg:p-16 h-auto lg:h-[600px]"
       >
         <Col
           xs={24}
           sm={24}
           lg={12}
-          className="flex flex-col items-center lg:items-center text-center lg:text-left"
+          className="flex flex-col items-center ml-1 lg:items-center text-center lg:text-left"
         >
           <div className="text-white mb-6 max-w-md">
             <h2
@@ -25,14 +25,15 @@ const HowItWorks = () => {
             </h2>
             <p className="text-base md:text-2xl">
               Simple Steps to Secure Tenant Screening for Reliable Property
+              Management
             </p>
           </div>
 
-          <div className="bg-transparent flex flex-col sm:w-[300px] lg:w-[550px] relative">
+          <div className="bg-transparent flex flex-col sm:w-[300px] lg:w-[570px] relative">
             <img src={image.Work} className="w-full " alt="Mobile App" />
             <Button
               type="default"
-              className="absolute text-white bg-transparent bottom-32 mx-24 transform -translate-x-1/2 m-4"
+              className="absolute text-white bg-transparent bottom-32 mx-14 transform -translate-x-1/2 m-4"
             >
               Continue <ArrowDownOutlined />
             </Button>
@@ -41,8 +42,8 @@ const HowItWorks = () => {
         <Col
           xs={24}
           sm={24}
-          lg={10}
-          className="text-white flex flex-col justify-center lg:items-start mb-24 lg:mt-0"
+          lg={8}
+          className="text-white  flex m-auto flex-col justify lg:items-start mb-24 lg:mt-0"
         >
           {[
             {
@@ -74,7 +75,7 @@ const HowItWorks = () => {
               <div className="flex items-baseline ">
                 <div className="flex items-start justify-start w-5 h-5 bg-[#FFF400] rounded-full "></div>
                 <h4
-                  className="text-2xl font-semibold ml-4"
+                  className="text-xl font-semibold ml-4"
                   style={{ color: "#FFF400" }}
                 >
                   Step {step}:
