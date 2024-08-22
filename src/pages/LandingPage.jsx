@@ -1,35 +1,40 @@
-import React, { useRef, forwardRef, useImperativeHandle } from "react";
+import React, { useState } from "react";
 import Page1 from "../Components/Page1";
+import Navbar from "../Components/Nav";
 import WorkComponent from "../Components/WorkComponent";
 import Benefits from "../Components/Benefits";
 import Section4 from "../Components/Section4";
 import Footer from "../layout/footer/Footer";
 
-const LandingPage = forwardRef((props, ref) => {
-  const workRef = useRef(null);
-  const benefitsRef = useRef(null);
+const LandingPage = () => {
+  //state to hold the refs
+  const [sectionRefs, setRefs] = useState({});
 
-  useImperativeHandle(ref, () => ({
-    scrollToSection: (section) => {
-      const refs = {
-        work: workRef,
-        benefits: benefitsRef,
-      };
-      refs[section]?.current?.scrollIntoView({ behavior: "smooth" });
-    },
-  }));
+  // const workRef = useRef(null);
+  // const benefitsRef = useRef(null);
+
+  // useImperativeHandle(ref, () => ({
+  //   scrollToSection: (section) => {
+  //     const refs = {
+  //       work: workRef,
+  //       benefits: benefitsRef,
+  //     };
+  //     refs[section]?.current?.scrollIntoView({ behavior: "smooth" });
+  //   },
+  // }));
 
   return (
-    <div className="flex flex-col">
+    <div className="flex flex-col bg-[#E2E8F0]">
+      <Navbar />
       <div>
         {" "}
         <Page1 />
       </div>
       <div>
-        <WorkComponent ref={workRef} />
+        <WorkComponent />
       </div>{" "}
       <div className="">
-        <Benefits ref={benefitsRef} />
+        <Benefits />
       </div>
       <div className="">
         <Section4 />
@@ -39,6 +44,6 @@ const LandingPage = forwardRef((props, ref) => {
       </div>
     </div>
   );
-});
+};
 
 export default LandingPage;

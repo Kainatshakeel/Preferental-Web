@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Button, Checkbox, Form, Input } from "antd";
 import { GoogleOutlined, AppleFilled } from "@ant-design/icons";
-//import AppleIcon from "@material-ui/icons/Apple";
+
 import { image } from "../../assets/image";
 
 const Login = () => {

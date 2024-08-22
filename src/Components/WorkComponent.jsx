@@ -1,4 +1,4 @@
-import React, { forwardref } from "react";
+import React from "react";
 import { Button, Row, Col } from "antd";
 import { image } from "../assets/image";
 import { ArrowDownOutlined } from "@ant-design/icons";
@@ -8,13 +8,13 @@ const HowItWorks = () => {
     <div className="bg-white w-auto  h-auto lg:h-[610px] ">
       <Row
         gutter={[16, 16]}
-        className="flex justify-start flex-wrap bg-blue-500 items-center   p-6 sm:p-8 lg:p-16 h-auto lg:h-[600px]"
+        className="flex-grow justify-start flex-wrap bg-blue-500 items-center   p-6 sm:p-8 lg:p-16 h-auto lg:h-[600px]"
       >
         <Col
           xs={24}
           sm={24}
           lg={12}
-          className="flex flex-col items-center ml-1 lg:items-center text-center lg:text-left"
+          className="flex flex-col  items-center ml-1 lg:items-center text-center lg:text-left"
         >
           <div className="text-white mb-6 max-w-md">
             <h2
@@ -29,11 +29,11 @@ const HowItWorks = () => {
             </p>
           </div>
 
-          <div className="bg-transparent flex flex-col sm:w-[300px] lg:w-[570px] relative">
+          <div className="bg-transparent flex flex-col sm:justify-center sm:w-[300px] lg:w-[570px] relative">
             <img src={image.Work} className="w-full " alt="Mobile App" />
             <Button
               type="default"
-              className="absolute text-white bg-transparent bottom-32 mx-14 transform -translate-x-1/2 m-4"
+              className="absolute text-white hidden md:block bg-transparent bottom-32 mx-14 transform -translate-x-1/2 m-4"
             >
               Continue <ArrowDownOutlined />
             </Button>
