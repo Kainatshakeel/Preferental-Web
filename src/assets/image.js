@@ -10,6 +10,10 @@ import QRcode from "./images/QRcode.png";
 import Tpnlogo from "./images/tpnlogo.png";
 import LogoBlue from "./images/LogoSolid.png";
 import LogoWhite from "./images/WhiteLogo.png";
+import facebook from "./images/facebook.png";
+import linkedin from "./images/linkedin.png";
+import instagram from "./images/instagram.png";
+import youtube from "./images/youtube.png";
 
 export const image = {
   Logo,
@@ -24,4 +28,8 @@ export const image = {
   Tpnlogo,
   LogoWhite,
   LogoBlue,
+  facebook,
+  linkedin,
+  instagram,
+  youtube,
 };

@@ -5,32 +5,35 @@ import { ArrowDownOutlined } from "@ant-design/icons";
 
 const HowItWorks = () => {
   return (
-    <div className="bg-white w-auto  h-auto lg:h-[610px] ">
+    <div className="bg-white w-full  h-full lg:h-[610px] ">
       <Row
-        gutter={[16, 16]}
-        className="flex-grow justify-start flex-wrap bg-blue-500 items-center   p-6 sm:p-8 lg:p-16 h-auto lg:h-[600px]"
+        gutter={[32, 32]}
+        className="flex-grow justify-center sm:justify-center bg-blue-500 items-center p-6 sm:p-4 lg:p-12 h-full w-auto lg:h-[600px]"
       >
         <Col
-          xs={24}
-          sm={24}
+          xs={22}
+          sm={22}
           lg={12}
-          className="flex flex-col  items-center ml-1 lg:items-center text-center lg:text-left"
+          className="flex flex-col  h-full items-center ml-3 lg:items-center text-center lg:text-left"
         >
           <div className="text-white mb-6 max-w-md">
             <h2
-              className="text-2xl md:text-3xl font-semibold mb-4"
+              className="text-2xl sm:text-5xl md:text-3xl mt-4 font-semibold mb-4"
               style={{ color: "#FFF400" }}
             >
               How It Works
             </h2>
-            <p className="text-base md:text-2xl">
+            <p className="text-base sm:text-4xl md:text-xl">
               Simple Steps to Secure Tenant Screening for Reliable Property
               Management
             </p>
           </div>
-
-          <div className="bg-transparent flex flex-col sm:justify-center sm:w-[300px] lg:w-[570px] relative">
-            <img src={image.Work} className="w-full " alt="Mobile App" />
+          <div className="flex flex-col justify-center sm:align-middle sm:mr-7 h-auto lg:w-[600px] relative">
+            <img
+              src={image.Work}
+              className="w-[95%] items-center"
+              alt="Mobile App"
+            />
             <Button
               type="default"
               className="absolute text-white hidden md:block bg-transparent bottom-32 mx-14 transform -translate-x-1/2 m-4"
@@ -39,11 +42,12 @@ const HowItWorks = () => {
             </Button>
           </div>
         </Col>
+
         <Col
           xs={24}
           sm={24}
-          lg={8}
-          className="text-white  flex m-auto flex-col justify lg:items-start mb-24 lg:mt-0"
+          lg={10}
+          className="text-white flex  mt-4 flex-col justify-center align-middle items-center lg:items-start lg:mt-0"
         >
           {[
             {
@@ -72,17 +76,22 @@ const HowItWorks = () => {
             },
           ].map(({ step, title, description }) => (
             <div>
-              <div className="flex items-baseline ">
-                <div className="flex items-start justify-start w-5 h-5 bg-[#FFF400] rounded-full "></div>
-                <h4
-                  className="text-xl font-semibold ml-4"
-                  style={{ color: "#FFF400" }}
-                >
-                  Step {step}:
-                </h4>
-                <h4 className="text-xl font-semibold ml-2">{title}</h4>
+              <div className="flex items-start w-[100%]  ">
+                {/* <div className="flex items-start justify-start w-10 h-4 sm:w-6 sm:h-5 bg-[#FFF400] rounded-full "></div> */}
+                <div className="flex items-start justify-start  w-6 h-6  bg-[#FFF400] rounded-xl "></div>
+                <div className="flex ">
+                  <h4
+                    className="text-xl text-md xs: w-auto font-semibold ml-2"
+                    style={{ color: "#FFF400" }}
+                  >
+                    Step {step}:
+                  </h4>
+                  <h4 className="text-lg w-auto lg:text-xl items-start font-semibold ">
+                    {title}
+                  </h4>
+                </div>
               </div>
-              <p className="text-lg ml-8 mb-3">{description}</p>
+              <p className="text-lg  w-[93%] mx-8 mb-3">{description}</p>
             </div>
           ))}
         </Col>

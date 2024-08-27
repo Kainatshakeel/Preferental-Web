@@ -1,72 +1,5 @@
-// import React, { useRef } from "react";
-// import { Layout, Button, Image } from "antd";
-// import { Link } from "react-router-dom";
-// import { image } from "../assets/image";
-
-// const { Header } = Layout;
-
-// const Navbar = () => {
-//   // // defining references for each section
-//   // const workRef = useRef(null);
-//   // const benefitsRef = useRef(null);
-//   // const WorkRef = useRef(null);
-
-//   // // passing ref and scrolling function
-//   // onScroll({ workRef, benefitsRef });
-
-//   return (
-//     <Header className="bg-transparent sticky top-0 z-50  ">
-//       <div className="flex items-center justify-between">
-//         <div className="logo">
-//           <Image width={280} src={image.Logo} alt="Logo" />
-//         </div>
-//         <div className="hidden md:flex items-center text-lg font-semibold  justify-end space-x-16">
-//           <Link
-//             onClick={() =>
-//               workRef.current?.scrollIntoView({ behavior: "smooth" })
-//             }
-//             // to="/work"
-//             //className="text-lg"
-//           >
-//             How it works
-//           </Link>
-//           <Link
-//             onClick={() =>
-//               benefitsRef.current?.scrollIntoView({ behavior: "smooth" })
-//             }
-//             //to="/benefits"
-//             //className=" text-lg"
-//           >
-//             Benefits
-//           </Link>
-//           <Link
-//           //to="/faqs"
-//           // className=" text-lg"
-//           >
-//             FAQs
-//           </Link>
-//           <Link
-//             to="/login"
-//             //className="text-lg"
-//           >
-//             Login
-//           </Link>
-//           <Button
-//             className="bg-gradient-to-r text-lg from-[#2BBDF2] to-[#1988FE] text-white px-4 py-6 rounded-md"
-//             type="primary"
-//           >
-//             Start Screening
-//           </Button>
-//         </div>
-//       </div>
-//     </Header>
-//   );
-// };
-
-// export default Navbar;
-
 import React, { useState } from "react";
-import { Layout, Button, Image, Drawer } from "antd";
+import { Layout, Button, Drawer } from "antd";
 import { Link } from "react-router-dom";
 import { MenuOutlined } from "@ant-design/icons";
 import { image } from "../assets/image";
@@ -85,15 +18,15 @@ const Navbar = () => {
   };
 
   return (
-    <Header className="bg-transparent sticky top-0 z-50">
+    <Header className="bg-white sm:bg-transparent items-center h-16 sm:mt-6 z-50">
       <div className="flex items-center justify-between">
         <div className="logo">
-          <Image width={150} src={image.Logo} alt="Logo" />
+          <img width={"70%"} className="h-[80%] " src={image.Logo} alt="Logo" />
         </div>
         <div className="md:hidden">
           <MenuOutlined className="text-2xl" onClick={showDrawer} />
         </div>
-        <div className="hidden md:flex items-center text-lg font-semibold justify-end space-x-8">
+        <div className="hidden md:flex items-center text-lg font-semibold  space-x-20">
           <Link
             onClick={() =>
               workRef.current?.scrollIntoView({ behavior: "smooth" })
@@ -111,7 +44,7 @@ const Navbar = () => {
           <Link>FAQs</Link>
           <Link to="/login">Login</Link>
           <Button
-            className="bg-gradient-to-r text-lg from-[#2BBDF2] to-[#1988FE] text-white px-4 py-2 rounded-md"
+            className="bg-gradient-to-r from-[#2BBDF2] to-[#1988FE] text-lg  text-white px-4 py-2 h-12 rounded-md"
             type="primary"
           >
             Start Screening
@@ -119,42 +52,38 @@ const Navbar = () => {
         </div>
       </div>
       <Drawer
-        title="Menu"
-        placement="right"
+        placement="left"
         onClose={onClose}
         visible={visible}
+        width="100%"
+        bodyStyle={{ padding: 0 }}
       >
-        <Link
-          onClick={() => {
-            workRef.current?.scrollIntoView({ behavior: "smooth" });
-            onClose();
-          }}
-          className="block py-2"
-        >
-          How it works
-        </Link>
-        <Link
-          onClick={() => {
-            benefitsRef.current?.scrollIntoView({ behavior: "smooth" });
-            onClose();
-          }}
-          className="block py-2"
-        >
-          Benefits
-        </Link>
-        <Link onClick={onClose} className="block py-2">
-          FAQs
-        </Link>
-        <Link to="/login" onClick={onClose} className="block py-2">
-          Login
-        </Link>
-        <Button
-          className="bg-gradient-to-r text-lg from-[#2BBDF2] to-[#1988FE] text-white px-4 py-2 mt-4 w-full rounded-md"
-          type="primary"
-          onClick={onClose}
-        >
-          Start Screening
-        </Button>
+        <div className="w-auto text-white bg-gradient-to-b from-blue-400 to-blue-600 h-full flex flex-col justify-center items-center space-y-6">
+          <Link
+            onClick={() => {
+              workRef.current?.scrollIntoView({ behavior: "smooth" });
+              onClose();
+            }}
+            className="text-2xl"
+          >
+            How it works
+          </Link>
+          <Link
+            onClick={() => {
+              benefitsRef.current?.scrollIntoView({ behavior: "smooth" });
+              onClose();
+            }}
+            className="text-2xl"
+          >
+            Benefits
+          </Link>
+          <Link onClick={onClose} className="text-2xl">
+            FAQs
+          </Link>
+          <Link to="/login" onClick={onClose} className="text-2xl">
+            Login
+          </Link>
+        </div>
       </Drawer>
     </Header>
   );

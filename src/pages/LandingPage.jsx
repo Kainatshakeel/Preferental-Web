@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import Page1 from "../Components/Page1";
-import Navbar from "../Components/Nav";
+
 import WorkComponent from "../Components/WorkComponent";
 import Benefits from "../Components/Benefits";
 import Section4 from "../Components/Section4";
@@ -25,9 +25,7 @@ const LandingPage = () => {
 
   return (
     <div className="flex flex-col bg-[#E2E8F0]">
-      <Navbar />
-      <div>
-        {" "}
+      <div className="">
         <Page1 />
       </div>
       <div>
