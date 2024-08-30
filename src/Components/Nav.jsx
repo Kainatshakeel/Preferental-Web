@@ -18,29 +18,17 @@ const Navbar = () => {
   };
 
   return (
-    <Header className="bg-white sm:bg-transparent items-center h-16 sm:mt-6 z-50">
+    <Header className="bg-white sm:bg-transparent items-center h-16 mx-4 rounded-md mb-5 md:static sticky top-3 sm:p-6 z-10">
       <div className="flex items-center justify-between">
         <div className="logo">
           <img width={"70%"} className="h-[80%] " src={image.Logo} alt="Logo" />
         </div>
-        <div className="md:hidden">
-          <MenuOutlined className="text-2xl" onClick={showDrawer} />
+        <div className="md:hidden ">
+          <MenuOutlined className="" onClick={showDrawer} />
         </div>
         <div className="hidden md:flex items-center text-lg font-semibold  space-x-20">
-          <Link
-            onClick={() =>
-              workRef.current?.scrollIntoView({ behavior: "smooth" })
-            }
-          >
-            How it works
-          </Link>
-          <Link
-            onClick={() =>
-              benefitsRef.current?.scrollIntoView({ behavior: "smooth" })
-            }
-          >
-            Benefits
-          </Link>
+          <Link to="/work">How it works</Link>
+          <Link to="/benefits">Benefits</Link>
           <Link>FAQs</Link>
           <Link to="/login">Login</Link>
           <Button

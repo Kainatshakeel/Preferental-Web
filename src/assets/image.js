@@ -1,10 +1,12 @@
 import Logo from "./images/PreferentalLogo.png";
 import Page from "./images/coupleOfPhone.png";
-import Work from "./images/PhoneMockup1.png";
+import Work from "./images/PhoneMockup 1.png";
 import MacBook from "./images/MacbookLaptop.png";
 import PhoneMockup from "./images/PhoneMockup.png";
-import Image1 from "./images/image 1.png";
-import Image2 from "./images/image 2.png";
+import Screen from "./images/Macbook Laptop Screen.png";
+
+import Image1 from "./images/Image1.png";
+import Image2 from "./images/Image2.png";
 import Payfast from "./images/Payfast.png";
 import QRcode from "./images/QRcode.png";
 import Tpnlogo from "./images/tpnlogo.png";
@@ -21,6 +23,7 @@ export const image = {
   Work,
   MacBook,
   PhoneMockup,
+  Screen,
   Image1,
   Image2,
   Payfast,
