@@ -16,7 +16,7 @@ const HowItWorks = ({ benefitsRef }) => {
       <Content className="flex justify-center  py-10">
         <div className="flex flex-col lg:flex-row w-full  lg:max-w-[90%] space-y-8 lg:space-y-0 lg:space-x-4">
           <div className="lg:w-[60%]  space-y-8">
-            <div className="text-white w-[100%] text-center lg:text-start flex-col justify-center  sm:ml-9 mb-6 max-w-lg">
+            <div className="text-white w-[100%] text-center lg:text-start flex-col justify-center sm:ml-9 mb-6 max-w-lg">
               <h2
                 className="text-3xl  md:text-3xl  lg:text-4xl xl:text-4xl mt-4 font-semibold mb-4"
                 style={{ color: "#FFF400" }}
@@ -31,7 +31,7 @@ const HowItWorks = ({ benefitsRef }) => {
             <div className="flex flex-col  justify-center lg:ml-14  sm:w-[55vw] md:w-[50vw]  lg:w-[36vw]  ">
               <img
                 src={image.Work}
-                className="lg:h-[82vh] relative 2xl:h-[83vh] xl:h-[82vh]  mb-10 sm:h-[60vh] md:h-[60vh]  object-contain "
+                className="lg:h-[85vh] relative 2xl:h-[85vh] xl:h-[86vh]   sm:h-[60vh] md:h-[60vh]  object-contain "
                 alt="Mobile App"
               />
               <Button

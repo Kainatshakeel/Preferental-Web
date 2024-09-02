@@ -40,22 +40,24 @@ const AppFooter = forwardRef((props, ref) => (
     <hr className=" border-gray-300 w-full lg:hidden md:hidden  sm:my-6 md:my-8 lg:my-0" />
 
     <div className="bg-gradient-to-b from-[#F3F6F9] to-[#E2E8F0]">
-      <Col xs={24} md={10} lg={10} className="flex justify-center pt-8">
-        <img
-          src={image.LogoBlue}
-          alt="Preferental"
-          className="w-[200px] sm:w-[180px] md:w-[260px] lg:w-[270px] h-[50px] sm:h-[70px] md:h-[70px] lg:h-[70px]"
-        />
-      </Col>
-      <Row className="md:px-8 sm:mt-5 lg:mt-24 sm:items-center m-auto">
+      <Row className="px-6">
+        <Col xs={24} md={10} lg={10} className="flex px-32 pt-8">
+          <img
+            src={image.LogoBlue}
+            alt="Preferental"
+            className="w-[200px] sm:w-[180px] md:w-[260px] lg:w-[270px] h-[50px] sm:h-[70px] md:h-[70px] lg:h-[70px]"
+          />
+        </Col>
+      </Row>
+      <Row className="px-6 sm:mt-5 lg:mt-24 sm:items-center ">
         <Col
           xs={24}
           sm={24}
           md={12}
-          lg={10}
-          className="flex flex-col sm:flex-row mt-8 lg:ml-10  justify-center sm:items-center"
+          lg={12}
+          className="flex flex-col px-32 sm:flex-row mt-8  sm:items-center"
         >
-          <ul className="flex flex-col sm:flex-row justify-center items-center sm:text-center text-xl text-[#555555] sm:text-2xl md:text-sm font-semibold space-y-8 sm:space-y-0 sm:space-x-8 md:space-x-16">
+          <ul className="flex flex-col sm:flex-row justify-center items-center sm:text-center text-xl text-[#555555] sm:text-2xl md:text-sm font-semibold space-y-8 sm:space-y-0 sm:space-x-8 md:space-x-14">
             <li>
               <a href="#how-itworks">How it works</a>
             </li>
@@ -75,9 +77,11 @@ const AppFooter = forwardRef((props, ref) => (
           xs={24}
           sm={24}
           md={12}
-          lg={12}
+          lg={10}
           className="flex  md:justify-end  justify-center mt-8 md:mt-0"
         >
+          {/* //className="flex md:justify-end justify-center mt-8 md:mt-0"
+          className="flex justify-center space-x-5 mb-3"  */}
           <div className="flex  justify-center space-x-5  mb-3 ">
             <a
               href="https://www.facebook.com"
@@ -148,14 +152,15 @@ const AppFooter = forwardRef((props, ref) => (
       </Row>
 
       <hr style={{ borderTop: "1px solid #d9d9d9", marginTop: "4px" }} />
-      <Row className="px-10 py-5 h-32 flex justify-center ">
+      <Row className="px-6 py-5 h-32  flex ">
         <Col
           xs={24}
           md={12}
           lg={10}
-          className="flex justify-center  sm:ml-0  w-auto md:justify-center lg:justify-start "
+          xl={12}
+          className="flex lg:px-32 md:justify-center justify-center  lg:justify-start "
         >
-          <p className="text-slate-400 ml-5 lg:ml-12 md:space-x-3">
+          <p className="text-slate-400 md:space-x-3">
             <a href="#terms">Terms & Conditions</a>
             <span className="mx-2">|</span>
             <a href="#privacy">Privacy Policy</a>
@@ -169,7 +174,8 @@ const AppFooter = forwardRef((props, ref) => (
           sm={24}
           md={20}
           lg={12}
-          className="flex justify-center md:justify-center lg:justify-end"
+          xl={10}
+          className="flex justify-center  md:justify-center lg:justify-end"
         >
           <p className="text-slate-400 -mt-7  lg:mt-0 sm:-mt-7 xs:-mt-7 md:-mt-7">
             2024 © Preferental Technologies (Pty) Ltd.

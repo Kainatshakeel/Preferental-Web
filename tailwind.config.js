@@ -4,7 +4,7 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        plus: ['"Plus Jakarta Sans"', "sans-serif"],
+        lato: ["Lato", "sans-serif"],
       },
       colors: {
         primary: "#5F30E2",

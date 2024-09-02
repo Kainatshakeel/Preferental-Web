@@ -79,7 +79,7 @@ const Page1 = () => {
       <Content className="flex justify-center items-center lg:px-10 sm:px-2 xs:px-3">
         <div className="flex flex-col-reverse lg:flex-row  w-full lg:max-w-[90%] space-y-8 lg:space-y-0 lg:space-x-8">
           <div className="lg:w-[60%] space-y-4 flex flex-col lg:text-start  text-center sm:text-center xs:text-center justify-center md:w-[100%]  sm:w-[100%]  xl:w-[65%] 2xl:w-[60%]  ">
-            <h1 className="text-[#1988FE] font-semibold drop-shadow-2xl lg:w-[35vw]  xl:w-[35vw] 2xl:w-[25vw] text-3xl sm:text-4xl lg:text-5xl">
+            <h1 className="text-[#1988FE] font-semibold font-lato drop-shadow-2xl lg:w-[35vw]  xl:w-[35vw] 2xl:w-[25vw] text-3xl sm:text-4xl lg:text-5xl">
               Revolutionize your tenant screening
             </h1>
             <Paragraph className="text-[#555555] lg:w-[40vw] xl:w-[35vw]  2xl:w-[28vw] font-semibold text-lg sm:text-xl lg:text-2xl">
