@@ -1,14 +1,6 @@
 import React, { forwardRef } from "react";
 import { Row, Col, Button } from "antd";
-import { CIcon } from "@coreui/icons-react";
-import { cilShieldAlt } from "@coreui/icons";
 import { image } from "../../assets/image";
-import {
-  FacebookOutlined,
-  LinkedinOutlined,
-  InstagramOutlined,
-  YoutubeOutlined,
-} from "@ant-design/icons";
 
 const AppFooter = forwardRef((props, ref) => (
   <section ref={ref}>

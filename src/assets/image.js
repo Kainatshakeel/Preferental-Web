@@ -3,7 +3,7 @@ import Page from "./images/coupleOfPhone.png";
 import Work from "./images/PhoneMockup 1.png";
 import MacBook from "./images/MacbookLaptop.png";
 import PhoneMockup from "./images/PhoneMockup.png";
-import Screen from "./images/Macbook Laptop Screen.png";
+import Screen from "./images/MacbookLaptop.png";
 
 import Image1 from "./images/Image1.png";
 import Image2 from "./images/Image2.png";

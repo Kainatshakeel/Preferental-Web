@@ -26,7 +26,7 @@ const Navbar = () => {
         <div className="md:hidden ">
           <MenuOutlined className="" onClick={showDrawer} />
         </div>
-        <div className="hidden md:flex items-center text-lg font-semibold  space-x-20">
+        <div className="hidden md:flex items-center text-md font-semibold  space-x-20">
           <Link to="/work">How it works</Link>
           <Link to="/benefits">Benefits</Link>
           <Link>FAQs</Link>
