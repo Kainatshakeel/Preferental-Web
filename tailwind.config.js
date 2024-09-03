@@ -14,6 +14,12 @@ export default {
         green: "#00BD37",
         white: "#FFFFFF",
       },
+      screens: {
+        "h-sm": { raw: "(min-height: 569px)" },
+        "h-md": { raw: "(min-height: 758px)" },
+        "h-lg": { raw: "(min-height: 1100px)" },
+        "3xl": "1700px",
+      },
     },
   },
   plugins: [],

@@ -16,7 +16,7 @@ const LandingPage = () => {
         <Page1 />
       </div>
       <div>
-        <WorkComponent benefitsRef={benefitsRef} />
+        <WorkComponent benefitsRef={benefitsRef} showContinueButton={true} />
       </div>{" "}
       <div ref={benefitsRef}>
         {" "}

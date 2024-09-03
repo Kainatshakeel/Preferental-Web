@@ -18,7 +18,7 @@ const Navbar = () => {
   };
 
   return (
-    <Header className="bg-white sm:bg-transparent items-center h-16 mx-4 rounded-md mb-5 md:static sticky top-3 sm:p-6 z-10">
+    <Header className="bg-white sm:bg-transparent items-start h-20 mx-4 rounded-md mb-5 md:static sticky top-3 sm:p-6 z-10">
       <div className="flex items-center justify-between">
         <div className="logo">
           <img width={"70%"} className="h-[80%] " src={image.Logo} alt="Logo" />
@@ -26,8 +26,8 @@ const Navbar = () => {
         <div className="md:hidden ">
           <MenuOutlined className="" onClick={showDrawer} />
         </div>
-        <div className="hidden md:flex items-center text-md font-semibold  space-x-20">
-          <Link to="/work">How it works</Link>
+        <div className="hidden md:flex  items-start text-md font-semibold  space-x-20">
+          <Link to="/how-it-works">How it works</Link>
           <Link to="/benefits">Benefits</Link>
           <Link>FAQs</Link>
           <Link to="/login">Login</Link>
@@ -45,6 +45,7 @@ const Navbar = () => {
         visible={visible}
         width="100%"
         bodyStyle={{ padding: 0 }}
+        className="bg-[#60a5fa]"
       >
         <div className="w-auto text-white bg-gradient-to-b from-blue-400 to-blue-600 h-full flex flex-col justify-center items-center space-y-6">
           <Link

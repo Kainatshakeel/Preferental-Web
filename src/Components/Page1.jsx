@@ -77,20 +77,20 @@ const Page1 = () => {
   return (
     <Layout className="max-w-full p-6 h-full lg:h-screen bg-gradient-to-b from-[#E2E8F0] to-[#FFFFFF]">
       <Content className="flex justify-center items-center lg:px-10 sm:px-2 xs:px-3">
-        <div className="flex flex-col-reverse lg:flex-row  w-full lg:max-w-[90%] space-y-8 lg:space-y-0 lg:space-x-8">
+        <div className="flex flex-col-reverse font-lato lg:flex-row  w-full lg:max-w-[90%] space-y-8 lg:space-y-0 lg:space-x-8">
           <div className="lg:w-[60%] space-y-4 flex flex-col lg:text-start  text-center sm:text-center xs:text-center justify-center md:w-[100%]  sm:w-[100%]  xl:w-[65%] 2xl:w-[60%]  ">
-            <h1 className="text-[#1988FE] font-semibold font-lato drop-shadow-2xl lg:w-[35vw]  xl:w-[35vw] 2xl:w-[25vw] text-3xl sm:text-4xl lg:text-5xl">
-              Revolutionize your tenant screening
+            <h1 className="text-[#1988FE] font-semibold  drop-shadow-2xl lg:w-[35vw]  xl:w-[35vw] 2xl:w-[25vw] text-3xl sm:text-4xl lg:text-5xl">
+              Revolutionise your tenant screening
             </h1>
-            <Paragraph className="text-[#555555] lg:w-[40vw] xl:w-[35vw]  2xl:w-[28vw] font-semibold text-lg sm:text-xl lg:text-2xl">
+            <Paragraph className="text-[#555555] font-lato lg:w-[40vw] xl:w-[35vw]  2xl:w-[28vw] font-semibold text-lg sm:text-xl lg:text-2xl">
               Accurate, Comprehensive Tenant Screening for Secure Property
               Management at just R249 per screening.
             </Paragraph>
 
-            <div className="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-4">
+            <div className="flex  flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-4">
               <Button
                 type="primary"
-                className="bg-gradient-to-r from-[#2BBDF2] to-[#1988FE] text-white text-lg px-4 py-2 rounded-lg w-full lg:h-14 h-16"
+                className="bg-gradient-to-r from-[#2BBDF2] to-[#1988FE] font-lato text-white text-lg px-4 py-2 rounded-lg w-full lg:h-14 h-16"
                 size="large"
               >
                 Start Screening Now
@@ -100,7 +100,7 @@ const Page1 = () => {
               </Button>
               <Button
                 type="default"
-                className="border-none bg-[#E8E9F1] text-black font-semibold text-lg px-4 py-2 rounded-lg w-full lg:h-14 h-16"
+                className="border-none bg-[#E8E9F1] font-lato text-black font-semibold text-lg px-4 py-2 rounded-lg w-full lg:h-14 h-16"
                 size="large"
               >
                 Download our App

@@ -28,7 +28,7 @@ const router = createBrowserRouter([
   },
 
   {
-    path: "/work",
+    path: "/how-it-works",
     element: <WorkComponent />,
   },
   {

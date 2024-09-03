@@ -15,7 +15,7 @@ const Benefits = ({ section4Ref }) => {
   return (
     <Layout className="p-6 sm:p-2  h-full lg:h-screen sm:h-full  w-full  bg-gradient-to-b from-[#FFFFFF] to-[#E2E8F0]">
       <Content className="flex justify-center items-center lg:px-14">
-        <div className="flex flex-col  lg:flex-row items-center w-full lg:max-w-[90%] space-y-8 lg:space-y-0 lg:space-x-5">
+        <div className="flex flex-col font-lato lg:flex-row items-center w-full lg:max-w-[90%] space-y-8 lg:space-y-0 lg:space-x-5">
           <div className="lg:w-[40%] space-y-6">
             <h1 className="text-[#1988FE]  lg:text-start  text-center sm:text-center xs:text-center font-semibold text-3xl sm:text-4xl lg:text-5xl">
               Features & Benefits
@@ -33,7 +33,7 @@ const Benefits = ({ section4Ref }) => {
                 <h2 className="text-2xl text-gray-700 font-semibold">
                   2. Start Screening
                 </h2>
-                <p className="text-xl ml-5 text-gray-600">
+                <p className="text-xl ml-9 text-gray-600">
                   Comprehensive background, financial stability, and rental
                   history check.
                 </p>
@@ -42,7 +42,7 @@ const Benefits = ({ section4Ref }) => {
                 <h2 className="text-2xl text-gray-700 font-semibold">
                   3. Secure Payment Gateway
                 </h2>
-                <p className="text-xl ml-5 text-gray-600">
+                <p className="text-xl ml-9 text-gray-600">
                   Easy and secure fee collection for screening services.
                 </p>
               </div>
