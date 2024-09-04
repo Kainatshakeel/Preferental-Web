@@ -45,7 +45,7 @@ const AppFooter = forwardRef((props, ref) => (
           xs={24}
           md={10}
           lg={10}
-          className="flex justify-center sm:px-0 xs:px-0 md:px-24 lg:px-32 xl:px-32 2xl:px-32 sm:items-center pt-8"
+          className="flex justify-center lg:justify-start sm:px-0 xs:px-0 md:px-24 lg:px-32 xl:px-32 2xl:px-32 sm:items-center pt-8"
         >
           <img
             src={image.LogoBlue}
