@@ -41,15 +41,15 @@ const AppFooter = forwardRef((props, ref) => (
 
     <div className="bg-gradient-to-b from-[#FFFFFF] to-[#E2E8F0]">
       <Row className="px-6 py-2">
-        <Col xs={24} md={10} lg={10} className="flex px-32 pt-8">
+        <Col xs={24} md={10} lg={10} className="flex px-32  pt-8">
           <img
             src={image.LogoBlue}
             alt="Preferental"
-            className="w-[200px] sm:w-[180px] md:w-[260px] lg:w-[270px] h-auto"
+            className="w-[200px] sm:w-[180px] md:w-[260px] lg:w-[270px] h-full"
           />
         </Col>
       </Row>
-      <Row className="px-2 sm:mt-5 lg:mt-16 sm:items-center ">
+      <Row className="px-6 sm:mt-5 lg:mt-16 sm:items-center ">
         <Col
           xs={24}
           sm={24}
