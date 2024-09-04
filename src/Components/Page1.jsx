@@ -75,7 +75,7 @@ const { Paragraph } = Typography;
 
 const Page1 = () => {
   return (
-    <Layout className="max-w-full p-6 h-full lg:h-screen bg-gradient-to-b from-[#E2E8F0] to-[#FFFFFF]">
+    <Layout className="max-w-full min-w-screen p-6 h-full lg:h-screen bg-gradient-to-b from-[#E2E8F0] to-[#FFFFFF]">
       <Content className="flex justify-center items-center lg:px-10 sm:px-2 xs:px-3">
         <div className="flex flex-col-reverse font-lato lg:flex-row  w-full lg:max-w-[90%] space-y-8 lg:space-y-0 lg:space-x-8">
           <div className="lg:w-[60%] space-y-4 flex flex-col lg:text-start  text-center sm:text-center xs:text-center justify-center md:w-[100%]  sm:w-[100%]  xl:w-[65%] 2xl:w-[60%]  ">

@@ -64,7 +64,7 @@ const HowItWorks = () => {
               <img
                 src={image.PhoneMockup}
                 alt="Mobile App"
-                className="h-full mt-10 "
+                className="h-auto mt-10 "
               />{" "}
             </div>
           </div>

@@ -20,29 +20,29 @@ const Benefits = ({ section4Ref }) => {
             <h1 className="text-[#1988FE]  lg:text-start  text-center sm:text-center xs:text-center font-semibold text-3xl sm:text-4xl lg:text-5xl">
               Features & Benefits
             </h1>
-            <div className="space-y-6  w-72 text-start items-center">
-              <div className=" w-96">
+            <div className="space-y-6  w-72 sm:w-60 text-start items-center">
+              <div className=" w-full lg:w-96  ">
                 <h2 className="text-2xl text-gray-700 font-semibold">
                   1. Dashboard Access
                 </h2>
-                <p className="text-xl ml-9 text-gray-600">
+                <p className="text-xl lg:ml-9 text-gray-600">
                   Centralized hub for initiating and managing tenant screenings.
                 </p>
               </div>
-              <div className="w-96">
+              <div className="w-full lg:w-96">
                 <h2 className="text-2xl text-gray-700 font-semibold">
                   2. Start Screening
                 </h2>
-                <p className="text-xl ml-9 text-gray-600">
+                <p className="text-xl lg:ml-9 text-gray-600">
                   Comprehensive background, financial stability, and rental
                   history check.
                 </p>
               </div>
-              <div className=" w-80">
+              <div className=" w-full lg:w-96">
                 <h2 className="text-2xl text-gray-700 font-semibold">
                   3. Secure Payment Gateway
                 </h2>
-                <p className="text-xl ml-9 text-gray-600">
+                <p className="text-xl lg:ml-9 text-gray-600">
                   Easy and secure fee collection for screening services.
                 </p>
               </div>
