@@ -40,12 +40,12 @@ const AppFooter = forwardRef((props, ref) => (
     <hr className=" border-gray-300 w-full lg:hidden md:hidden  sm:my-6 md:my-8 lg:my-0" />
 
     <div className="bg-gradient-to-b from-[#FFFFFF] to-[#E2E8F0]">
-      <Row className="px-6 sm:items-center py-2">
+      <Row className="px-6 py-2">
         <Col
           xs={24}
           md={10}
           lg={10}
-          className="flex sm:px-0 justify-center lg:justify-start xs:px-0 sm:items-center md:px-24 lg:px-32 xl:px-32 2xl:px-32 pt-8"
+          className="flex justify-center sm:px-0 xs:px-0 md:px-24 lg:px-32 xl:px-32 2xl:px-32 sm:items-center pt-8"
         >
           <img
             src={image.LogoBlue}
