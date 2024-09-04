@@ -49,13 +49,13 @@ const AppFooter = forwardRef((props, ref) => (
           />
         </Col>
       </Row>
-      <Row className="px-6 sm:mt-5 lg:mt-16 sm:items-center ">
+      <Row className="px-2 sm:mt-5 lg:mt-16 sm:items-center ">
         <Col
           xs={24}
           sm={24}
-          md={12}
+          md={15}
           lg={12}
-          className="flex flex-col w-auto px-32 sm:flex-row mt-8 sm:items-center"
+          className="flex flex-col w-auto sm:px-0 xs:px-0 md:px-24 lg:px-32 xl:px-32 2xl:px-32 sm:flex-row mt-8  sm:items-center"
         >
           <ul className="flex flex-col font-lato sm:flex-row justify-center items-center sm:text-center text-xl text-[#555555] sm:text-2xl md:text-sm font-semibold space-y-8 sm:space-y-0 sm:space-x-8 md:space-x-14">
             <li>
@@ -96,6 +96,7 @@ const AppFooter = forwardRef((props, ref) => (
                     src={image.facebook}
                     alt="Facebook"
                     className="w-8 h-8"
+                    
                   />
                 }
               />
@@ -130,6 +131,7 @@ const AppFooter = forwardRef((props, ref) => (
                     src={image.instagram}
                     alt="Instagram"
                     className="w-8 h-8"
+                    
                   />
                 }
               />

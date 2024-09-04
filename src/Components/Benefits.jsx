@@ -17,11 +17,11 @@ const Benefits = ({ section4Ref }) => {
       <Content className="flex justify-center items-center lg:px-14">
         <div className="flex flex-col font-lato lg:flex-row items-center w-full lg:max-w-[90%] space-y-8 lg:space-y-0 lg:space-x-5">
           <div className="lg:w-[40%] space-y-6">
-            <h1 className="text-[#1988FE]  lg:text-start  text-center sm:text-center xs:text-center font-semibold text-3xl sm:text-4xl lg:text-5xl">
+            <h1 className="text-[#1988FE]  lg:text-start  text-center sm:text-center xs:text-center font-semibold text-4xl sm:text-4xl md:text-3xl xs:text-4xl lg:text-4xl">
               Features & Benefits
             </h1>
-            <div className="space-y-6  w-72 sm:w-60 text-start items-center">
-              <div className=" w-full lg:w-96  ">
+            <div className="space-y-6 w-80 sm:w-60 text-start items-center">
+              <div className=" w-full md:w-72 lg:w-96  ">
                 <h2 className="text-2xl text-gray-700 font-semibold">
                   1. Dashboard Access
                 </h2>
@@ -29,7 +29,7 @@ const Benefits = ({ section4Ref }) => {
                   Centralized hub for initiating and managing tenant screenings.
                 </p>
               </div>
-              <div className="w-full lg:w-96">
+              <div className="w-full md:w-72 sm:w-48 lg:w-96">
                 <h2 className="text-2xl text-gray-700 font-semibold">
                   2. Start Screening
                 </h2>
@@ -38,7 +38,7 @@ const Benefits = ({ section4Ref }) => {
                   history check.
                 </p>
               </div>
-              <div className=" w-full lg:w-96">
+              <div className=" w-full md:w-72 lg:w-96">
                 <h2 className="text-2xl text-gray-700 font-semibold">
                   3. Secure Payment Gateway
                 </h2>

@@ -178,7 +178,7 @@ const Works = ({ benefitsRef, showContinueButton = true }) => {
                   "Get a detailed report with credit scores, employment verification, and rental history to make informed decisions.",
               },
             ].map(({ step, title, description }) => (
-              <div className="2xl:mb-10 " key={step}>
+              <div className="2xl:mb-1 " key={step}>
                 <div className="flex items-start w-[100%]  ">
                   <div className="flex justify-start mt-1 w-5 h-5 xl:w-6 xl:h-6 bg-[#FFF400] rounded-xl "></div>
                   <div className="flex ml-2 ">
@@ -193,7 +193,7 @@ const Works = ({ benefitsRef, showContinueButton = true }) => {
                     </h4>
                   </div>
                 </div>
-                <p className="text-xl lg:text-xl 2xl:text-2xl  lg:mx-10 2xl:w-[23vw] xl:w-[27vw]  mb-3">
+                <p className="text-xl lg:text-xl 2xl:text-2xl  lg:mx-10 2xl:w-[28vw] xl:w-[27vw]  mb-3">
                   {description}
                 </p>
               </div>
