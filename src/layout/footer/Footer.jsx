@@ -41,11 +41,16 @@ const AppFooter = forwardRef((props, ref) => (
 
     <div className="bg-gradient-to-b from-[#FFFFFF] to-[#E2E8F0]">
       <Row className="px-6 py-2">
-        <Col xs={24} md={10} lg={10} className="flex justify-center lg:justify-start sm:px-0 xs:px-0 md:px-24 lg:px-32 xl:px-32 2xl:px-32 sm:items-center pt-8">
+        <Col
+          xs={24}
+          md={10}
+          lg={10}
+          className="flex justify-center sm:px-0 xs:px-0 md:px-24 lg:px-32 xl:px-32 2xl:px-32 sm:items-center pt-8"
+        >
           <img
             src={image.LogoBlue}
             alt="Preferental"
-            className="w-[200px] sm:w-[180px] md:w-[260px] lg:w-[270px] h-full"
+            className="w-[270px] sm:w-[270px] md:w-[260px] lg:w-[270px] h-auto"
           />
         </Col>
       </Row>
@@ -96,7 +101,6 @@ const AppFooter = forwardRef((props, ref) => (
                     src={image.facebook}
                     alt="Facebook"
                     className="w-8 h-8"
-                    
                   />
                 }
               />
@@ -131,7 +135,6 @@ const AppFooter = forwardRef((props, ref) => (
                     src={image.instagram}
                     alt="Instagram"
                     className="w-8 h-8"
-                    
                   />
                 }
               />
