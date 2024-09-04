@@ -8,6 +8,8 @@ import Footer from "../layout/footer/Footer";
 import LandingPage from "../pages/LandingPage";
 import Login from "../pages/login/Login";
 import Register from "../pages/Register";
+import AppLayout from "../layout/Layout";
+import Dashboard from "../pages/Dashboard/Dashboard";
 
 const router = createBrowserRouter([
   {
@@ -42,6 +44,14 @@ const router = createBrowserRouter([
   {
     path: "/footer",
     element: <Footer />,
+  },
+  {
+    path: "/dashboard",
+    element: (
+      <AppLayout>
+        <Dashboard />
+      </AppLayout>
+    ),
   },
 ]);
 
