@@ -7,7 +7,7 @@ const HowItWorks = () => {
     <Layout className="max-w-full p-6 h-full lg:h-screen sm:h-full  bg-gradient-to-b from-[#2BBDF2] to-[#1988FE] ">
       <Content className="flex justify-center items-center p-10">
         <div className="flex flex-col lg:flex-row  w-full lg:max-w-[90%] space-y-8 lg:space-y-0 lg:space-x-8">
-          <div className="lg:w-[60%] bg-red space-y-8">
+          <div className="lg:w-[60%] space-y-8">
             <div className=" flex justify-center text-center sm:text-center xs:text-center md:text-center lg:text-start lg:w-[40vw] w-full  md:w-[48vw]  flex-col sm:space-y-2">
               <h2
                 className="text-3xl font-lato w-60 lg:w-full xs:w-72  m-auto mt-8 font-semibold mb-2 sm:text-4xl"
