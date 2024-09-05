@@ -6,7 +6,7 @@ import { IoIosHelpCircle } from 'react-icons/io';
 
 const Sidebar = () => {
   return (
-    <div className="flex flex-col h-full bg-[#F6F6F6] fixed rounded-xl overflow-y-auto p-3"
+    <div className="flex flex-col h-full bg-[#F6F6F6] fixed rounded-xl overflow-y-auto p-3 "
       style={{ 
         /* Hide scrollbar for WebKit browsers (Chrome, Safari) */
         scrollbarWidth: 'none',  /* Firefox */
@@ -14,8 +14,8 @@ const Sidebar = () => {
         '::-webkit-scrollbar': { display: 'none' } /* WebKit browsers */
       }}
     >
-      <div className="flex items-center justify-center border-b border-transparent border-b-gradient-to-r from-transparent via-[#105ead] to-transparent mb-4">
-        <img className="mt-6 mb-4 w-40" src={logo} alt="Logo" />
+      <div className="flex items-center justify-center border-b  mb-4" style={{ borderImage: 'linear-gradient(to right, transparent, rgba(0, 0, 0, 0.1), transparent) 1' }}>
+        <img className="mt-6  w-40" src={logo} alt="Logo" />
       </div>
       <div className="flex flex-col gap-2">
         {sidebarItems.map((item) => (

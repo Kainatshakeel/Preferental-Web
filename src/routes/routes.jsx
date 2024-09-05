@@ -10,6 +10,9 @@ import Login from "../pages/login/Login";
 import Register from "../pages/Register";
 import AppLayout from "../layout/Layout";
 import Dashboard from "../pages/Dashboard/Dashboard";
+import Report from "../pages/Report/Report";
+import Table from "../pages/Report/Report";
+// import Table from "../pages/Report/Report";
 
 const router = createBrowserRouter([
   {
@@ -50,6 +53,14 @@ const router = createBrowserRouter([
     element: (
       <AppLayout>
         <Dashboard />
+      </AppLayout>
+    ),
+  },
+  {
+    path: "/report",
+    element: (
+      <AppLayout>
+        <Table/>
       </AppLayout>
     ),
   },
