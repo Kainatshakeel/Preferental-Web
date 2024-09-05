@@ -7,11 +7,11 @@ const { Content } = Layout;
 
 const AppLayout = ({ children }) => {
   return (
-    <div className="flex justify-between min-h-screen">
+    <div className="flex justify-between min-h-screen ">
       <Layout className="flex min-h-screen">
         {/* Sidebar */}
         <Layout.Sider
-        className="hidden md:block"
+        className="hidden md:block h-4/5"
           theme="light"
           // className=" h-4/5"
         >

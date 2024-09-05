@@ -29,9 +29,9 @@ const columns = [
     render: (completion) => (
       <div className="w-32 flex flex-col ">
         <span className="mb-1 text-[#03EC44] ">{completion}%</span>
-        <div className="w-full bg-gray-200 rounded-full h-2 relative">
+        <div className="w-full bg-gray-200 rounded-full h-1 relative">
           <div
-            className="bg-[#03EC44] h-2 rounded-full"
+            className="bg-[#03EC44] h-1 rounded-full"
             style={{ width: `${completion}%` }}
           ></div>
         </div>
