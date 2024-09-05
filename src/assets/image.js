@@ -4,7 +4,7 @@ import Work from "./images/PhoneMockup 1.png";
 import MacBook from "./images/MacbookLaptop.png";
 import PhoneMockup from "./images/PhoneMockup.png";
 import Screen from "./images/MacbookLaptop.png";
-
+import Google from "./icons/googleicon.png";
 import Image1 from "./images/Image1.png";
 import Image2 from "./images/Image2.png";
 import Payfast from "./images/Payfast.png";
@@ -19,6 +19,7 @@ import youtube from "./images/youtube.png";
 
 export const image = {
   Logo,
+  Google,
   Page,
   Work,
   MacBook,

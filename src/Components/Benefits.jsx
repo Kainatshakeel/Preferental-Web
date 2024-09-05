@@ -5,7 +5,7 @@ import { image } from "../assets/image";
 
 const { Content } = Layout;
 
-const Benefits = ({ section4Ref }) => {
+const Benefits = ({ section4Ref, showContinueButton = true }) => {
   const scrollToSection4 = () => {
     if (section4Ref.current) {
       section4Ref.current.scrollIntoView({ behavior: "smooth" });
@@ -48,14 +48,16 @@ const Benefits = ({ section4Ref }) => {
               </div>
             </div>
             <div>
-              <Button
-                className="border-[#1198FE] bg-transparent hidden  md:block left-14 absolute text-[#1198FE] mt-10 h-10 w-32"
-                type="default"
-                onClick={scrollToSection4}
-              >
-                Continue
-                <ArrowDownOutlined className="ml-2" />
-              </Button>
+              {showContinueButton && (
+                <Button
+                  className="border-[#1198FE] bg-transparent hidden  md:block left-14 absolute text-[#1198FE] mt-10 h-10 w-32"
+                  type="default"
+                  onClick={scrollToSection4}
+                >
+                  Continue
+                  <ArrowDownOutlined className="ml-2" />
+                </Button>
+              )}
             </div>
           </div>
 

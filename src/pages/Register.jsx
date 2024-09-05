@@ -6,7 +6,7 @@ import TextField from "@mui/material/TextField";
 import { image } from "../assets/image";
 
 const Login = () => {
-  const [isLogin, setIsLogin] = useState(true);
+  const [isRegister, setIsRegister] = useState(true);
 
   return (
     <div className="flex h-screen">
@@ -24,102 +24,101 @@ const Login = () => {
       </div>
       {/* right side */}
       <div className="flex-1 flex items-center justify-center bg-gradient-to-b  from-[#E2E8F0] to-[#FFFFFF]">
-        <div className="w-96 bg-white p-8 rounded-lg shadow-lg">
+        <div className="w-96 bg-white  rounded-lg shadow-lg">
           {/* Toggle switch */}
           <div className="bg-gray-100 p-1 rounded-full mb-6 flex justify-between">
             <button
               className={`w-1/2 text-center py-2 rounded-full  transition-colors duration-300 ${
-                isLogin
+                isRegister
                   ? "bg-white border border-blue-400 text-blue-500"
                   : "text-gray-500"
               }`}
-              // onClick={() => setIsLogin(true)}
+              onClick={() => setIsRegister(false)}
             >
               Login
             </button>
             <button
               className={`w-1/2 text-center py-2 outline-2 rounded-full transition-colors duration-300 ${
-                !isLogin
+                !isRegister
                   ? "bg-white border border-blue-400 text-blue-500"
                   : "text-gray-500"
               }`}
-              onClick={() => setIsLogin(false)}
+              onClick={() => setIsRegister(true)}
             >
               Register
             </button>
           </div>
 
-          {isLogin ? (
+          {isRegister ? (
             <form name="login" initialValues={{ remember: true }}></form>
           ) : (
-            <></>
-            // <form name="register" initialValues={{ remember: true }}>
-            //   <TextField
-            //     required
-            //     id="outlined-required"
-            //     label="First Name"
-            //     fullWidth
-            //     margin="normal"
-            //     placeholder="Enter your name"
-            //   />
-            //   <TextField
-            //     label="Last Name"
-            //     variant="outlined"
-            //     fullWidth
-            //     margin="normal"
-            //     className="text-lg"
-            //   />
-            //   <TextField
-            //     label="Email Address"
-            //     variant="outlined"
-            //     fullWidth
-            //     margin="normal"
-            //     className="bg-white"
-            //   />
-            //   <TextField
-            //     label="Mobile Number"
-            //     variant="outlined"
-            //     fullWidth
-            //     margin="normal"
-            //     className="bg-white"
-            //   />
-            //   <TextField
-            //     label="Create Password"
-            //     type="password"
-            //     variant="outlined"
-            //     fullWidth
-            //     margin="normal"
-            //     className="bg-white"
-            //   />
-            //   <TextField
-            //     label="Confirm Password"
-            //     type="password"
-            //     variant="outlined"
-            //     fullWidth
-            //     margin="normal"
-            //     className="bg-white"
-            //   />
+            <form name="register" initialValues={{ remember: true }}>
+              <TextField
+                required
+                id="outlined-required"
+                label="First Name"
+                fullWidth
+                margin="normal"
+                placeholder="Enter your name"
+              />
+              <TextField
+                label="Last Name"
+                variant="outlined"
+                fullWidth
+                margin="normal"
+                className="text-lg"
+              />
+              <TextField
+                label="Email Address"
+                variant="outlined"
+                fullWidth
+                margin="normal"
+                className="bg-white"
+              />
+              <TextField
+                label="Mobile Number"
+                variant="outlined"
+                fullWidth
+                margin="normal"
+                className="bg-white"
+              />
+              <TextField
+                label="Create Password"
+                type="password"
+                variant="outlined"
+                fullWidth
+                margin="normal"
+                className="bg-white"
+              />
+              <TextField
+                label="Confirm Password"
+                type="password"
+                variant="outlined"
+                fullWidth
+                margin="normal"
+                className="bg-white"
+              />
 
-            //   {/* Terms and Conditions */}
-            //   <div className="flex items-center my-4">
-            //     <Checkbox color="primary" />
-            //     <span className="text-sm text-gray-600">
-            //       By creating an account, you are accepting{" "}
-            //       <a href="#" className="text-blue-500">
-            //         terms & conditions
-            //       </a>
-            //     </span>
-            //   </div>
+              {/* Terms and Conditions */}
+              <div className="flex items-center my-4">
+                <Checkbox color="primary" />
+                <span className="text-sm text-gray-600">
+                  By creating an account, you are accepting{" "}
+                  <a href="#" className="text-blue-500">
+                    terms & conditions
+                  </a>
+                </span>
+              </div>
 
-            //   {/* Register Button */}
-            //   <Button
-            //     variant="contained"
-            //     fullWidth
-            //     className="bg-gradient-to-r from-blue-400 to-blue-600 text-white py-2 rounded-lg"
-            //   >
-            //     Register
-            //   </Button>
-            // </form>
+              {/* Register Button */}
+              <Button
+                variant="contained"
+                fullWidth
+                className="bg-gradient-to-r from-blue-400 to-blue-600 text-white py-2 rounded-lg"
+              >
+                Register
+              </Button>
+            </form>
           )}
         </div>
       </div>

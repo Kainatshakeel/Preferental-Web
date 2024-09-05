@@ -8,6 +8,10 @@ import Footer from "../layout/footer/Footer";
 import LandingPage from "../pages/LandingPage";
 import Login from "../pages/login/Login";
 import Register from "../pages/Register";
+import HowItWorks from "../Components/HowItWorks";
+import Features from "../Components/Features";
+import Footer2 from "../layout/footer/Footer2";
+import Form from "../pages/login/Form";
 
 const router = createBrowserRouter([
   {
@@ -19,6 +23,10 @@ const router = createBrowserRouter([
     element: <Page1 />,
   },
   {
+    path: "/footer2",
+    element: <Footer2 />,
+  },
+  {
     path: "/login",
     element: <Login />,
   },
@@ -28,12 +36,20 @@ const router = createBrowserRouter([
   },
 
   {
-    path: "/how-it-works",
+    path: "/works",
     element: <WorkComponent />,
   },
   {
-    path: "/benefits",
+    path: "/how-it-works",
+    element: <HowItWorks />,
+  },
+  {
+    path: "/benefits-features",
     element: <Benefits />,
+  },
+  {
+    path: "/benefits",
+    element: <Features />,
   },
   {
     path: "/section4",
@@ -42,6 +58,10 @@ const router = createBrowserRouter([
   {
     path: "/footer",
     element: <Footer />,
+  },
+  {
+    path: "/form",
+    element: <Form />,
   },
 ]);
 
