@@ -1,5 +1,36 @@
-function Layout() {
-  return <div>Layout </div>;
-}
+import { Layout } from "antd";
+import Header from "./header/Header";
+import Sidebar from "./sidebar/Sidebar";
+import Footer from "../pages/footeradminpanel/Footer";
 
-export default Layout;
+const { Content } = Layout;
+
+const AppLayout = ({ children }) => {
+  return (
+    <div className="relative min-h-screen">
+      <Layout className="flex min-h-screen">
+        {/* Sidebar */}
+        <Layout.Sider className="hidden md:block h-full">
+          <Sidebar />
+        </Layout.Sider>
+
+        {/* Main Layout */}
+        <Layout className="flex flex-col flex-grow">
+          {/* Header */}
+          <Header />
+
+          {/* Main Content */}
+          <Content className="ml-4 mr-2  flex-grow">
+            {/* Adjust margin to account for sidebar */}
+            {children}
+          </Content>
+        </Layout>
+      </Layout>
+
+      {/* Footer outside of Layout */}
+      <Footer className="absolute bottom-0 w-full" />
+    </div>
+  );
+};
+
+export default AppLayout;
