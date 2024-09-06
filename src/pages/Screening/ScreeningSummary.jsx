@@ -128,7 +128,7 @@ const ScreeningSummary = () => {
                 </>
               ) : (
                 /* Other cards rendering */
-                <div className='py-8'>
+                <div className='py-4'>
                   <p className='text-[#59606E] text-base font-bold'>
                     Status:<span className='text-[#59606E] text-base font-normal'> {card.status}</span>
                   </p>
@@ -170,9 +170,9 @@ const ScreeningSummary = () => {
               {/* Special content for Screening Summary */}
               {index === 0 && (
                 <>
-                  <p className='text-[#59606E] text-base font-bold'>Applicant: {card.applicant}</p>
-                  <p className='text-[#59606E] text-base font-bold'>Identification Number: {card.idNumber}</p>
-                  <p className='text-[#59606E] text-base font-bold'>Credit Score: {card.creditScore}</p>
+                  <p className='text-[#59606E] text-base font-bold'>Applicant: <span className='text-[#59606E] text-base font-normal'> {card.applicant}</span></p>
+                  <p className='text-[#59606E] text-base font-bold'>Identification Number:<span className='text-[#59606E] text-base font-normal'> {card.idNumber} </span> </p>
+                  <p className='text-[#59606E] text-base font-bold'>Credit Score:<span className='text-[#59606E] text-base font-normal'> {card.creditScore} </span> </p>
                 </>
               )}
               {/* Special content for Suitability as a Tenant */}
@@ -191,6 +191,7 @@ const ScreeningSummary = () => {
                   <p className='text-[#59606E] text-base font-bold'>
                     Status:<span className='text-[#59606E] font-normal'> {card.status}</span>
                   </p>
+
                   {card.employer && (
                     <p className='text-[#59606E] text-base font-bold'>Employer:<span className='text-[#59606E] font-normal'> {card.employer}</span></p>
                   )}
