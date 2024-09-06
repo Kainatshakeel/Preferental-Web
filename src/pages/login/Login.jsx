@@ -1,38 +1,45 @@
 import React, { useState } from "react";
-import { Button, Checkbox, Form, Input } from "antd";
+import { Button, Checkbox, Form, Radio } from "antd";
 import { GoogleOutlined, AppleFilled } from "@ant-design/icons";
 import TextField from "@mui/material/TextField";
 import { image } from "../../assets/image";
+import { styled } from "@mui/material/styles";
+
+const CustomTextField = styled(TextField)({
+  "& .MuiOutlinedInput-root": {
+    borderRadius: "8px",
+  },
+});
 
 const Login = () => {
   const [isLogin, setIsLogin] = useState(true);
+  const [selectedType, setSelectedType] = useState(null);
+  const [showDetailsForm, setShowDetailsForm] = useState(false);
+
+  const handleSelection = (e) => {
+    setSelectedType(e.target.value);
+  };
+
+  const handleContinue = () => {
+    setShowDetailsForm(true); // Show the new form after clicking Continue
+  };
 
   return (
     <div className="flex flex-col lg:flex-row h-screen ">
-      {/* <div className="flex-1 p-0 m-0 bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center">
+      <div className="flex-1 bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center  sm:h-screen ">
         <div className="">
           <img
             src={image.LogoWhite}
             alt="Preferental"
-            className="w-52 md:w-[400px]  py-10 lg:h-[250px] h-40 lg:w-[400px]"
-          />
-        </div>
-      </div> */}
-      <div className="flex-1 p-0 m-0 bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center sm:h-24 lg:h-full ">
-        <div className="">
-          <img
-            src={image.LogoWhite}
-            alt="Preferental"
-            className="w-52 md:w-[400px]  py-10 lg:h-[250px] h-40 lg:w-[400px]"
+            className="w-52 md:w-[400px] lg:h-[100px] h-24 lg:w-[250px]"
           />
         </div>
       </div>
 
-      {/* Right side with centered form, moved to start on small screens */}
-      <div className="flex-1 flex justify-center lg:items-center sm:items-start bg-gradient-to-b from-[#E2E8F0] to-[#FFFFFF] pt-6 p-0 m-0">
-        <div className="w-full max-w-sm sm:max-w-md bg-white p-8 rounded-lg shadow-lg">
+      <div className="flex-1 flex justify-center lg:items-center  h-4/5 sm:h-full sm:items-start bg-gradient-to-b from-[#E2E8F0] to-[#FFFFFF] pt-6 p-0 m-0">
+        <div className="w-[23vw] h-lg:w-[22vw] h-md:w-[33vw]   h-sm:w-[70vh] bg-white p-10 rounded-lg shadow-lg">
           {/* Toggle switch */}
-          <div className="bg-[#E2E8F0] p-1 rounded-full mb-6 flex justify-between">
+          <div className="bg-[#E2E8F0] p-1 rounded-full mb-4 h-14 flex justify-between">
             <button
               className={`w-1/2 text-center py-2 rounded-full transition-colors duration-300 ${
                 isLogin
@@ -58,6 +65,7 @@ const Login = () => {
           {isLogin ? (
             <Form
               name="login"
+              className=""
               initialValues={{ remember: true }}
               onFinish={(values) => {
                 console.log("Form Submitted:", values);
@@ -74,18 +82,15 @@ const Login = () => {
                     required: true,
                     message: "Please enter your email!",
                   },
-                  {
-                    type: "email",
-                    message: "Please enter a valid email!",
-                  },
                 ]}
                 hasFeedback
               >
-                <TextField
+                <CustomTextField
                   size="small"
                   id="outlined"
                   label="Email"
-                  className="w-full"
+                  margin="normal"
+                  className="w-full "
                 />
               </Form.Item>
 
@@ -100,7 +105,7 @@ const Login = () => {
                 ]}
                 hasFeedback
               >
-                <TextField
+                <CustomTextField
                   size="small"
                   id="outlined"
                   label="Password"
@@ -170,41 +175,149 @@ const Login = () => {
             </Form>
           ) : (
             <Form name="register" initialValues={{ remember: true }}>
-              <Form.Item className="mb-4">
-                <Input
-                  placeholder="Landlord"
-                  className="h-16 rounded-lg text-center border border-gray-300 px-4"
-                />
-              </Form.Item>
+              {!showDetailsForm ? (
+                // Initial form with selection options
+                <>
+                  <Radio.Group
+                    onChange={handleSelection}
+                    value={selectedType}
+                    className="w-full"
+                  >
+                    <Form.Item className="mb-4">
+                      <Radio.Button
+                        value="Landlord"
+                        className={`h-16 w-full p-4 rounded-lg text-center ${selectedType === "Landlord" ? "bg-blue-500 text-white" : "bg-gray-100"}`}
+                      >
+                        Landlord
+                      </Radio.Button>
+                    </Form.Item>
 
-              <Form.Item>
-                <Input
-                  className="h-16 rounded-lg text-center"
-                  placeholder="Tenant"
-                />
-              </Form.Item>
-              <Form.Item>
-                <Input
-                  className="h-16 rounded-lg text-center"
-                  placeholder="Agent"
-                />
-              </Form.Item>
-              <Form.Item>
-                <Button
-                  type="primary"
-                  htmlType="submit"
-                  className="w-full h-12 rounded-lg bg-gradient-to-r from-blue-500 to-cyan-500 border-none"
-                >
-                  Continue
-                </Button>
-              </Form.Item>
+                    <Form.Item className="mb-4">
+                      <Radio.Button
+                        value="Tenant"
+                        className={`h-16 w-full p-4 rounded-lg text-center ${selectedType === "Tenant" ? "bg-blue-500 text-white" : "bg-gray-100"}`}
+                      >
+                        Tenant
+                      </Radio.Button>
+                    </Form.Item>
+
+                    <Form.Item>
+                      <Radio.Button
+                        value="Agent"
+                        className={`h-16 w-full p-4 rounded-lg text-center ${selectedType === "Agent" ? "bg-blue-500 text-white" : "bg-gray-100"}`}
+                      >
+                        Agent
+                      </Radio.Button>
+                    </Form.Item>
+                  </Radio.Group>
+                  <Form.Item>
+                    <Button
+                      type="primary"
+                      htmlType="submit"
+                      onClick={handleContinue}
+                      className="w-full h-12 rounded-lg bg-gradient-to-r from-blue-500 to-cyan-500 border-none"
+                    >
+                      Countinue
+                    </Button>
+                  </Form.Item>
+                </>
+              ) : (
+                // New form after clicking "Continue"
+                <form>
+                  {/* <Form.Item
+                    name="firstname"
+                    rules={[
+                      {
+                        required: true,
+                        message: "Please enter your first name!",
+                      },
+                      {
+                        type: "firstname",
+                        message: "Please enter a valid first name!",
+                      },
+                    ]}
+                    hasFeedback
+                  > */}
+                  <CustomTextField
+                    size="small"
+                    id="outlined-required"
+                    label="First Name"
+                    fullWidth
+                    margin="dense"
+                    placeholder="Enter your name"
+                  />
+                  {/* </Form.Item> */}
+                  <CustomTextField
+                    label="Last Name"
+                    variant="outlined"
+                    fullWidth
+                    size="small"
+                    margin="dense"
+                    className="text-lg"
+                  />
+                  <CustomTextField
+                    label="Email Address"
+                    variant="outlined"
+                    fullWidth
+                    size="small"
+                    margin="dense"
+                    className="bg-white"
+                  />
+                  <CustomTextField
+                    label="Mobile Number"
+                    variant="outlined"
+                    fullWidth
+                    size="small"
+                    margin="dense"
+                    className="bg-white"
+                  />
+                  <CustomTextField
+                    label="Create Password"
+                    type="password"
+                    variant="outlined"
+                    fullWidth
+                    size="small"
+                    margin="dense"
+                    className="bg-white"
+                  />
+                  <CustomTextField
+                    label="Confirm Password"
+                    type="password"
+                    variant="outlined"
+                    fullWidth
+                    size="small"
+                    margin="dense"
+                    className="bg-white"
+                  />
+
+                  {/* Terms and Conditions */}
+                  <div className="flex items-center my-2">
+                    <Checkbox color="primary" />
+                    <span className="text-sm text-gray-600">
+                      By creating an account, you are accepting{" "}
+                      <a href="#" className="text-blue-500">
+                        terms & conditions
+                      </a>
+                    </span>
+                  </div>
+
+                  {/* Register Button */}
+                  <Button
+                    type="primary"
+                    htmlType="submit"
+                    className="w-full h-10 mt-1 rounded-lg bg-gradient-to-r from-blue-500 to-cyan-500 border-none"
+                  >
+                    Register
+                  </Button>
+                </form>
+              )}
             </Form>
           )}
         </div>
       </div>
 
       {/* Footer */}
-      <div className="absolute right-7 bottom-2 lg:right-2 text-gray-500 text-sm">
+      <div className="absolute right-7 bottom-1 lg:right-2 text-gray-500 text-sm">
         V2.0.0 | © 2024 Preferental Technologies (Pty) Ltd.
       </div>
     </div>

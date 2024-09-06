@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import { Button, Checkbox, Form, Input } from "antd";
-import { GoogleOutlined, AppleOutlined } from "@ant-design/icons";
 import TextField from "@mui/material/TextField";
 
 import { image } from "../assets/image";
@@ -11,8 +10,8 @@ const Login = () => {
   return (
     <div className="flex h-screen">
       {/* Left side  */}
-      <div className="flex-1 bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center">
-        <div className="text-white text-4xl font-bold">
+      <div className="flex-1 bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center bg-blue-500 h-48 justify-center">
+        <div className="text-white bg-red text-4xl font-bold">
           <div>
             <img
               src={image.LogoWhite}
@@ -23,7 +22,7 @@ const Login = () => {
         </div>
       </div>
       {/* right side */}
-      <div className="flex-1 flex items-center justify-center bg-gradient-to-b  from-[#E2E8F0] to-[#FFFFFF]">
+      <div className="flex-1 flex items-center h-4/5  justify-center bg-gradient-to-b  from-[#E2E8F0] to-[#FFFFFF]">
         <div className="w-96 bg-white  rounded-lg shadow-lg">
           {/* Toggle switch */}
           <div className="bg-gray-100 p-1 rounded-full mb-6 flex justify-between">
