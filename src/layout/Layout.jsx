@@ -7,30 +7,28 @@ const { Content } = Layout;
 
 const AppLayout = ({ children }) => {
   return (
-    <div className="flex justify-between min-h-screen ">
+    <div className="relative min-h-screen">
       <Layout className="flex min-h-screen">
         {/* Sidebar */}
-        <Layout.Sider
-        className="hidden md:block h-4/5"
-          theme="light"
-          // className=" h-4/5"
-        >
+        <Layout.Sider className="hidden md:block h-full">
           <Sidebar />
         </Layout.Sider>
 
         {/* Main Layout */}
-        <Layout className="flex flex-col">
+        <Layout className="flex flex-col flex-grow">
           {/* Header */}
           <Header />
 
           {/* Main Content */}
-          <Content className=" ml-4 mr-2 flex-grow ">
+          <Content className="ml-4 mr-2  flex-grow">
             {/* Adjust margin to account for sidebar */}
             {children}
           </Content>
-          <Footer />
         </Layout>
       </Layout>
+
+      {/* Footer outside of Layout */}
+      <Footer className="absolute bottom-0 w-full" />
     </div>
   );
 };

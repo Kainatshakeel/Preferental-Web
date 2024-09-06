@@ -34,10 +34,10 @@ const Header = () => {
   return (
      <header className="flex justify-between items-center h-16 bg-[#F6F6F6] sticky top-0 z-50 px-4 md:px-8 w-full">
       <div className="text-sm text-gray-400">
-        {currentPath === "/profile" && (
+        {currentPath === "/payments" && (
           <>
-            <span>Pages </span>
-            <span className="text-white">/ Profile</span>
+            <span>Agent </span>
+            <span className="text-black">/Generate Links </span>
           </>
         )}
         {currentPath === "/settings" && <span className="text-white">Settings</span>}

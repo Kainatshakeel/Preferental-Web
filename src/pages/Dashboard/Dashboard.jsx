@@ -2,7 +2,7 @@ import React from 'react';
 
 const Dashboard = () => {
   return (
-    <div className='mt-16 ml-6 bg-[#FFFFFF] pt-4 pl-4 pb-6 rounded-xl'>
+    <div className='mt-16 ml-6 bg-[#FFFFFF] pt-4 pl-4 pb-6 rounded-xl xs:ml-0'>
       <h1 className='text-[#2D3748] text-lg font-bold pb-2'>Generated Screenings Links</h1>
       <p className='text-[#A0AEC0] w-11/12 text-sm leading-5'>
         This section allows landlords and agents to generate and send a screening link to potential tenants. The link enables tenants to start the screening process easily and securely.

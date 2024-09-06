@@ -12,6 +12,7 @@ import AppLayout from "../layout/Layout";
 import Dashboard from "../pages/Dashboard/Dashboard";
 import Report from "../pages/Report/Report";
 import Table from "../pages/Report/Report";
+import ScreeningSummary from "../pages/Screening/ScreeningSummary";
 // import Table from "../pages/Report/Report";
 
 const router = createBrowserRouter([
@@ -61,6 +62,14 @@ const router = createBrowserRouter([
     element: (
       <AppLayout>
         <Table/>
+      </AppLayout>
+    ),
+  },
+  {
+    path: "/payment",
+    element: (
+      <AppLayout>
+        <ScreeningSummary/>
       </AppLayout>
     ),
   },
