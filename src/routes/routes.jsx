@@ -8,6 +8,12 @@ import Footer from "../layout/footer/Footer";
 import LandingPage from "../pages/LandingPage";
 import Login from "../pages/login/Login";
 import Register from "../pages/Register";
+import AppLayout from "../layout/Layout";
+import Dashboard from "../pages/Dashboard/Dashboard";
+import Report from "../pages/Report/Report";
+import Table from "../pages/Report/Report";
+import ScreeningSummary from "../pages/Screening/ScreeningSummary";
+// import Table from "../pages/Report/Report";
 
 const router = createBrowserRouter([
   {
@@ -19,10 +25,6 @@ const router = createBrowserRouter([
     element: <Page1 />,
   },
   {
-    path: "/footer2",
-    element: <Footer2 />,
-  },
-  {
     path: "/login",
     element: <Login />,
   },
@@ -32,20 +34,12 @@ const router = createBrowserRouter([
   },
 
   {
-    path: "/works",
+    path: "/how-it-works",
     element: <WorkComponent />,
   },
   {
-    path: "/how-it-works",
-    element: <HowItWorks />,
-  },
-  {
-    path: "/benefits-features",
-    element: <Benefits />,
-  },
-  {
     path: "/benefits",
-    element: <Features />,
+    element: <Benefits />,
   },
   {
     path: "/section4",
@@ -54,6 +48,30 @@ const router = createBrowserRouter([
   {
     path: "/footer",
     element: <Footer />,
+  },
+  {
+    path: "/dashboard",
+    element: (
+      <AppLayout>
+        <Dashboard />
+      </AppLayout>
+    ),
+  },
+  {
+    path: "/report",
+    element: (
+      <AppLayout>
+        <Table/>
+      </AppLayout>
+    ),
+  },
+  {
+    path: "/payment",
+    element: (
+      <AppLayout>
+        <ScreeningSummary/>
+      </AppLayout>
+    ),
   },
 ]);
 
