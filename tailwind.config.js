@@ -15,8 +15,6 @@ export default {
         white: "#FFFFFF",
       },
       screens: {
-        'xs': '400px',
-        'sm': '600px',
         "h-sm": { raw: "(min-height: 569px)" },
         "h-md": { raw: "(min-height: 758px)" },
         "h-lg": { raw: "(min-height: 1100px)" },

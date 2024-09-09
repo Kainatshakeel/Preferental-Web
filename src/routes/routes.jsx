@@ -8,7 +8,7 @@ import Footer from "../layout/footer/Footer";
 import LandingPage from "../pages/LandingPage";
 import Login from "../pages/login/Login";
 import Register from "../pages/Register";
-import AppLayout from "../layout/Layout";
+import AppLayout from "../pages/Layout";
 import Dashboard from "../pages/Dashboard/Dashboard";
 import Report from "../pages/Report/Report";
 import Table from "../pages/Report/Report";
@@ -61,7 +61,7 @@ const router = createBrowserRouter([
     path: "/report",
     element: (
       <AppLayout>
-        <Table/>
+        <Table />
       </AppLayout>
     ),
   },
@@ -69,7 +69,7 @@ const router = createBrowserRouter([
     path: "/payment",
     element: (
       <AppLayout>
-        <ScreeningSummary/>
+        <ScreeningSummary />
       </AppLayout>
     ),
   },
