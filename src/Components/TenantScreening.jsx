@@ -85,7 +85,7 @@ const CustomTable = () => {
         <thead className="bg-white font-bold">
           <tr>
             {columns.map((col) => (
-              <th key={col.key} className={` py-3 text-left text-[10px] xs:px-6 font-bold text-[#A0AEC0] uppercase tracking-wider ${col.className}`}>
+              <th key={col.key} className={` py-3  text-left text-[10px] m-auto p-auto font-bold text-[#A0AEC0] uppercase tracking-wider ${col.className}`}>
                 {col.title}
               </th>
             ))}
@@ -95,7 +95,7 @@ const CustomTable = () => {
           {data.map((row) => (
             <tr key={row.key}>
               {columns.map((col) => (
-                <td key={col.key} className={` py-4 text-sm text-[#2D3748] xs:px-6 font-bold ${col.className}`}>
+                <td key={col.key} className={` py-4 pr-8 text-sm text-[#2D3748] xs:px-6 font-bold ${col.className}`}>
                   {col.render ? col.render(row[col.dataIndex], row) : row[col.dataIndex]}
                 </td>
               ))}
