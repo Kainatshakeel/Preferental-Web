@@ -147,6 +147,38 @@ const Login = () => {
                   Login
                 </Button>
               </Form.Item>
+              {/* Divider for Social Login */}
+              <div className="text-center text-gray-500 flex flex-col-3 my-4">
+                <hr
+                  className="m-auto"
+                  style={{ borderTop: "1px solid #d9d9d9", width: "96px" }}
+                />
+                or login with
+                <hr
+                  className="m-auto"
+                  style={{ borderTop: "1px solid #d9d9d9", width: "96px" }}
+                />
+              </div>
+
+              {/* Social Login Buttons */}
+              <div className="flex justify-center gap-4 mb-4">
+                <Button
+                  shape="round"
+                  icon={
+                    <img src={image.Google} alt="Google" className="w-6 h-6" />
+                  }
+                  className="w-full h-14"
+                >
+                  Google
+                </Button>
+                <Button
+                  shape="round"
+                  icon={<AppleFilled style={{ fontSize: "20px" }} />}
+                  className="w-full h-14"
+                >
+                  Apple
+                </Button>
+              </div>
             </Form>
           ) : (
             <Form

@@ -7,13 +7,11 @@ import Section4 from "../Components/Section4";
 import Footer from "../layout/footer/Footer";
 import LandingPage from "../pages/LandingPage";
 import Login from "../pages/login/Login";
-import Register from "../pages/Register";
 import AppLayout from "../pages/Layout";
 import Dashboard from "../pages/Dashboard/Dashboard";
 import Report from "../pages/Report/Report";
-import Table from "../pages/Report/Report";
+//import Table from "../pages/Report/Report";
 import ScreeningSummary from "../pages/Screening/ScreeningSummary";
-// import Table from "../pages/Report/Report";
 
 const router = createBrowserRouter([
   {
@@ -27,10 +25,6 @@ const router = createBrowserRouter([
   {
     path: "/login",
     element: <Login />,
-  },
-  {
-    path: "/register",
-    element: <Register />,
   },
 
   {
@@ -61,7 +55,7 @@ const router = createBrowserRouter([
     path: "/report",
     element: (
       <AppLayout>
-        <Table />
+        <Report />
       </AppLayout>
     ),
   },
