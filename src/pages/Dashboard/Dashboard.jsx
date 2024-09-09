@@ -2,14 +2,14 @@ import React from 'react';
 
 const Dashboard = () => {
   return (
-    <div className='mt-16 ml-6 bg-[#FFFFFF] pt-4 pl-4 pb-6 rounded-xl xs:ml-0'>
+    <div className='mt-16 lg:ml-6 bg-[#FFFFFF] pt-4 pl-4 pb-6 rounded-xl xs:ml-0'>
       <h1 className='text-[#2D3748] text-lg font-bold pb-2'>Generated Screenings Links</h1>
       <p className='text-[#A0AEC0] w-11/12 text-sm leading-5'>
         This section allows landlords and agents to generate and send a screening link to potential tenants. The link enables tenants to start the screening process easily and securely.
       </p>
       <p className='text-[#A0AEC0] w-11/12 text-sm leading-6 mt-4'>
         Enter the details of the potential tenant to generate a screening link.
-      </p>
+      </p> 
 
       <form className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4  gap-4 p-1 mt-4">
         {/* Row 1 */}
@@ -99,7 +99,7 @@ placeholder='01 August 2024'
           />
         </div>
       </form>
-      <div className="space-x-2 mt-4 p-1">
+      <div className="space-x-2 mt-4 p-1 flex flex-row gap:4 ">
   {/* First Button */}
   <button
     className="px-4 py-2 sm:px-12 sm:py-2 rounded-md text-white bg-[#0D63C9]"
@@ -109,7 +109,7 @@ placeholder='01 August 2024'
 
   {/* Second Button */}
   <button
-    className="px-4 py-2 sm:px-12 sm:py-2 rounded-md text-white bg-[#4BC3F9]"
+    className="px-4 py-2 sm:px-12  sm:py-2 rounded-md text-white bg-[#4BC3F9]"
   >
     Generate SMS Link
   </button>

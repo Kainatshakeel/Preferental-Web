@@ -3,7 +3,7 @@ import { Col, Row } from "antd";
 const Footer = () => {
   return (
     <div>
-      <Row className="px-6  pt-8 w-full  h-16  flex items-center bg-[#F6F6F6] xs:h-24  xs: justify-center md:justify-between lg:justify-between">
+      <Row className="px-6 py-4 pt-8 w-full  h-16  flex items-center bg-[#F6F6F6]  md:justify-between lg:justify-between">
         <Col 
         md={16}
 
@@ -22,18 +22,18 @@ const Footer = () => {
          
           // lg={10}
           // xl={12}
-          className="flex  justify-between md:justify-center   lg:justify-between "
+          className="flex  justify-between md:justify-center  gap-8 lg:justify-between "
         >
           <p className="text-slate-400 font-lato md:space-x-3">
-            <a href="#terms" className="xs:px-4">
+            <a href="#terms" className="">
               Terms & Conditions
             </a>
 
-            <a href="#privacy" className="xs:px-4">
+            <a href="#privacy" className="">
               Privacy Policy
             </a>
 
-            <a href="#legal" className="xs:px-4">
+            <a href="#legal" className="">
               License
             </a>
           </p>
