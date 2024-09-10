@@ -1,7 +1,7 @@
 import React from 'react';
 import { Form, Input, Row, Col } from 'antd';
 import GaugeChart from 'react-gauge-chart';
-
+import GaugeComponent from 'react-gauge-component';
 const CreditScoreForm = () => {
   const score = 674; // Example score
 
@@ -11,8 +11,66 @@ const CreditScoreForm = () => {
       <div className="text-center mb-6">
 
         <div className="relative flex justify-center mb-4">
-        
-          <GaugeChart
+        <GaugeComponent
+  id="unique-gauge-id"
+  className="custom-gauge"
+  style={{ width: '100%' }} // Adjust width as needed
+  radial // This will set the gauge to radial mode
+  value={674} // Set the value to 276
+  minValue={0} // Set the minimum value
+  maxValue={1000} // Set the maximum value to something higher than 276
+  arc={{
+    subArcs: [
+      {
+        limit: 100,
+        color: '#EA4228',
+        showTick: false
+      },
+      {
+        limit: 250,
+        color: '#F58B19',
+        showTick: false
+      },
+     
+      {
+        limit: 450,
+        color: '#F5CD19' ,
+        showTick: false
+      },
+      {
+        limit: 650,
+        color: '#EA4228',
+        showTick: false
+      },
+      {
+        limit: 850,
+        color:  '#F9FC16' ,
+        showTick: false
+      },
+      {
+        limit: 950,
+        color:  '#5BE12C' ,
+        showTick: false
+      },
+    ],
+    cornerRadius: 7, // Customize corner radius if needed
+    emptyColor: '#E8E9F1', // Blue color for the unfilled portion
+  }}
+
+ 
+  labels={{
+    valueLabel: {
+      formatTextValue: (value) => `${value}`, // Display the value without percentage
+      style: { fontSize: "35px", fill: "#59606E", }, // Customize label style
+      hide: false // Ensure the value label is visible
+    },
+    tickLabels: {
+      hideMinMax: true // Hide the minimum and maximum labels
+    }
+  }}
+/>
+
+          {/* <GaugeChart
             id="gauge-chart"
             nrOfLevels={40} 
             colors={["#FF5F6D", "#FFC371", "#00C9FF", "#92FE9D"]} 
@@ -25,7 +83,7 @@ const CreditScoreForm = () => {
             cornerRadius={1} 
             textColor="#000000"
             formatTextValue={() => `${score}`} // Format the text in the center
-          />
+          /> */}
         </div>
       </div>
 
@@ -33,9 +91,15 @@ const CreditScoreForm = () => {
       <Form layout="vertical">
         <Row gutter={[16, 16]}>
           <Col span={12}>
-            <Form.Item className='font-bold text-[#515B6D] text-xs' label="Enquiries">
-              <Input placeholder="0" disabled className="bg-gray-100" />
-            </Form.Item>
+          <Form.Item
+  label="Enquiries"
+  labelCol={{ span: 24 }}
+  labelAlign="left"
+  className="font-bold text-[#515B6D] text-xs"
+>
+  <Input placeholder="0" disabled className="bg-gray-100" />
+</Form.Item>
+
           </Col>
           <Col span={12}>
             <Form.Item className='font-bold text-[#515B6D] text-xs' label="Fraud Notices">
@@ -93,9 +157,3 @@ export default CreditScoreForm;
 
 
 
-// To closely replicate the gauge from the picture you provided, we need to focus on creating a semi-circular gauge with:
-
-// A half-circle meter that has multi-colored sections (green, yellow, red) and the rest is gray.
-// A movable circular marker that reflects the current score.
-// Outer colored ticks/lines that match the color of the section they are in and turn gray when the marker moves to the left.
-// Let's break down how you can achieve this step by step.

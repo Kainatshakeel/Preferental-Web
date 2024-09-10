@@ -294,7 +294,7 @@ const ScreeningSummary = () => {
 <Button className='bg-[#4BC3F9] text-white py-5 px-10'> Download PDF Report <IoChevronForwardCircleOutline />
 
 </Button>
-<div className="flex  items-center py-2 px-8 rounded-full  bg-white text-center">
+<div className="flex  items-center py-2 px-4 rounded-full  bg-white text-center">
 
 <div className="flex-grow border-t border-gray-300 h-1 w-20"></div>
       <span className="mx-4 text-gray-500">OR</span>
@@ -303,10 +303,10 @@ const ScreeningSummary = () => {
 
    <input
         type="text"
-        className="mx-4 px-8 py-2 border border-gray-300 rounded-xl"
+        className="mx-4 px-10 py-2 border border-gray-300 rounded-xl"
         placeholder="james@agent.com"
       />
-<Button className='text-white bg-[#0D63C9] ml-24'>Email Report</Button>
+<Button className='text-white bg-[#0D63C9] ml-32 '>Email Report</Button>
         </div>
         
         
