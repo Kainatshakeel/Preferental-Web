@@ -19,12 +19,12 @@ const Table = () => {
       all: 'Legal, Basic, Standard, Premium'
     },
     status,
-    date: '2024-09-05'
+    date: '14/06/21'
   }));
 
   return (
     <>
-      <div className="overflow-x-auto rounded-xl bg-[#FFFFFF] px-5 py-6 mt-10">
+      <div className="overflow-x-auto rounded-xl bg-[#FFFFFF] px-5 py-6">
         <h1 className='text-[#2D3748] text-lg font-bold pb-2'>Screenings Risk Overview</h1>
         <table className="min-w-full divide-y divide-gray-200">
           <thead className="bg-[#FFFFFF]">
@@ -40,7 +40,7 @@ const Table = () => {
           <tbody className=" divide-y divide-gray-200 bg-white p-auto">
             {rows.map((row, index) => (
               <tr key={index}>
-                <td className="p-auto m-auto text-xs text-gray-900">
+                <td className=" text-sm text-gray-900 ">
                   <div className="text-[#2D3748]  font-bold">{row.applicant.name}</div>
                   <div className="text-[#718096]">{row.applicant.email}</div>
                 </td>

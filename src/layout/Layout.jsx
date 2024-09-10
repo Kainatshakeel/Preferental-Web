@@ -20,7 +20,7 @@ const AppLayout = ({ children }) => {
           <Header />
 
           {/* Main Content */}
-          <Content className="ml-4 mr-2  flex-grow">
+          <Content className="ml-6 mr-2 mt-16 lg:ml-6   flex-grow">
             {/* Adjust margin to account for sidebar */}
             {children}
           </Content>

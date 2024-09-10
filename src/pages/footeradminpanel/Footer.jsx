@@ -12,7 +12,7 @@ const Footer = () => {
         // lg={12}
         //  xl={10}
         >
-          <p className="text-slate-400 ml-8 font-lato w-full lg:mt-0 sm:mt-1 xs:mt-1">
+          <p className="text-slate-400 ml-20 font-lato w-full lg:mt-0 sm:mt-1 xs:mt-1">
             2024 © Preferental Technologies (Pty) Ltd.
           </p>
         </Col>
@@ -22,7 +22,7 @@ const Footer = () => {
          
           // lg={10}
           // xl={12}
-          className="flex  justify-between md:justify-center  gap-8 lg:justify-between "
+          className="flex  justify-between md:justify-center  gap-20 lg:justify-between "
         >
           <p className="text-slate-400 font-lato md:space-x-3">
             <a href="#terms" className="">

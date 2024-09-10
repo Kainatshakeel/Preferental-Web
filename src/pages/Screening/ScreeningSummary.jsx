@@ -97,7 +97,7 @@ const ScreeningSummary = () => {
 
   return (
     <>
-      <div className='grid grid-cols-1 lg:grid-cols-3 gap-4 mt-10'>
+      <div className='grid grid-cols-1 lg:grid-cols-3 gap-4 '>
         {/* First Column */}
         <div className='flex flex-col gap-4'>
           {firstColumnData.map((card, index) => (
@@ -290,8 +290,9 @@ const ScreeningSummary = () => {
                   </div>
             </div>
           </CustomCard>
-        <div className='flex flex-col gap-5 justify-center items-center text-center'>
-<Button className='bg-[#4BC3F9] text-white py-5 px-10'> Download PDF Report <IoChevronForwardCircleOutline />
+        <div className='flex flex-col gap-4 justify-end items-center text-center'>
+      
+          <Button className='bg-[#4BC3F9] text-white py-5 px-10'> Download PDF Report <IoChevronForwardCircleOutline />
 
 </Button>
 <div className="flex  items-center py-2 px-4 rounded-full  bg-white text-center">
@@ -299,6 +300,7 @@ const ScreeningSummary = () => {
 <div className="flex-grow border-t border-gray-300 h-1 w-20"></div>
       <span className="mx-4 text-gray-500">OR</span>
       <div className="flex-grow border-t border-gray-300 h-1 w-20" ></div>
+
     </div>
 
    <input
@@ -309,8 +311,8 @@ const ScreeningSummary = () => {
 <Button className='text-white bg-[#0D63C9] ml-32 '>Email Report</Button>
         </div>
         
-        
-        </div>
+         </div>
+   
 
 
 
