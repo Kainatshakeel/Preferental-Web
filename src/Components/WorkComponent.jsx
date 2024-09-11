@@ -135,7 +135,7 @@ const Works = ({ benefitsRef, showContinueButton = true }) => {
             <div className="flex flex-col  justify-center lg:ml-14  sm:w-[55vw] md:w-[50vw]  lg:w-[36vw]  ">
               <img
                 src={image.Work}
-                className="lg:h-[85vh] relative  2xl:h-[85vh] xl:h-[82vh]   sm:h-[60vh] md:h-[60vh]  object-contain "
+                className="lg:h-[80vh] relative  2xl:h-[85vh] xl:h-[82vh]   sm:h-[60vh] md:h-[60vh]  object-contain "
                 alt="Mobile App"
               />
               {showContinueButton && (
