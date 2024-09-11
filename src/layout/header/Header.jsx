@@ -72,16 +72,16 @@ const Header = () => {
             className="border-[#E2E8F0] text-black rounded-2xl pl-2 pr-8 py-3 placeholder-gray-400 font-semibold"
           />
         </div>
-
         <div className="flex items-center space-x-2 cursor-pointer" onClick={onNavClick}>
           <RiUserFill className="text-gray-500 " />
           <span className="text-gray-500 font-semibold">Sign Out</span>
         </div>
 
+        <div className="flex items-center gap-1">
         <IoIosSettings className="text-gray-500 cursor-pointer" onClick={onSetClick} />
         <FaBell className="text-gray-500 cursor-pointer fill-[#718096]" />
       </div>
-
+      </div>
       {/* Sidebar for small screens */}
       <div
         className={`fixed top-0 left-0 w-56 h-full bg-white shadow-lg z-50 transform transition-transform ${
