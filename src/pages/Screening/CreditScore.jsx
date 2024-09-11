@@ -6,9 +6,9 @@ const CreditScoreForm = () => {
   const score = 674; // Example score
 
   return (
-    <div className="max-w-xl mx-auto p-4">
+    <div className="">
       {/* Credit Score Header */}
-      <div className="text-center mb-6">
+      <div className="text-center mb-6 mt-4">
 
       <div className="relative flex justify-center mb-4">
   <GaugeComponent
@@ -99,67 +99,72 @@ const CreditScoreForm = () => {
 
       </div>
 
-      {/* Form */}
-      <Form layout="vertical">
-        <Row gutter={[16, 16]}>
-          <Col span={12}>
-          <Form.Item
-  label="Enquiries"
-  labelCol={{ span: 24 }}
-  labelAlign="left"
-  className="font-bold text-[#515B6D] text-xs"
->
-  <Input placeholder="0" disabled className="bg-gray-100" />
-</Form.Item>
+    
+ 
+      <Form layout="vertical" className='mt-8'>
+  <Row gutter={[16, 0]}>
+    <Col span={12}>
+      <Form.Item
+        label="Enquiries"
+        labelCol={{ span: 24 }}
+        labelAlign="left"
+        style={{ marginBottom: '4px'  }}
+      >
+        <Input placeholder="0" disabled className="bg-gray-100 mb-0" style={{ border:'none' }} />
+      </Form.Item>
+    </Col>
+    <Col span={12}>
+      <Form.Item  label="Fraud Notices" style={{ marginBottom: '8px' }}>
+        <Input placeholder="0" disabled className="bg-gray-100"  style={{ border:'none' }} />
+      </Form.Item>
+    </Col></Row><Row gutter={[16, 0]}>
+    <Col span={12}>
+      <Form.Item  label="Loan Accounts" style={{ marginBottom: '8px' }}>
+        <Input placeholder="0" disabled className="bg-gray-100" style={{ border:'none' }} />
+      </Form.Item>
+    </Col>
+    <Col span={12}>
+      <Form.Item  label="Consumer Accounts" style={{ marginBottom: '8px' }}>
+        <Input placeholder="5" disabled className="bg-gray-100" style={{ border:'none' }} />
+      </Form.Item>
+    </Col></Row><Row gutter={[16, 0]}>
+    <Col span={12}>
+      <Form.Item  label="Judgements" style={{ marginBottom: '8px' }}>
+        <Input placeholder="0" disabled className="bg-gray-100" style={{ border:'none' }}/>
+      </Form.Item>
+    </Col>
+    <Col span={12}>
+      <Form.Item  label="Debt Review" style={{ marginBottom: '8px' }}>
+        <Input placeholder="None" disabled className="bg-gray-100" style={{ border:'none' }} />
+      </Form.Item>
+    </Col></Row>
+    <Row gutter={[16, 0]}>
+    <Col span={12}>
+      <Form.Item  label="Court Notices" style={{ marginBottom: '8px' }}>
+        <Input placeholder="0" disabled className="bg-gray-100"style={{ border:'none' }} />
+      </Form.Item>
+    </Col></Row>
+    <Row gutter={[16, 0]}>
+    <Col span={12}>
+      <Form.Item label="Installments"style={{ marginBottom: '8px' }}>
+        <Input placeholder="R 1 845.00" disabled className="bg-gray-100" style={{ border:'none' }} />
+      </Form.Item>
+    </Col>
+    <Col span={12}>
+      <Form.Item  label="Arrears" style={{ marginBottom: '8px' }}>
+        <Input placeholder="R 0.00" disabled className="bg-gray-100" style={{ border:'none' }}/>
+      </Form.Item>
+    </Col></Row>
+    <Row gutter={[16, 0]}>
+    <Col span={12}>
+      <Form.Item  label="Total Debt" >
+        <Input placeholder="R 28 324.00" disabled className="bg-gray-100" style={{ border:'none' }}/>
+      </Form.Item>
+    </Col></Row>
+  {/* </Row> */}
+</Form>
 
-          </Col>
-          <Col span={12}>
-            <Form.Item className='font-bold text-[#515B6D] text-xs' label="Fraud Notices">
-              <Input placeholder="0" disabled className="bg-gray-100" />
-            </Form.Item>
-          </Col>
-          <Col span={12}>
-            <Form.Item className='font-bold text-[#515B6D] text-xs' label="Loan Accounts">
-              <Input placeholder="0" disabled className="bg-gray-100" />
-            </Form.Item>
-          </Col>
-          <Col span={12}>
-            <Form.Item className='font-bold text-[#515B6D] text-xs' label="Consumer Accounts">
-              <Input placeholder="5" disabled className="bg-gray-100" />
-            </Form.Item>
-          </Col>
-          <Col span={12}>
-            <Form.Item className='font-bold text-[#515B6D] text-xs' label="Judgements">
-              <Input placeholder="0" disabled className="bg-gray-100" />
-            </Form.Item>
-          </Col>
-          <Col span={12}>
-            <Form.Item className='font-bold text-[#515B6D] text-xs' label="Debt Review">
-              <Input placeholder="None" disabled className="bg-gray-100" />
-            </Form.Item>
-          </Col>
-          <Col span={12}>
-            <Form.Item className='font-bold text-[#515B6D] text-xs' label="Court Notices">
-              <Input placeholder="0" disabled className="bg-gray-100" />
-            </Form.Item>
-          </Col>
-          <Col span={12}>
-            <Form.Item className='font-bold text-[#515B6D] text-xs' label="Installments">
-              <Input placeholder="R 1 845.00" disabled className="bg-gray-100" />
-            </Form.Item>
-          </Col>
-          <Col span={12}>
-            <Form.Item className='font-bold text-[#515B6D] text-xs' label="Arrears">
-              <Input placeholder="R 0.00" disabled className="bg-gray-100" />
-            </Form.Item>
-          </Col>
-          <Col span={12}>
-            <Form.Item className='font-bold text-[#515B6D] text-xs' label="Total Debt">
-              <Input placeholder="R 28 324.00" disabled className="bg-gray-100" />
-            </Form.Item>
-          </Col>
-        </Row>
-      </Form>
+
     </div>
   );
 };

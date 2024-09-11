@@ -15,16 +15,20 @@ const ScreeningSummary = () => {
       name: "John Smith",
       details: [
         { label: "Identification Number", value: "8502021234087" },
-        { label: "Deceased Date", value: "N/A" },
         { label: "First Name", value: "John" },
-        { label: "Last Name", value: "Smith" },
         { label: "Gender", value: "Male" },
+        { label: "Residential Address", value: "123 Main Street" },
+        { label: "Deceased Date", value: "N/A" },
+        
+        { label: "Last Name", value: "Smith" },
         { label: "Marital Status", value: "Single" },
-        { label: "Address", value: "123 Main Street" },
+       
+       
+      
       ],
       borderColor: null,
       checkIcon: false,
-      height: 400, // Specific height for "Main Applicant"
+      height: 370, // Specific height for "Main Applicant"
     },
     {
       title: "Identification Verification",
@@ -32,7 +36,7 @@ const ScreeningSummary = () => {
       comments: "The South African ID number 8502021234087 is valid and matches the records from the Department of Home Affairs.",
       borderColor: "#03EC44",
       checkIcon: true,
-      height: 300, // Default height for other cards
+      height: 270, // Default height for other cards
     },
     {
       title: "Credit Report",
@@ -42,7 +46,7 @@ const ScreeningSummary = () => {
       comments: "No adverse information found on the credit report. Credit history is positive.",
       borderColor: "#03EC44",
       checkIcon: true,
-      height: 300, // Default height for other cards
+      height: 270, // Default height for other cards
     },
     {
       title: "Occupants and Pets",
@@ -52,7 +56,7 @@ const ScreeningSummary = () => {
       comments: "One additional occupant or pet indicated.",
       borderColor: "#03EC44",
       checkIcon: true,
-      height: 300, // Default height for other cards
+      height: 270, // Default height for other cards
     }
   ];
 
@@ -64,7 +68,7 @@ const ScreeningSummary = () => {
       creditScore: "674",
       progress: 50, // Progress value (for example, 70%)
       checkIcon: false,
-      height: 400, // Specific height for "Screening Summary"
+      height: 370, // Specific height for "Screening Summary"
     },
     {
       title: "Employment Verification",
@@ -77,7 +81,7 @@ const ScreeningSummary = () => {
       comments: "Employment details confirmed with HR contact.",
       borderColor: "#03EC44",
       checkIcon: true,
-      height: 300, // Default height for other cards
+      height: 270, // Default height for other cards
     },
     {
       title: "Affordability Check",
@@ -85,14 +89,14 @@ const ScreeningSummary = () => {
       comments: "Affordability assessment passed.",
       borderColor: "#03EC44",
       checkIcon: true,
-      height: 300, // Default height for other cards
+      height: 270, // Default height for other cards
     }
   ];
 
   const thirdColumnForm = {
     title: "Credit Score",
     progress:50,
-    height: 1030 // Default height for the form card
+    height: 940 // Default height for the form card
   };
 
   return (
@@ -114,10 +118,10 @@ const ScreeningSummary = () => {
               </div>
               {index === 0 ? (
                 <>
-                  <div className='bg-[#F6F6F6] p-3 rounded-lg text-[#8F9098]'>
+                  <div className='bg-[#F6F6F6] p-3 mt-4 rounded-lg text-[#8F9098]'>
                     {card.name}
                   </div>
-                  <div className="flex justify-between pr-6 pl-2 mt-4 rounded-lg">
+                  <div className="flex justify-between pr-2 pl-2 mt-4 rounded-lg">
                     <div>
                       {card.details.slice(0, 4).map((detail, i) => (
                         <div key={i} className="mt-2">
@@ -182,17 +186,17 @@ const ScreeningSummary = () => {
               </div>
               {card.title === "Screening Summary" && (
                 <>
-                  <p className='text-[#59606E] text-base font-bold'>
-                    Applicant: <span className='text-[#59606E] text-base font-normal'>{card.applicant}</span>
+                  <p className='text-[#59606E] text-base leading-4 font-bold'>
+                    Applicant: <span className='text-[#59606E] leading-5 text-base font-normal'>{card.applicant}</span>
                   </p>
-                  <p className='text-[#59606E] text-base font-bold'>
-                    Identification Number: <span className='text-[#59606E] text-base font-normal'>{card.idNumber}</span>
+                  <p className='text-[#59606E] text-base leading-4 font-bold'>
+                    Identification Number: <span className='text-[#59606E] leading-5 text-base font-normal'>{card.idNumber}</span>
                   </p>
-                  <p className='text-[#59606E] text-base font-bold'>
-                    Credit Score: <span className='text-[#59606E] text-base font-normal'>{card.creditScore}</span>
+                  <p className='text-[#59606E] text-base leading-4 font-bold'>
+                    Credit Score: <span className='text-[#59606E] leading-4 text-base font-normal'>{card.creditScore}</span>
                   </p>
                   {/* Progress Circle */}
-                  <div className='mt-14 bg-[#F6F6F6] rounded-2xl p-3 flex items-center flex-1 gap-4'>
+                  <div className='mt-8 bg-[#F6F6F6] rounded-2xl p-2 flex items-center flex-1 gap-2'>
                     <div>
                       <div className='relative w-fit'>
                         <Progress
@@ -210,9 +214,9 @@ const ScreeningSummary = () => {
                       <p className='text-[#03EC44] pt-1'>Low Risk</p>
                     </div>
 
-                    <div className='flex-0.7 leading-4 text-[#515B6D]'>
-                      <h3 className='font-bold'>Suitability as a Tenant</h3>
-                      John Smith is a highly suitable candidate for tenancy. Overall, John Smith presents a low-risk profile with verified credentials, stable employment, and positive rental history, making him an excellent candidate for tenancy.
+                    <div >
+                      <h3 className='font-bold text-[#515B6D]'>Suitability as a Tenant</h3>
+                      <p className='flex-0.7 leading-4 text-[#515B6D]'>John Smith is a highly suitable candidate for tenancy. Overall, John Smith presents a low-risk profile with verified credentials, stable employment, and positive rental history, making him an excellent candidate for tenancy.</p>
                     </div>
                   </div>
                 </>
@@ -221,7 +225,7 @@ const ScreeningSummary = () => {
               {card.title === "Employment Verification" || card.title === "Affordability Check" ? (
                 <>
                   <p className='text-[#59606E] text-base font-bold leading-5'>
-                    Status:<span className='text-[#59606E] text-base leading-5 font-normal'> {card.status}</span>
+                    Status:<span className='text-[#59606E] text-base leading-4 font-normal'> {card.status}</span>
                   </p>
                   {card.employer && (
                     <p className='text-[#59606E] text-base leading-5 font-bold'>
@@ -240,7 +244,7 @@ const ScreeningSummary = () => {
                   )}
                   {card.income && (
                     <p className='text-[#59606E] text-base  leading-5 font-bold'>
-                      Net Monthly Income:<span className='text-[#59606E] font-normal'> {card.income}</span>
+                      Net Monthly Income (After Deductions):<span className='text-[#59606E] font-normal'> {card.income}</span>
                     </p>
                   )}
                   {card.yearsOfEmployment && (
@@ -248,7 +252,7 @@ const ScreeningSummary = () => {
                       Years of Employment:<span className='text-[#59606E] font-normal'> {card.yearsOfEmployment}</span>
                     </p>
                   )}
-                  <p className='text-[#59606E] leading-5 text-base font-bold'>
+                  <p className='text-[#59606E] leading-4 text-base font-bold'>
                     Comments:<span className='text-[#59606E] text-base leading-5 font-normal'> {card.comments}</span>
                   </p>
                 </>
@@ -265,7 +269,7 @@ const ScreeningSummary = () => {
             </div>
             <div className=''>
              <CreditScore/>
-             <div className='mt-14 bg-[#F6F6F6] rounded-2xl p-3 flex items-center flex-1 gap-4'>
+             <div className='mt-10 bg-[#F6F6F6] rounded-2xl p-2 flex items-center flex-1 gap-2'>
                     <div>
                       <div className='relative w-fit'>
                         <Progress

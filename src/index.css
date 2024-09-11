@@ -17,4 +17,13 @@ body {
   width: 100%;
   box-sizing: border-box;
 }
+.custom-card .ant-card-body {
+  padding: 16px; /* 16px padding */
+}
+.ant-form-item-label > label {
+  color: #6B7280 !important; /* Use !important to force the override */
+  font-size: 10px !important; /* Use !important to force the override */
+  font-weight: bold !important; /* Keep the font bold */
+  line-height: 13px;
+}
 
