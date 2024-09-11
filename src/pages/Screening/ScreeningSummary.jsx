@@ -186,17 +186,17 @@ const ScreeningSummary = () => {
               </div>
               {card.title === "Screening Summary" && (
                 <>
-                  <p className='text-[#59606E] text-base leading-4 font-bold'>
+                  <p className='text-[#59606E] text-base xl:leading-6 leading-4 font-bold'>
                     Applicant: <span className='text-[#59606E] leading-5 text-base font-normal'>{card.applicant}</span>
                   </p>
-                  <p className='text-[#59606E] text-base leading-4 font-bold'>
+                  <p className='text-[#59606E] text-base xl:leading-6 leading-4 font-bold'>
                     Identification Number: <span className='text-[#59606E] leading-5 text-base font-normal'>{card.idNumber}</span>
                   </p>
-                  <p className='text-[#59606E] text-base leading-4 font-bold'>
+                  <p className='text-[#59606E] text-base xl:leading-6 leading-4 font-bold'>
                     Credit Score: <span className='text-[#59606E] leading-4 text-base font-normal'>{card.creditScore}</span>
                   </p>
                   {/* Progress Circle */}
-                  <div className='mt-8 bg-[#F6F6F6] rounded-2xl p-2 flex items-center flex-1 gap-2'>
+                  <div className='mt-8 bg-[#F6F6F6] xl:mt-20 2xl:text-md 2xl:leading-8 rounded-2xl p-2 flex items-center flex-1 gap-2'>
                     <div>
                       <div className='relative w-fit'>
                         <Progress
@@ -269,7 +269,7 @@ const ScreeningSummary = () => {
             </div>
             <div className=''>
              <CreditScore/>
-             <div className='mt-10 bg-[#F6F6F6] rounded-2xl p-2 flex items-center flex-1 gap-2'>
+             <div className='mt-6 bg-[#F6F6F6] rounded-2xl p-2 flex items-center flex-1 gap-2'>
                     <div>
                       <div className='relative w-fit'>
                         <Progress
@@ -287,7 +287,7 @@ const ScreeningSummary = () => {
                       <p className='text-[#03EC44] font-bold pl-3 pt-1'>Good</p>
                     </div>
 
-                    <div className='flex-0.7 leading-4 text-[#515B6D]'>
+                    <div className='flex-0.7 xl:leading-6 text-[#515B6D]'>
                       
                       The credit score meets the requirements. You have a good  credit history, which positively impacts your screening. You can now proceed to the next step of the screening process.
                     </div>

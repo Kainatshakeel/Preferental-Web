@@ -8,7 +8,7 @@ const CreditScoreForm = () => {
   return (
     <div className="">
       {/* Credit Score Header */}
-      <div className="text-center mb-6 mt-4">
+      <div className="text-center mb-6 mt-2">
 
       <div className="relative flex justify-center mb-4">
   <GaugeComponent
@@ -101,7 +101,7 @@ const CreditScoreForm = () => {
 
     
  
-      <Form layout="vertical" className='mt-8'>
+      <Form layout="vertical" className='mt-6'>
   <Row gutter={[16, 0]}>
     <Col span={12}>
       <Form.Item
@@ -110,55 +110,55 @@ const CreditScoreForm = () => {
         labelAlign="left"
         style={{ marginBottom: '4px'  }}
       >
-        <Input placeholder="0" disabled className="bg-gray-100 mb-0" style={{ border:'none' }} />
+        <Input placeholder="0" disabled className="bg-gray-100 p-2" style={{ border:'none' }} />
       </Form.Item>
     </Col>
     <Col span={12}>
       <Form.Item  label="Fraud Notices" style={{ marginBottom: '8px' }}>
-        <Input placeholder="0" disabled className="bg-gray-100"  style={{ border:'none' }} />
+        <Input placeholder="0" disabled className="bg-gray-100 p-2"  style={{ border:'none' }} />
       </Form.Item>
     </Col></Row><Row gutter={[16, 0]}>
     <Col span={12}>
       <Form.Item  label="Loan Accounts" style={{ marginBottom: '8px' }}>
-        <Input placeholder="0" disabled className="bg-gray-100" style={{ border:'none' }} />
+        <Input placeholder="0" disabled className="bg-gray-100 p-2" style={{ border:'none' }} />
       </Form.Item>
     </Col>
     <Col span={12}>
       <Form.Item  label="Consumer Accounts" style={{ marginBottom: '8px' }}>
-        <Input placeholder="5" disabled className="bg-gray-100" style={{ border:'none' }} />
+        <Input placeholder="5" disabled className="bg-gray-100 p-2" style={{ border:'none' }} />
       </Form.Item>
     </Col></Row><Row gutter={[16, 0]}>
     <Col span={12}>
       <Form.Item  label="Judgements" style={{ marginBottom: '8px' }}>
-        <Input placeholder="0" disabled className="bg-gray-100" style={{ border:'none' }}/>
+        <Input placeholder="0" disabled className="bg-gray-100 p-2" style={{ border:'none' }}/>
       </Form.Item>
     </Col>
     <Col span={12}>
       <Form.Item  label="Debt Review" style={{ marginBottom: '8px' }}>
-        <Input placeholder="None" disabled className="bg-gray-100" style={{ border:'none' }} />
+        <Input placeholder="None" disabled className="bg-gray-100 p-2" style={{ border:'none' }} />
       </Form.Item>
     </Col></Row>
     <Row gutter={[16, 0]}>
     <Col span={12}>
       <Form.Item  label="Court Notices" style={{ marginBottom: '8px' }}>
-        <Input placeholder="0" disabled className="bg-gray-100"style={{ border:'none' }} />
+        <Input placeholder="0" disabled className="bg-gray-100 p-2" style={{ border:'none' }} />
       </Form.Item>
     </Col></Row>
     <Row gutter={[16, 0]}>
     <Col span={12}>
       <Form.Item label="Installments"style={{ marginBottom: '8px' }}>
-        <Input placeholder="R 1 845.00" disabled className="bg-gray-100" style={{ border:'none' }} />
+        <Input placeholder="R 1 845.00" disabled className="bg-gray-100 p-2" style={{ border:'none' }} />
       </Form.Item>
     </Col>
     <Col span={12}>
       <Form.Item  label="Arrears" style={{ marginBottom: '8px' }}>
-        <Input placeholder="R 0.00" disabled className="bg-gray-100" style={{ border:'none' }}/>
+        <Input placeholder="R 0.00" disabled className="bg-gray-100 p-2" style={{ border:'none' }}/>
       </Form.Item>
     </Col></Row>
     <Row gutter={[16, 0]}>
     <Col span={12}>
       <Form.Item  label="Total Debt" >
-        <Input placeholder="R 28 324.00" disabled className="bg-gray-100" style={{ border:'none' }}/>
+        <Input placeholder="R 28 324.00" disabled className="bg-gray-100 p-2" style={{ border:'none' }}/>
       </Form.Item>
     </Col></Row>
   {/* </Row> */}
