@@ -69,11 +69,18 @@ import React from "react";
 import { Layout, Button, Typography } from "antd";
 import { RightCircleOutlined } from "@ant-design/icons";
 import { image } from "../assets/image";
+import { useNavigate } from "react-router-dom";
 
 const { Content } = Layout;
 const { Paragraph } = Typography;
 
 const Page1 = () => {
+  const navigate = useNavigate();
+
+  const handleButtonClick = () => {
+    navigate("/dashboard"); // Navigates to the About page
+  };
+
   return (
     <Layout className="max-w-full min-w-screen p-6 h-full lg:h-screen bg-gradient-to-b from-[#E2E8F0] to-[#FFFFFF]">
       <Content className="flex justify-center items-center lg:px-10 sm:px-2 xs:px-3">
@@ -92,6 +99,7 @@ const Page1 = () => {
                 type="primary"
                 className="bg-gradient-to-r from-[#2BBDF2] to-[#1988FE] font-lato text-white text-lg px-4 py-2 rounded-lg w-full lg:h-14 h-16"
                 size="large"
+                onClick={handleButtonClick}
               >
                 Start Screening Now
                 <RightCircleOutlined

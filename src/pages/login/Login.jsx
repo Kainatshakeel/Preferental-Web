@@ -1,15 +1,16 @@
 import React, { useState } from "react";
-import { Button, Checkbox, Form, Radio } from "antd";
-import { GoogleOutlined, AppleFilled } from "@ant-design/icons";
+import { Button, Checkbox, Form, Input, Radio } from "antd";
+import { AppleFilled } from "@ant-design/icons";
 import TextField from "@mui/material/TextField";
 import { image } from "../../assets/image";
+import CustomInput from "../../Components/Textfield";
 import { styled } from "@mui/material/styles";
 
-const CustomTextField = styled(TextField)({
-  "& .MuiOutlinedInput-root": {
-    borderRadius: "8px",
-  },
-});
+// const CustomTextField = styled(TextField)({
+//   "& .MuiOutlinedInput-root": {
+//     borderRadius: "8px",
+//   },
+// });
 
 const Login = () => {
   const [form] = Form.useForm();
@@ -31,16 +32,9 @@ const Login = () => {
     }
   };
 
-  // Reset form to the initial step when "Register" button is clicked
-  // const handleRegisterClick = () => {
-  //   setIsLogin(false);
-  //   setShowDetailsForm(false); // Go back to radio button step
-  //   setSelectedType(null); // Clear any selected type
-  // };
-
   return (
     <div className="flex flex-col lg:flex-row max-h-auto min-h-screen">
-      <div className="flex-1 bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center sm:h-screen h-full lg:h-auto">
+      <div className="flex-1 bg-gradient-to-b from-[#2BBDF2] to-[#1988FE] flex items-center justify-center sm:h-screen h-full lg:h-auto">
         <div>
           <img
             src={image.LogoWhite}
@@ -50,13 +44,14 @@ const Login = () => {
         </div>
       </div>
 
-      <div className="flex-1 flex justify-center lg:items-center   sm:items-start bg-gradient-to-b from-[#E2E8F0] to-[#FFFFFF]  pt-6 p-0 m-0">
-        <div className="w-[23vw] h-lg:w-[22vw] h-md:w-[33vw] h-sm:w-[70vh] bg-white p-10 rounded-lg shadow-lg">
-          <div className="bg-[#E2E8F0] p-1 rounded-full mb-4 h-14 flex justify-between">
+      <div className="flex-1 flex justify-center lg:items-center sm:items-start p-10 bg-gradient-to-b from-[#E2E8F0] to-[#FFFFFF] m-0">
+        {/* <div className="w-[23vw] bg-white h-lg:w-[22vw] h-md:w-[33vw] h-sm:w-[25vw] h-sm:h-[60vh]  px-10 py-5 rounded-lg shadow-lg"> */}
+        <div className="w-[380px] bg-white h-auto  px-10 py-5 rounded-lg shadow-lg">
+          <div className="bg-[#E2E8F0] p-1 rounded-full mb-3 h-12 flex justify-between">
             <button
-              className={`w-1/2 text-center py-2 rounded-full transition-colors duration-300 ${
+              className={`w-1/2 text-center py-2 font-lato font-semibold rounded-full transition-colors duration-300 ${
                 isLogin
-                  ? "bg-white border border-blue-400 text-blue-500"
+                  ? "bg-white border border-[#2BBDF2] text-[#1988FE]"
                   : "text-gray-500"
               }`}
               onClick={() => setIsLogin(true)}
@@ -64,9 +59,9 @@ const Login = () => {
               Login
             </button>
             <button
-              className={`w-1/2 text-center py-2 outline-2 rounded-full transition-colors duration-300 ${
+              className={`w-1/2 text-center py-2 outline-2 rounded-full font-lato font-semibold transition-colors duration-300 ${
                 !isLogin
-                  ? "bg-white border border-blue-400 text-blue-500"
+                  ? "bg-white border border-[#2BBDF2] text-[#1988FE]"
                   : "text-gray-500"
               }`}
               onClick={() => setIsLogin(false)} // Reset the form on Register click
@@ -76,8 +71,9 @@ const Login = () => {
           </div>
 
           {isLogin ? (
-            <Form
+            <form
               form={form}
+              className="font-lato"
               name="login"
               initialValues={{ remember: true }}
               onFinish={(values) => {
@@ -90,6 +86,7 @@ const Login = () => {
             >
               <Form.Item
                 name="email"
+                className="mb-2"
                 rules={[
                   {
                     required: true,
@@ -98,15 +95,11 @@ const Login = () => {
                 ]}
                 hasFeedback
               >
-                <CustomTextField
-                  size="small"
-                  label="Email"
-                  margin="normal"
-                  className="w-full"
-                />
+                <CustomInput label="Email" size="small" />
               </Form.Item>
 
               <Form.Item
+                className=" mb-4"
                 name="password"
                 rules={[
                   {
@@ -116,24 +109,22 @@ const Login = () => {
                 ]}
                 hasFeedback
               >
-                <CustomTextField
-                  size="small"
-                  label="Password"
-                  type="password"
-                  className="w-full"
-                />
+                <CustomInput size="small" label="Password" />
               </Form.Item>
 
-              <div className="flex justify-between items-center mb-4">
+              <div className="flex justify-between mb-4 items-center">
                 <Form.Item
                   name="remember"
                   valuePropName="unchecked"
-                  className="border border-blue-400"
+                  className="border border-[#2BBDF2]"
                   noStyle
                 >
-                  <Checkbox>Remember me</Checkbox>
+                  <Checkbox className="text-xs">Remember me</Checkbox>
                 </Form.Item>
-                <a href="#" className="text-blue-500 hover:underline">
+                <a
+                  href="#"
+                  className="font-lato text-[#2BBDF2] text-xs hover:underline"
+                >
                   Forgot Password?
                 </a>
               </div>
@@ -142,21 +133,21 @@ const Login = () => {
                 <Button
                   type="primary"
                   htmlType="submit"
-                  className="w-full h-12 rounded-lg bg-gradient-to-r from-blue-500 to-cyan-500 border-none"
+                  className="w-full h-10 -mb-4 rounded-lg bg-gradient-to-r from-[#2BBDF2] to-[#1988FE] border-none"
                 >
                   Login
                 </Button>
               </Form.Item>
               {/* Divider for Social Login */}
-              <div className="text-center text-gray-500 flex flex-col-3 my-4">
+              <div className="text-center text-gray-500 flex flex-col-3 text-xs p-1 mb-3 ">
                 <hr
                   className="m-auto"
-                  style={{ borderTop: "1px solid #d9d9d9", width: "96px" }}
+                  style={{ borderTop: "1px solid #d9d9d9", width: "80px" }}
                 />
                 or login with
                 <hr
                   className="m-auto"
-                  style={{ borderTop: "1px solid #d9d9d9", width: "96px" }}
+                  style={{ borderTop: "1px solid #d9d9d9", width: "80px" }}
                 />
               </div>
 
@@ -167,21 +158,21 @@ const Login = () => {
                   icon={
                     <img src={image.Google} alt="Google" className="w-6 h-6" />
                   }
-                  className="w-full h-14"
+                  className="w-full text-xs font-lato h-14 h-sm:h-12"
                 >
                   Google
                 </Button>
                 <Button
                   shape="round"
                   icon={<AppleFilled style={{ fontSize: "20px" }} />}
-                  className="w-full h-14"
+                  className="w-full text-xs font-lato h-14 h-sm:h-12"
                 >
                   Apple
                 </Button>
               </div>
-            </Form>
+            </form>
           ) : (
-            <Form
+            <form
               name="register"
               initialValues={{ remember: true }}
               onFinish={(values) => {
@@ -202,12 +193,11 @@ const Login = () => {
                       <Radio.Button
                         value="Landlord"
                         name="landlord"
-                        className={`h-16 w-full p-4 rounded-lg text-center ${
-                          selectedType === "Landlord"
-                            ? "bg-blue-500 text-white"
-                            : "bg-gray-100"
-                        }`}
+                        className={`h-16 w-full p-5 rounded-lg  text-center font-lato text-sm 
+        ${selectedType === "Landlord" ? "bg-[#2BBDF2] text-white" : "bg-[#FFFFFF] text-[#59606E]"} 
+        hover:text-[#2BBDF2] hover:border-[#2BBDF2] focus:outline-none focus:ring-2 focus:ring-[#2BBDF2]`}
                       >
+                        {" "}
                         Landlord
                       </Radio.Button>
                     </Form.Item>
@@ -216,11 +206,9 @@ const Login = () => {
                       <Radio.Button
                         value="Tenant"
                         name="tenant"
-                        className={`h-16 w-full p-4 rounded-lg text-center ${
-                          selectedType === "Tenant"
-                            ? "bg-blue-500 text-white"
-                            : "bg-gray-100"
-                        }`}
+                        className={`h-16 w-full p-5 rounded-lg  text-center font-lato text-sm 
+        ${selectedType === "Landlord" ? "bg-[#2BBDF2] text-white" : "bg-[#FFFFFF] text-[#59606E]"} 
+        hover:text-[#2BBDF2] hover:border-[#2BBDF2] focus:outline-none focus:ring-2 focus:ring-[#2BBDF2]`}
                       >
                         Tenant
                       </Radio.Button>
@@ -230,11 +218,9 @@ const Login = () => {
                       <Radio.Button
                         value="Agent"
                         name="agent"
-                        className={`h-16 w-full p-4 rounded-lg text-center ${
-                          selectedType === "Agent"
-                            ? "bg-blue-500 text-white"
-                            : "bg-gray-100"
-                        }`}
+                        className={`h-16 w-full p-5 rounded-lg  text-center font-lato text-sm 
+        ${selectedType === "Landlord" ? "bg-[#2BBDF2] text-white" : "bg-[#FFFFFF] text-[#59606E]"} 
+        hover:text-[#2BBDF2] hover:border-[#2BBDF2] focus:outline-none focus:ring-2 focus:ring-[#2BBDF2]`}
                       >
                         Agent
                       </Radio.Button>
@@ -250,7 +236,7 @@ const Login = () => {
                       type="primary"
                       htmlType="button"
                       onClick={handleContinue}
-                      className="w-full h-12 rounded-lg bg-gradient-to-r from-blue-500 to-cyan-500 border-none"
+                      className="w-full h-12 rounded-lg bg-gradient-to-r from-[#2BBDF2] to-[#1988FE] border-none"
                     >
                       Continue
                     </Button>
@@ -260,7 +246,7 @@ const Login = () => {
                 <>
                   <Form.Item
                     name="firstname"
-                    className=" p-2"
+                    className="mb-auto "
                     rules={[
                       {
                         required: true,
@@ -268,10 +254,8 @@ const Login = () => {
                       },
                     ]}
                   >
-                    <CustomTextField
+                    <CustomInput
                       label="First Name"
-                      variant="outlined"
-                      fullWidth
                       size="small"
                       margin="dense"
                     />
@@ -279,7 +263,7 @@ const Login = () => {
 
                   <Form.Item
                     name="lastname"
-                    className=" p-2"
+                    className="mb-auto  "
                     rules={[
                       {
                         required: true,
@@ -287,10 +271,8 @@ const Login = () => {
                       },
                     ]}
                   >
-                    <CustomTextField
+                    <CustomInput
                       label="Last Name"
-                      variant="outlined"
-                      fullWidth
                       size="small"
                       margin="dense"
                     />
@@ -298,7 +280,7 @@ const Login = () => {
 
                   <Form.Item
                     name="email"
-                    className=" p-2"
+                    className=" mb-auto "
                     rules={[
                       {
                         required: true,
@@ -310,9 +292,8 @@ const Login = () => {
                       },
                     ]}
                   >
-                    <CustomTextField
+                    <CustomInput
                       label="Email Address"
-                      variant="outlined"
                       fullWidth
                       size="small"
                       margin="dense"
@@ -321,7 +302,7 @@ const Login = () => {
 
                   <Form.Item
                     name="mobile"
-                    className=" p-2"
+                    className="mb-auto  "
                     rules={[
                       {
                         required: true,
@@ -329,9 +310,8 @@ const Login = () => {
                       },
                     ]}
                   >
-                    <CustomTextField
+                    <CustomInput
                       label="Mobile Number"
-                      variant="outlined"
                       fullWidth
                       size="small"
                       margin="dense"
@@ -340,7 +320,7 @@ const Login = () => {
 
                   <Form.Item
                     name="password"
-                    className=" p-2"
+                    className="mb-auto "
                     rules={[
                       {
                         required: true,
@@ -348,10 +328,9 @@ const Login = () => {
                       },
                     ]}
                   >
-                    <CustomTextField
+                    <CustomInput
                       label="Create Password"
                       type="password"
-                      variant="outlined"
                       fullWidth
                       size="small"
                       margin="dense"
@@ -359,7 +338,7 @@ const Login = () => {
                   </Form.Item>
                   <Form.Item
                     name="password"
-                    className=" p-2"
+                    className="mb-auto  "
                     rules={[
                       {
                         required: true,
@@ -367,21 +346,20 @@ const Login = () => {
                       },
                     ]}
                   >
-                    <CustomTextField
+                    <CustomInput
                       label="Confirm Password"
                       type="password"
-                      variant="outlined"
                       fullWidth
                       size="small"
                       margin="dense"
                     />
                   </Form.Item>
 
-                  <div className="flex items-center m-2">
-                    <span className="text-sm  text-gray-600">
-                      <Checkbox color="primary" />
+                  <div className="flex items-center">
+                    <Checkbox color="primary" />
+                    <span className="text-xs font-lato mt-4 ml-2 text-gray-600">
                       By creating an account, you are accepting{" "}
-                      <a href="#" className="text-blue-500">
+                      <a href="#" className="text-[#2BBDF2] text-xs font-lato">
                         terms & conditions
                       </a>
                     </span>
@@ -390,19 +368,18 @@ const Login = () => {
                   <Button
                     type="primary"
                     htmlType="submit"
-                    className="w-full h-10 mt-1 rounded-lg bg-gradient-to-r from-blue-500 to-cyan-500 border-none"
+                    className="w-full h-10 mt-1 font-lato rounded-lg bg-gradient-to-r from-[#2BBDF2] to-[#1988FE] border-none"
                   >
                     Register
                   </Button>
                 </>
               )}
-            </Form>
+            </form>
           )}
         </div>
-      </div>
-
-      <div className="fixed right-7 bottom-1 lg:right-2 text-gray-500 text-sm">
-        V2.0.0|2024 ©Preferental Technologies (Pty) Ltd.
+        <div className="fixed right-7 bottom-1 font-lato text-[#92989F] lg:right-2 text-base">
+          V2.0.0|2024 ©Preferental Technologies (Pty) Ltd.
+        </div>
       </div>
     </div>
   );
