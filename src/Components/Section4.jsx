@@ -10,12 +10,12 @@ const HowItWorks = () => {
           <div className="lg:w-[60%] space-y-8">
             <div className=" flex justify-center text-center sm:text-center xs:text-center md:text-center lg:text-start lg:w-[40vw] w-full  md:w-[48vw]  flex-col sm:space-y-2">
               <h2
-                className="text-3xl font-lato w-60 lg:w-full xs:w-72  m-auto mt-8 font-semibold mb-2 sm:text-4xl"
+                className="text-3xl font-lato w-60 lg:w-full xs:w-72  m-auto lg:mt-20 font-semibold mb-2 sm:text-4xl"
                 style={{ color: "#FFF400" }}
               >
                 Get the Preferental App
               </h2>
-              <p className="text-xl w-full text-white lg:w-[45vw] 2xl:w-[32vw] xl:w-[36vw] font-lato  font-semibold 2xl:text-2xl">
+              <p className="text-xl w-full text-white lg:w-[45vw] 2xl:w-[32vw] xl:w-[36vw] font-lato 2xl:text-2xl">
                 Manage tenant screenings on the go with our mobile app,
                 available on both Apple and Google Play stores.
               </p>
@@ -60,11 +60,11 @@ const HowItWorks = () => {
           </div>
 
           <div className="flex justify-center lg:w-[60%] ">
-            <div className=" w-[100%] sm:w-[60vw]  lg:mt-6 md:w-[50vw] lg:w-[30vw]">
+            <div className=" w-[100%] sm:w-[60vw]  md:w-[50vw] xl:mt-16 lg:mt-16 2xl:mt-20 lg:w-[30vw]">
               <img
                 src={image.PhoneMockup}
                 alt="Mobile App"
-                className="h-auto mt-10 "
+                className="h-auto  "
               />{" "}
             </div>
           </div>

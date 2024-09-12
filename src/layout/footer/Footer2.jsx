@@ -122,13 +122,13 @@ const AppFooter = () => {
     <section>
       {/* For larger screens */}
       <div className="hidden lg:block">
-        <Row className="flex flex-row bg-white justify-center">
+        <Row className="flex flex-row bg-white h-28 justify-center">
           <Col
             xs={16}
             sm={16}
             md={5}
             lg={9}
-            className="flex  lg:mt-10 mt-4 mb-3 lg:justify-end sm:justify-center"
+            className="flex  lg:mt-10 mt- mb-3 lg:justify-end sm:justify-center"
           >
             <h3 className="font-semibold  font-Lato text-[#555555] text-3xl lg:text-4xl xl:text-4xl 2xl:text-5xl text-center">
               Our Screening Partners:
@@ -145,7 +145,7 @@ const AppFooter = () => {
               <img
                 src={image.Tpnlogo}
                 alt="TPN"
-                className="h-8 w-28 sm:h-8 sm:w-24 sm:mb-0 lg:h-10 lg:w-32"
+                className="h-8 w-28 sm:h-8 sm:w-24 sm:mb-0 lg:h-9 lg:w-32"
               />
               <img
                 src={image.Payfast}
@@ -203,12 +203,14 @@ const AppFooter = () => {
             xs={24}
             sm={24}
             md={15}
-            lg={12}
-            className="flex flex-col w-auto sm:px-0 xs:px-0 md:px-24 lg:px-32 xl:px-32 2xl:px-32 sm:flex-row  sm:items-center"
+            lg={14}
+            className="flex flex-col  sm:px-0  md:px-24  lg:px-32 xl:px-32 2xl:px-32 sm:flex-row sm:items-center"
           >
             <ul className="flex flex-col font-lato sm:flex-row justify-center items-center sm:text-center text-xl text-[#555555] sm:text-2xl md:text-sm font-semibold space-y-8 sm:space-y-0 sm:space-x-8 md:space-x-14">
               <li>
-                <a href="how-it-works">How it works</a>
+                <a className="" href="how-it-works">
+                  How it works
+                </a>
               </li>
               <li>
                 <a href="benefits">Benefits</a>
@@ -226,7 +228,7 @@ const AppFooter = () => {
             xs={24}
             sm={24}
             md={12}
-            lg={10}
+            lg={8}
             className="flex md:justify-end justify-center mt-3  md:mt-0"
           >
             <div className="flex justify-center space-x-5  ">
@@ -302,12 +304,12 @@ const AppFooter = () => {
           </Col>
         </Row>
 
-        <hr className="border-t-1 border-gray-300 my-4" />
+        <hr className="border-t-1 border-gray-600 my-4 mx-32 md:hidden lg:hidden" />
         <Row className="px-6 py-5 h-32 flex">
           <Col
             xs={24}
             md={12}
-            lg={10}
+            lg={13}
             xl={12}
             className="flex lg:px-32 md:justify-center justify-center lg:justify-start "
           >
@@ -324,7 +326,7 @@ const AppFooter = () => {
             xs={24}
             sm={24}
             md={20}
-            lg={12}
+            lg={9}
             xl={10}
             className="flex justify-center md:justify-center lg:justify-end"
           >

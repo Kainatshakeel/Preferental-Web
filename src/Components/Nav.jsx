@@ -18,8 +18,8 @@ const Navbar = () => {
   };
 
   return (
-    <Header className="bg-white sm:bg-transparent items-start h-20 mx-4  rounded-md mb-5 md:static sticky top-3 p-2 z-10">
-      <div className="flex items-center mx-1 mt-2 justify-between">
+    <Header className="bg-white  sm:bg-transparent items-start h-20 mx-4  rounded-md mb-5 md:static sticky top-3 p-2 z-10">
+      <div className="flex items-center mb-3 justify-between">
         <div className="text-center ">
           <img width={"60%"} className="h-[80%] " src={image.Logo} alt="Logo" />
         </div>

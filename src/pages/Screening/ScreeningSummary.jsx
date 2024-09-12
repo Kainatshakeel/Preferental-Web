@@ -236,7 +236,7 @@ const ScreeningSummary = () => {
                     </span>
                   </p>
                   {/* Progress Circle */}
-                  <div className="mt-8 bg-[#F6F6F6] rounded-2xl p-2 flex items-center flex-1 gap-2">
+                  <div className="mt-8 bg-[#F6F6F6] rounded-2xl 2xl:text-lg w-[25vw]  p-2 flex items-center flex-1 gap-2">
                     <div>
                       <div className="relative w-fit">
                         <Progress

@@ -72,45 +72,34 @@ const Login = () => {
 
           {isLogin ? (
             <form
-              form={form}
               className="font-lato"
               name="login"
-              initialValues={{ remember: true }}
-              onFinish={(values) => {
-                console.log("Form Submitted:", values);
-                form.resetFields();
-              }}
-              onFinishFailed={(errorInfo) => {
-                console.log("Failed:", errorInfo);
-              }}
+              // initialValues={{ remember: true }}
+              // onFinish={(values) => {
+              //   console.log("Form Submitted:", values);
+              //   form.resetFields();
+              // }}
+              // onFinishFailed={(errorInfo) => {
+              //   console.log("Failed:", errorInfo);
+              // }}
             >
-              <Form.Item
-                name="email"
-                className="mb-2"
-                rules={[
-                  {
-                    required: true,
-                    message: "Please enter your email!",
-                  },
-                ]}
-                hasFeedback
-              >
-                <CustomInput label="Email" size="small" />
-              </Form.Item>
+              <div>
+                <CustomInput
+                  label="Email"
+                  error
+                  helperText="Incorrect entry."
+                  size="small"
+                />
+              </div>
 
-              <Form.Item
-                className=" mb-4"
-                name="password"
-                rules={[
-                  {
-                    required: true,
-                    message: "Please enter your password!",
-                  },
-                ]}
-                hasFeedback
-              >
-                <CustomInput size="small" label="Password" />
-              </Form.Item>
+              <div>
+                <CustomInput
+                  size="small"
+                  error
+                  helperText="Incorrect entry."
+                  label="Password"
+                />
+              </div>
 
               <div className="flex justify-between mb-4 items-center">
                 <Form.Item
@@ -138,8 +127,9 @@ const Login = () => {
                   Login
                 </Button>
               </Form.Item>
+
               {/* Divider for Social Login */}
-              <div className="text-center text-gray-500 flex flex-col-3 text-xs p-1 mb-3 ">
+              <div className="text-center text-gray-500 flex flex-col-3 text-xs p-1 mb-3">
                 <hr
                   className="m-auto"
                   style={{ borderTop: "1px solid #d9d9d9", width: "80px" }}
@@ -172,6 +162,105 @@ const Login = () => {
               </div>
             </form>
           ) : (
+            // <form
+            //   className="font-lato"
+            //   name="login"
+            //   initialValues={{ remember: true }}
+            //   onFinish={(values) => {
+            //     console.log("Form Submitted:", values);
+            //     form.resetFields();
+            //   }}
+            //   onFinishFailed={(errorInfo) => {
+            //     console.log("Failed:", errorInfo);
+            //   }}
+            // >
+            //   <Form.Item
+            //     name="email"
+            //     className="mb-2"
+            //     rules={[
+            //       {
+            //         required: true,
+            //         message: "Please enter your email!",
+            //       },
+            //     ]}
+            //     hasFeedback
+            //   >
+            //     <CustomInput label="Email" size="small" />
+            //   </Form.Item>
+
+            //   <Form.Item
+            //     className=" mb-4"
+            //     name="password"
+            //     rules={[
+            //       {
+            //         required: true,
+            //         message: "Please enter your password!",
+            //       },
+            //     ]}
+            //     hasFeedback
+            //   >
+            //     <CustomInput size="small" label="Password" />
+            //   </Form.Item>
+
+            //   <div className="flex justify-between mb-4 items-center">
+            //     <Form.Item
+            //       name="remember"
+            //       valuePropName="unchecked"
+            //       className="border border-[#2BBDF2]"
+            //       noStyle
+            //     >
+            //       <Checkbox className="text-xs">Remember me</Checkbox>
+            //     </Form.Item>
+            //     <a
+            //       href="#"
+            //       className="font-lato text-[#2BBDF2] text-xs hover:underline"
+            //     >
+            //       Forgot Password?
+            //     </a>
+            //   </div>
+
+            //   <Form.Item>
+            //     <Button
+            //       type="primary"
+            //       htmlType="submit"
+            //       className="w-full h-10 -mb-4 rounded-lg bg-gradient-to-r from-[#2BBDF2] to-[#1988FE] border-none"
+            //     >
+            //       Login
+            //     </Button>
+            //   </Form.Item>
+            //   {/* Divider for Social Login */}
+            //   <div className="text-center text-gray-500 flex flex-col-3 text-xs p-1 mb-3 ">
+            //     <hr
+            //       className="m-auto"
+            //       style={{ borderTop: "1px solid #d9d9d9", width: "80px" }}
+            //     />
+            //     or login with
+            //     <hr
+            //       className="m-auto"
+            //       style={{ borderTop: "1px solid #d9d9d9", width: "80px" }}
+            //     />
+            //   </div>
+
+            //   {/* Social Login Buttons */}
+            //   <div className="flex justify-center gap-4 mb-4">
+            //     <Button
+            //       shape="round"
+            //       icon={
+            //         <img src={image.Google} alt="Google" className="w-6 h-6" />
+            //       }
+            //       className="w-full text-xs font-lato h-14 h-sm:h-12"
+            //     >
+            //       Google
+            //     </Button>
+            //     <Button
+            //       shape="round"
+            //       icon={<AppleFilled style={{ fontSize: "20px" }} />}
+            //       className="w-full text-xs font-lato h-14 h-sm:h-12"
+            //     >
+            //       Apple
+            //     </Button>
+            //   </div>
+            // </form>
             <form
               name="register"
               initialValues={{ remember: true }}
@@ -194,7 +283,7 @@ const Login = () => {
                         value="Landlord"
                         name="landlord"
                         className={`h-16 w-full p-5 rounded-lg  text-center font-lato text-sm 
-        ${selectedType === "Landlord" ? "bg-[#2BBDF2] text-white" : "bg-[#FFFFFF] text-[#59606E]"} 
+        ${selectedType === "Landlord" ? "border-[#2BBDF2] text-white" : "bg-[#FFFFFF] text-[#59606E]"} 
         hover:text-[#2BBDF2] hover:border-[#2BBDF2] focus:outline-none focus:ring-2 focus:ring-[#2BBDF2]`}
                       >
                         {" "}
@@ -207,7 +296,7 @@ const Login = () => {
                         value="Tenant"
                         name="tenant"
                         className={`h-16 w-full p-5 rounded-lg  text-center font-lato text-sm 
-        ${selectedType === "Landlord" ? "bg-[#2BBDF2] text-white" : "bg-[#FFFFFF] text-[#59606E]"} 
+        ${selectedType === "Tenant" ? "bg-[#2BBDF2] text-white" : "bg-[#FFFFFF] text-[#59606E]"} 
         hover:text-[#2BBDF2] hover:border-[#2BBDF2] focus:outline-none focus:ring-2 focus:ring-[#2BBDF2]`}
                       >
                         Tenant
@@ -219,7 +308,7 @@ const Login = () => {
                         value="Agent"
                         name="agent"
                         className={`h-16 w-full p-5 rounded-lg  text-center font-lato text-sm 
-        ${selectedType === "Landlord" ? "bg-[#2BBDF2] text-white" : "bg-[#FFFFFF] text-[#59606E]"} 
+        ${selectedType === "Agent" ? "bg-[#2BBDF2] text-white" : "bg-[#FFFFFF] text-[#59606E]"} 
         hover:text-[#2BBDF2] hover:border-[#2BBDF2] focus:outline-none focus:ring-2 focus:ring-[#2BBDF2]`}
                       >
                         Agent
@@ -228,7 +317,7 @@ const Login = () => {
                   </Radio.Group>
 
                   {radioError && (
-                    <div className="text-red-500 mb-4">Please select one!</div>
+                    <div className="text-red mb-1">Please select one!</div>
                   )}
 
                   <Form.Item>
