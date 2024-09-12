@@ -50,7 +50,7 @@ const Table = () => {
                 </td>
                 <td className="px-2 m-0 text-sm text-gray-900 sm:px-3">
                   <p className="text-[#2D3748] px-2  font-bold">{row.packages.approved}</p>
-                  <p className="text-[#718096] text-sm w-auto sm:w-24 lg:w-auto md:w-auto sm:text-xs px-2">{row.packages.all}</p>
+                  <p className="text-[#718096] text-sm w-auto sm:w-24 lg:w-auto md:w-auto  px-2">{row.packages.all}</p>
                 </td>
                 <td className="py-3 text-sm text-gray-900 sm:px-3">
                   <div className="flex space-x-2">

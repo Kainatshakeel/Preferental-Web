@@ -37,7 +37,7 @@ const Sidebar = () => {
               >
                 {item.icon && (
                   <span
-                    className={`p-2 rounded-xl ${item.path === window.location.pathname ? 'bg-[#1988FE] text-white' : 'bg-[#FFFFFF] text-[#0D63C9]'}`}
+                    className={`p-2 rounded-xl ${item.path === window.location.pathname ? 'bg-[#1988FE] text-white' : 'bg-[#FFFFFF] text-[#2BBDF2]'}`}
                   >
                     {React.cloneElement(item.icon, { className: 'w-4 h-4' })}
                   </span>
