@@ -1,23 +1,163 @@
 import React, { useState } from "react";
 import { Button, Checkbox, Form, Input, Radio } from "antd";
 import { AppleFilled } from "@ant-design/icons";
-import TextField from "@mui/material/TextField";
 import { image } from "../../assets/image";
 import CustomInput from "../../Components/Textfield";
-import { styled } from "@mui/material/styles";
-
-// const CustomTextField = styled(TextField)({
-//   "& .MuiOutlinedInput-root": {
-//     borderRadius: "8px",
-//   },
-// });
 
 const Login = () => {
-  const [form] = Form.useForm();
   const [isLogin, setIsLogin] = useState(true);
   const [selectedType, setSelectedType] = useState(null);
   const [showDetailsForm, setShowDetailsForm] = useState(false);
   const [radioError, setRadioError] = useState(false);
+  const [formData, setFormData] = useState({
+    email: "",
+    password: "",
+    firstname: "",
+    lastname: "",
+    mobileNo: "",
+  });
+  const [errors, setErrors] = useState({
+    email: "",
+    password: "",
+    firstname: "",
+    lastname: "",
+    mobileNo: "",
+  });
+
+  const handleChange = (e) => {
+    const { name, value } = e.target;
+    setFormData((prevData) => ({
+      ...prevData,
+      [name]: value,
+    }));
+    // Clear the error for the current field being changed
+    setErrors((prevErrors) => ({
+      ...prevErrors,
+      [name]: "", // Clear the error for the current field
+    }));
+  };
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    let validationErrors = {};
+    let isValid = true;
+
+    if (isLogin) {
+      // Login form validation
+      if (!formData.email) {
+        validationErrors.email = "Enter your email";
+        isValid = false;
+      }
+      if (!formData.password) {
+        validationErrors.password = "Enter your password";
+        isValid = false;
+      }
+    } else {
+      // Register form validation
+      if (!formData.firstname) {
+        validationErrors.firstname = "Enter your first name";
+        isValid = false;
+      }
+      if (!formData.lastname) {
+        validationErrors.lastname = "Enter your last name";
+        isValid = false;
+      }
+      if (!formData.email) {
+        validationErrors.email = "Enter your email";
+        isValid = false;
+      }
+      if (!formData.mobileNo) {
+        validationErrors.mobileNo = "Enter your mobile number";
+        isValid = false;
+      }
+      if (!formData.password) {
+        validationErrors.password = "Enter your password";
+        isValid = false;
+      }
+    }
+
+    setErrors(validationErrors);
+
+    if (isValid) {
+      if (isLogin) {
+        console.log("Login Submitted:", formData);
+      } else {
+        console.log("Register Submitted:", formData);
+      }
+
+      // Reset form if needed
+      setFormData({
+        email: "",
+        password: "",
+        firstname: "",
+        lastname: "",
+        mobileNo: "",
+      });
+      setErrors({
+        email: "",
+        password: "",
+        firstname: "",
+        lastname: "",
+        mobileNo: "",
+      });
+    }
+  };
+
+  // const handleSubmit = (e) => {
+  //   e.preventDefault();
+  //   console.log("Form is submitting...");
+  //   let validationErrors = {};
+  //   let isValid = true;
+
+  //   // Validate email
+  //   if (!formData.email) {
+  //     validationErrors.email = "Enter your email";
+  //     isValid = false;
+  //   }
+
+  //   // Validate password
+  //   if (!formData.password) {
+  //     validationErrors.password = "Enter your password";
+  //     isValid = false;
+  //   } // Validate firstname
+  //   if (!formData.firstname) {
+  //     validationErrors.firstname = "Enter your name";
+  //     isValid = false;
+  //   }
+
+  //   // Validate lastname
+  //   if (!formData.lastname) {
+  //     validationErrors.lastname = "Enter your number";
+  //     isValid = false;
+  //   }
+  //   // Validate Mobile number
+  //   if (!formData.mobileNo) {
+  //     validationErrors.mobileNo = "Enter your mobile number";
+  //     isValid = false;
+  //   }
+
+  //   setErrors(validationErrors);
+
+  //   if (isValid) {
+  //     console.log("Form Submitted:", formData);
+  //     // Reset form if needed
+  //     setFormData({
+  //       email: "",
+  //       password: "",
+
+  //       firstname: "",
+  //       lastname: "",
+  //       mobileNo: "",
+  //     });
+  //     setErrors({
+  //       email: "",
+  //       password: "",
+  //       firstname: "",
+  //       lastname: "",
+  //       mobileNo: "",
+  //     }); // Optional: Clear errors as well
+  //   }
+  // };
 
   const handleSelection = (e) => {
     setSelectedType(e.target.value);
@@ -71,45 +211,41 @@ const Login = () => {
           </div>
 
           {isLogin ? (
-            <form
-              className="font-lato"
-              name="login"
-              // initialValues={{ remember: true }}
-              // onFinish={(values) => {
-              //   console.log("Form Submitted:", values);
-              //   form.resetFields();
-              // }}
-              // onFinishFailed={(errorInfo) => {
-              //   console.log("Failed:", errorInfo);
-              // }}
-            >
-              <div>
+            <form onSubmit={handleSubmit} className="font-lato">
+              <div className="-mb-2">
                 <CustomInput
                   label="Email"
-                  error
-                  helperText="Incorrect entry."
-                  size="small"
+                  name="email"
+                  value={formData.email}
+                  onChange={handleChange}
+                  error={!!errors.email}
+                  helperText={errors.email || " "}
                 />
               </div>
-
-              <div>
+              <div className="">
                 <CustomInput
-                  size="small"
-                  error
-                  helperText="Incorrect entry."
                   label="Password"
+                  type="password"
+                  name="password"
+                  value={formData.password}
+                  onChange={handleChange}
+                  error={!!errors.password}
+                  helperText={errors.password || " "}
                 />
               </div>
-
+              {/* Checkbox wrapped inside form */}
               <div className="flex justify-between mb-4 items-center">
-                <Form.Item
-                  name="remember"
-                  valuePropName="unchecked"
-                  className="border border-[#2BBDF2]"
-                  noStyle
+                <Checkbox
+                  checked={formData.remember}
+                  onChange={(e) =>
+                    setFormData((prev) => ({
+                      ...prev,
+                      remember: e.target.checked,
+                    }))
+                  }
                 >
-                  <Checkbox className="text-xs">Remember me</Checkbox>
-                </Form.Item>
+                  Remember me
+                </Checkbox>
                 <a
                   href="#"
                   className="font-lato text-[#2BBDF2] text-xs hover:underline"
@@ -117,19 +253,16 @@ const Login = () => {
                   Forgot Password?
                 </a>
               </div>
-
-              <Form.Item>
-                <Button
-                  type="primary"
-                  htmlType="submit"
-                  className="w-full h-10 -mb-4 rounded-lg bg-gradient-to-r from-[#2BBDF2] to-[#1988FE] border-none"
-                >
-                  Login
-                </Button>
-              </Form.Item>
-
+              {/* Ensure the button is correctly typed as submit */}
+              <Button
+                type="primary"
+                htmlType="submit" // Keep this to submit form
+                className="w-full h-10 -mb-4 rounded-lg bg-gradient-to-r from-[#2BBDF2] to-[#1988FE] border-none"
+              >
+                Login
+              </Button>{" "}
               {/* Divider for Social Login */}
-              <div className="text-center text-gray-500 flex flex-col-3 text-xs p-1 mb-3">
+              <div className="text-center text-gray-500 flex flex-col-3 text-xs p-1 my-5">
                 <hr
                   className="m-auto"
                   style={{ borderTop: "1px solid #d9d9d9", width: "80px" }}
@@ -140,7 +273,6 @@ const Login = () => {
                   style={{ borderTop: "1px solid #d9d9d9", width: "80px" }}
                 />
               </div>
-
               {/* Social Login Buttons */}
               <div className="flex justify-center gap-4 mb-4">
                 <Button
@@ -162,115 +294,7 @@ const Login = () => {
               </div>
             </form>
           ) : (
-            // <form
-            //   className="font-lato"
-            //   name="login"
-            //   initialValues={{ remember: true }}
-            //   onFinish={(values) => {
-            //     console.log("Form Submitted:", values);
-            //     form.resetFields();
-            //   }}
-            //   onFinishFailed={(errorInfo) => {
-            //     console.log("Failed:", errorInfo);
-            //   }}
-            // >
-            //   <Form.Item
-            //     name="email"
-            //     className="mb-2"
-            //     rules={[
-            //       {
-            //         required: true,
-            //         message: "Please enter your email!",
-            //       },
-            //     ]}
-            //     hasFeedback
-            //   >
-            //     <CustomInput label="Email" size="small" />
-            //   </Form.Item>
-
-            //   <Form.Item
-            //     className=" mb-4"
-            //     name="password"
-            //     rules={[
-            //       {
-            //         required: true,
-            //         message: "Please enter your password!",
-            //       },
-            //     ]}
-            //     hasFeedback
-            //   >
-            //     <CustomInput size="small" label="Password" />
-            //   </Form.Item>
-
-            //   <div className="flex justify-between mb-4 items-center">
-            //     <Form.Item
-            //       name="remember"
-            //       valuePropName="unchecked"
-            //       className="border border-[#2BBDF2]"
-            //       noStyle
-            //     >
-            //       <Checkbox className="text-xs">Remember me</Checkbox>
-            //     </Form.Item>
-            //     <a
-            //       href="#"
-            //       className="font-lato text-[#2BBDF2] text-xs hover:underline"
-            //     >
-            //       Forgot Password?
-            //     </a>
-            //   </div>
-
-            //   <Form.Item>
-            //     <Button
-            //       type="primary"
-            //       htmlType="submit"
-            //       className="w-full h-10 -mb-4 rounded-lg bg-gradient-to-r from-[#2BBDF2] to-[#1988FE] border-none"
-            //     >
-            //       Login
-            //     </Button>
-            //   </Form.Item>
-            //   {/* Divider for Social Login */}
-            //   <div className="text-center text-gray-500 flex flex-col-3 text-xs p-1 mb-3 ">
-            //     <hr
-            //       className="m-auto"
-            //       style={{ borderTop: "1px solid #d9d9d9", width: "80px" }}
-            //     />
-            //     or login with
-            //     <hr
-            //       className="m-auto"
-            //       style={{ borderTop: "1px solid #d9d9d9", width: "80px" }}
-            //     />
-            //   </div>
-
-            //   {/* Social Login Buttons */}
-            //   <div className="flex justify-center gap-4 mb-4">
-            //     <Button
-            //       shape="round"
-            //       icon={
-            //         <img src={image.Google} alt="Google" className="w-6 h-6" />
-            //       }
-            //       className="w-full text-xs font-lato h-14 h-sm:h-12"
-            //     >
-            //       Google
-            //     </Button>
-            //     <Button
-            //       shape="round"
-            //       icon={<AppleFilled style={{ fontSize: "20px" }} />}
-            //       className="w-full text-xs font-lato h-14 h-sm:h-12"
-            //     >
-            //       Apple
-            //     </Button>
-            //   </div>
-            // </form>
-            <form
-              name="register"
-              initialValues={{ remember: true }}
-              onFinish={(values) => {
-                console.log("Form Submitted:", values);
-              }}
-              onFinishFailed={(errorInfo) => {
-                console.log("Failed:", errorInfo);
-              }}
-            >
+            <form onSubmit={handleSubmit} className="font-lato">
               {!showDetailsForm ? (
                 <>
                   <Radio.Group
@@ -333,116 +357,73 @@ const Login = () => {
                 </>
               ) : (
                 <>
-                  <Form.Item
-                    name="firstname"
-                    className="mb-auto "
-                    rules={[
-                      {
-                        required: true,
-                        message: "Please enter your first name!",
-                      },
-                    ]}
-                  >
-                    <CustomInput
-                      label="First Name"
-                      size="small"
-                      margin="dense"
-                    />
-                  </Form.Item>
+                  <div className="my-auto">
+                    <div className="-mb-2">
+                      <CustomInput
+                        label="First Name"
+                        name="firstname"
+                        value={formData.firstname}
+                        onChange={handleChange}
+                        error={!!errors.firstname}
+                        helperText={errors.firstname || " "}
+                      />
+                    </div>
 
-                  <Form.Item
-                    name="lastname"
-                    className="mb-auto  "
-                    rules={[
-                      {
-                        required: true,
-                        message: "Please enter your last name!",
-                      },
-                    ]}
-                  >
-                    <CustomInput
-                      label="Last Name"
-                      size="small"
-                      margin="dense"
-                    />
-                  </Form.Item>
+                    <div className="-mb-2">
+                      <CustomInput
+                        label="Last Name"
+                        name="lastname"
+                        value={formData.lastname}
+                        onChange={handleChange}
+                        error={!!errors.lastname}
+                        helperText={errors.lastname || " "}
+                      />
+                    </div>
 
-                  <Form.Item
-                    name="email"
-                    className=" mb-auto "
-                    rules={[
-                      {
-                        required: true,
-                        message: "Please enter your email address!",
-                      },
-                      {
-                        type: "email",
-                        message: "Please enter a valid email address!",
-                      },
-                    ]}
-                  >
-                    <CustomInput
-                      label="Email Address"
-                      fullWidth
-                      size="small"
-                      margin="dense"
-                    />
-                  </Form.Item>
+                    <div className="-mb-2">
+                      <CustomInput
+                        label="Email"
+                        name="email"
+                        value={formData.email}
+                        onChange={handleChange}
+                        error={!!errors.email}
+                        helperText={errors.email || " "}
+                      />
+                    </div>
+                    <div className="-mb-2">
+                      <CustomInput
+                        label="Mobile Number"
+                        type="number"
+                        name="mobileNo"
+                        value={formData.mobileNo}
+                        onChange={handleChange}
+                        error={!!errors.mobileNo}
+                        helperText={errors.mobileNo || " "}
+                      />
+                    </div>
+                    <div className="-mb-2">
+                      <CustomInput
+                        label="Create Password"
+                        type="password"
+                        name="password"
+                        value={formData.password}
+                        onChange={handleChange}
+                        error={!!errors.password}
+                        helperText={errors.password || " "}
+                      />
+                    </div>
 
-                  <Form.Item
-                    name="mobile"
-                    className="mb-auto  "
-                    rules={[
-                      {
-                        required: true,
-                        message: "Please enter your mobile number!",
-                      },
-                    ]}
-                  >
-                    <CustomInput
-                      label="Mobile Number"
-                      fullWidth
-                      size="small"
-                      margin="dense"
-                    />
-                  </Form.Item>
-
-                  <Form.Item
-                    name="password"
-                    className="mb-auto "
-                    rules={[
-                      {
-                        required: true,
-                        message: "Please create a password!",
-                      },
-                    ]}
-                  >
-                    <CustomInput
-                      label="Create Password"
-                      type="password"
-                      fullWidth
-                      size="small"
-                      margin="dense"
-                    />
-                  </Form.Item>
-                  <Form.Item
-                    name="password"
-                    className="mb-auto  "
-                    rules={[
-                      {
-                        required: true,
-                        message: "Confirm your password!",
-                      },
-                    ]}
-                  >
-                    <CustomInput
-                      label="Confirm Password"
-                      type="password"
-                      fullWidth
-                      size="small"
-                      margin="dense"
-                    />
-                  </Form.Item>
+                    <div className="-mb-2">
+                      <CustomInput
+                        label="Confirm your password"
+                        name="email"
+                        value={formData.password}
+                        onChange={handleChange}
+                        error={!!errors.password}
+                        helperText={errors.password || " "}
+                      />
+                    </div>
+                  </div>
 
                   <div className="flex items-center">
                     <Checkbox color="primary" />
