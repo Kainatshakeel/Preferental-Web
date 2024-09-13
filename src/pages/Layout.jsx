@@ -1,6 +1,6 @@
 import { Layout } from "antd";
-import Header from "./header/Header";
-import Sidebar from "./sidebar/Sidebar";
+import Header from "../layout/header/Header";
+import Sidebar from "../layout/sidebar/Sidebar";
 import Footer from "../pages/footeradminpanel/Footer";
 
 const { Content } = Layout;

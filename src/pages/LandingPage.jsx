@@ -4,7 +4,7 @@ import Navbar from "../Components/Nav";
 import WorkComponent from "../Components/WorkComponent";
 import Benefits from "../Components/Benefits";
 import Section4 from "../Components/Section4";
-import Footer from "../layout/footer/Footer";
+import Footer2 from "../layout/footer/Footer2";
 
 const LandingPage = () => {
   const section4Ref = useRef(null);
@@ -21,7 +21,7 @@ const LandingPage = () => {
       <div ref={benefitsRef}>
         {" "}
         {/* Assign ref to Benefits section */}
-        <Benefits section4Ref={section4Ref} />
+        <Benefits section4Ref={section4Ref} showContinueButton={true} />
       </div>
       {/* <div className="">
         <Benefits />
@@ -30,7 +30,7 @@ const LandingPage = () => {
         <Section4 />
       </div>
       <div>
-        <Footer />
+        <Footer2 />
       </div>
     </div>
   );

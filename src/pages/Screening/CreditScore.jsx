@@ -1,7 +1,7 @@
-import React from 'react';
-import { Form, Input, Row, Col } from 'antd';
-import GaugeChart from 'react-gauge-chart';
-import GaugeComponent from 'react-gauge-component';
+import React from "react";
+import { Form, Input, Row, Col } from "antd";
+import GaugeChart from "react-gauge-chart";
+import GaugeComponent from "react-gauge-component";
 const CreditScoreForm = () => {
   const score = 674; // Example score
 
@@ -170,7 +170,3 @@ const CreditScoreForm = () => {
 };
 
 export default CreditScoreForm;
-
-
-
-
