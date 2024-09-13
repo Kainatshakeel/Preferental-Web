@@ -9,7 +9,7 @@ const Sidebar = () => {
     <div className="flex flex-col h-full bg-[#F6F6F6] fixed rounded-xl 3xl:text-lg overflow-y-auto p-3 "
       style={{ 
         // /* Hide scrollbar for WebKit browsers (Chrome, Safari) */
-        // scrollbarWidth: 'none',  /* Firefox */
+        scrollbarWidth: 'none',  /* Firefox */
         // msOverflowStyle: 'none',  /* Internet Explorer 10+ */
         // '::-webkit-scrollbar': { display: 'none' } /* WebKit browsers */
         overflow: 'auto', /* Allow scrolling */

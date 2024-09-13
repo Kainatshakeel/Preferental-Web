@@ -25,7 +25,7 @@ const ScreeningSummary = () => {
       ],
       borderColor: null,
       checkIcon: false,
-      height: 370, // Specific height for "Main Applicant"
+      height: 390, // Specific height for "Main Applicant"
     },
     {
       title: "Identification Verification",
@@ -67,7 +67,7 @@ const ScreeningSummary = () => {
       creditScore: "674",
       progress: 50, // Progress value (for example, 70%)
       checkIcon: false,
-      height: 370, // Specific height for "Screening Summary"
+      height: 390, // Specific height for "Screening Summary"
     },
     {
       title: "Employment Verification",
@@ -227,9 +227,9 @@ const ScreeningSummary = () => {
                     Credit Score: <span className='text-[#59606E] leading-4 text-base font-normal'>{card.creditScore}</span>
                   </p>
                   {/* Progress Circle */}
-                  <div className='mt-8 bg-[#F6F6F6] xl:mt-20 2xl:text-md 2xl:leading-8 rounded-2xl p-2 flex items-center flex-1 gap-2'>
+                  <div className='mt-auto xl:mt-20 lg:mt-4 bg-[#F6F6F6] 2xl:text-md 2xl:leading-8 rounded-2xl p-2 ml flex items-center  flex-1 gap-2'>
                     <div>
-                      <div className="relative w-fit">
+                      <div className="relative ">
                         <Progress
                           type="circle"
                           size={"small"}
@@ -249,7 +249,7 @@ const ScreeningSummary = () => {
                       <h3 className="font-bold text-[#515B6D]">
                         Suitability as a Tenant
                       </h3>
-                      <p className=" leading-4 text-[#515B6D]">
+                      <p className=" leading-4 text-[#515B6D] font-lato">
                         John Smith is a highly suitable candidate for tenancy.
                         Overall, John Smith presents a low-risk profile with
                         verified credentials, stable employment, and positive
