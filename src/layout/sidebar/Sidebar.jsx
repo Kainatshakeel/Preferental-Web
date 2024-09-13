@@ -6,12 +6,19 @@ import { IoIosHelpCircle } from 'react-icons/io';
 
 const Sidebar = () => {
   return (
-    <div className="flex flex-col h-full bg-[#F6F6F6] fixed rounded-xl overflow-y-auto p-3 "
+    <div className="flex flex-col h-full bg-[#F6F6F6] fixed rounded-xl 3xl:text-lg overflow-y-auto p-3 "
       style={{ 
-        /* Hide scrollbar for WebKit browsers (Chrome, Safari) */
-        scrollbarWidth: 'none',  /* Firefox */
-        msOverflowStyle: 'none',  /* Internet Explorer 10+ */
-        '::-webkit-scrollbar': { display: 'none' } /* WebKit browsers */
+        // /* Hide scrollbar for WebKit browsers (Chrome, Safari) */
+        // scrollbarWidth: 'none',  /* Firefox */
+        // msOverflowStyle: 'none',  /* Internet Explorer 10+ */
+        // '::-webkit-scrollbar': { display: 'none' } /* WebKit browsers */
+        overflow: 'auto', /* Allow scrolling */
+  scrollbarWidth: 'none', /* For Firefox */
+  msOverflowStyle: 'none', /* For Internet Explorer and Edge */
+
+  /* Webkit-specific styling */
+  '::-webkit-scrollbar': {
+    display: 'none',}
       }}
     >
       <div className="flex items-center justify-center border-b  mb-4" style={{ borderImage: 'linear-gradient(to right, transparent, rgba(0, 0, 0, 0.1), transparent) 1' }}>
@@ -48,10 +55,8 @@ const Sidebar = () => {
           )
         ))}
       </div>
-      <div className="flex items-center gap-4 ml-8 mt-32 mb-12">
-        {/* Additional content can go here */}
-      </div>
-      <div className="bg-[#1988FE] rounded-2xl p-4 flex flex-col items-start justify-start mb-20 mx-1">
+     
+      <div className="mt-32 bg-[#1988FE] rounded-2xl p-3 flex flex-col items-start justify-start mb-20 mx-1">
         <div className="bg-white  p-2 rounded-xl mb-3">
           <IoIosHelpCircle className="text-[#1988FE] text-2xl" />
         </div>

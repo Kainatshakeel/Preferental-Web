@@ -249,7 +249,7 @@ const ScreeningSummary = () => {
                       <h3 className="font-bold text-[#515B6D]">
                         Suitability as a Tenant
                       </h3>
-                      <p className="flex-0.7 leading-4 text-[#515B6D]">
+                      <p className=" leading-4 text-[#515B6D]">
                         John Smith is a highly suitable candidate for tenancy.
                         Overall, John Smith presents a low-risk profile with
                         verified credentials, stable employment, and positive
