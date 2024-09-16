@@ -8,14 +8,14 @@ const HowItWorks = () => {
       <Content className="flex justify-center items-center p-10">
         <div className="flex flex-col lg:flex-row  w-full lg:max-w-[90%] space-y-8 lg:space-y-0 lg:space-x-8">
           <div className="lg:w-[60%] space-y-8">
-            <div className=" flex justify-center text-center sm:text-center xs:text-center md:text-center lg:text-start lg:w-[40vw] w-full  md:w-[48vw]  flex-col sm:space-y-2">
+            <div className="flex text-center sm:text-center xs:text-center md:text-center lg:text-start lg:w-[40vw] w-[70vw]  md:w-[48vw]  flex-col sm:space-y-2">
               <h2
-                className="text-3xl font-lato w-60 lg:w-full xs:w-72  m-auto lg:mt-20 font-semibold mb-2 sm:text-4xl"
+                className="text-3xl font-lato w-60 lg:w-full xs:w-72 lg:mt-20 font-semibold mb-2 sm:text-4xl"
                 style={{ color: "#FFF400" }}
               >
                 Get the Preferental App
               </h2>
-              <p className="text-xl w-full text-white lg:w-[45vw] 2xl:w-[32vw] xl:w-[36vw] font-lato 2xl:text-2xl">
+              <p className="text-xl  text-white lg:w-[45vw] 2xl:w-[32vw] xl:w-[36vw] font-lato 2xl:text-2xl">
                 Manage tenant screenings on the go with our mobile app,
                 available on both Apple and Google Play stores.
               </p>

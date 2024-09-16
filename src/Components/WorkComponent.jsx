@@ -24,7 +24,7 @@ const Works = ({ benefitsRef, showContinueButton = true }) => {
               >
                 How It Works
               </h2>
-              <p className="text-xl sm:text-xl w-[100%] lg:w-[70%] md:text-xl lg:text-xl 2xl:text-2xl">
+              <p className="text-xl sm:text-xl w-[100%] lg:w-[70%] 2xl:w-[85%] md:text-xl lg:text-xl 2xl:text-2xl">
                 Simple Steps to Secure Tenant Screening for Reliable Property
                 Management
               </p>
@@ -85,7 +85,7 @@ const Works = ({ benefitsRef, showContinueButton = true }) => {
             ].map(({ step, title, description }) => (
               <div className=" " key={step}>
                 <div className="flex items-start w-[100%]  ">
-                  <div className="flex justify-start mt-1 ml-3 w-5 h-5 xl:w-5 xl:h-5 bg-[#FFF400] rounded-xl "></div>
+                  <div className="flex justify-start mt-1 ml-2 w-5 h-5 xl:w-5 xl:h-5 bg-[#FFF400] rounded-xl "></div>
                   <div className="flex  ">
                     <h4
                       className="text-xl  xl:text-xl h-sm:text-lg h-md:text-2xl h-lg:text-2xl font-semibold ml-6"
@@ -93,7 +93,7 @@ const Works = ({ benefitsRef, showContinueButton = true }) => {
                     >
                       Step {step}:
                     </h4>
-                    <h4 className="text-xl w-auto ml-1 h-sm:text-lg h-md:text-2xl h-lg:text-2xl  items-start font-semibold ">
+                    <h4 className="text-xl w-auto ml-1 sm:ml-0 lg:ml-1 xl:ml-1 2xl:ml-1 h-sm:text-lg h-md:text-2xl h-lg:text-2xl  items-start font-semibold ">
                       {title}
                     </h4>
                   </div>

@@ -3,8 +3,11 @@ import { Button, Checkbox, Form, Input, Radio } from "antd";
 import { AppleFilled } from "@ant-design/icons";
 import { image } from "../../assets/image";
 import CustomInput from "../../Components/Textfield";
+import { useNavigate } from "react-router-dom";
 
 const Login = () => {
+  const navigate = useNavigate();
+
   const [isLogin, setIsLogin] = useState(true);
   const [selectedType, setSelectedType] = useState(null);
   const [showDetailsForm, setShowDetailsForm] = useState(false);
@@ -12,6 +15,7 @@ const Login = () => {
   const [formData, setFormData] = useState({
     email: "",
     password: "",
+    confirmPassword: "",
     firstname: "",
     lastname: "",
     mobileNo: "",
@@ -19,6 +23,7 @@ const Login = () => {
   const [errors, setErrors] = useState({
     email: "",
     password: "",
+    confirmPassword: "",
     firstname: "",
     lastname: "",
     mobileNo: "",
@@ -74,6 +79,13 @@ const Login = () => {
         validationErrors.password = "Enter your password";
         isValid = false;
       }
+      if (!formData.confirmPassword) {
+        validationErrors.confirmPassword = "Confirm your password";
+        isValid = false;
+      } else if (formData.password !== formData.confirmPassword) {
+        validationErrors.confirmPassword = "Passwords do not match";
+        isValid = false;
+      }
     }
 
     setErrors(validationErrors);
@@ -89,6 +101,7 @@ const Login = () => {
       setFormData({
         email: "",
         password: "",
+        confirmPassword: "",
         firstname: "",
         lastname: "",
         mobileNo: "",
@@ -96,68 +109,13 @@ const Login = () => {
       setErrors({
         email: "",
         password: "",
+        confirmPassword: "",
         firstname: "",
         lastname: "",
         mobileNo: "",
       });
     }
   };
-
-  // const handleSubmit = (e) => {
-  //   e.preventDefault();
-  //   console.log("Form is submitting...");
-  //   let validationErrors = {};
-  //   let isValid = true;
-
-  //   // Validate email
-  //   if (!formData.email) {
-  //     validationErrors.email = "Enter your email";
-  //     isValid = false;
-  //   }
-
-  //   // Validate password
-  //   if (!formData.password) {
-  //     validationErrors.password = "Enter your password";
-  //     isValid = false;
-  //   } // Validate firstname
-  //   if (!formData.firstname) {
-  //     validationErrors.firstname = "Enter your name";
-  //     isValid = false;
-  //   }
-
-  //   // Validate lastname
-  //   if (!formData.lastname) {
-  //     validationErrors.lastname = "Enter your number";
-  //     isValid = false;
-  //   }
-  //   // Validate Mobile number
-  //   if (!formData.mobileNo) {
-  //     validationErrors.mobileNo = "Enter your mobile number";
-  //     isValid = false;
-  //   }
-
-  //   setErrors(validationErrors);
-
-  //   if (isValid) {
-  //     console.log("Form Submitted:", formData);
-  //     // Reset form if needed
-  //     setFormData({
-  //       email: "",
-  //       password: "",
-
-  //       firstname: "",
-  //       lastname: "",
-  //       mobileNo: "",
-  //     });
-  //     setErrors({
-  //       email: "",
-  //       password: "",
-  //       firstname: "",
-  //       lastname: "",
-  //       mobileNo: "",
-  //     }); // Optional: Clear errors as well
-  //   }
-  // };
 
   const handleSelection = (e) => {
     setSelectedType(e.target.value);
@@ -175,6 +133,15 @@ const Login = () => {
   return (
     <div className="flex flex-col lg:flex-row max-h-auto min-h-screen">
       <div className="flex-1 bg-gradient-to-b from-[#2BBDF2] to-[#1988FE] flex items-center justify-center sm:h-screen h-full lg:h-auto">
+        <div className="fixed left-3 top-1 font-lato text-[#92989F]  text-base">
+          <Button
+            type="primary"
+            className="w-24 h-10  rounded-lg bg-transparent border-blue-50"
+            onClick={() => navigate("/")}
+          >
+            Home
+          </Button>{" "}
+        </div>{" "}
         <div>
           <img
             src={image.LogoWhite}
@@ -416,11 +383,11 @@ const Login = () => {
                     <div className="-mb-2">
                       <CustomInput
                         label="Confirm your password"
-                        name="email"
-                        value={formData.password}
+                        name="confirmPassword"
+                        value={formData.confirmPassword}
                         onChange={handleChange}
-                        error={!!errors.password}
-                        helperText={errors.password || " "}
+                        error={!!errors.confirmPassword}
+                        helperText={errors.confirmPassword || " "}
                       />
                     </div>
                   </div>
